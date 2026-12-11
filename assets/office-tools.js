@@ -134,6 +134,131 @@
     });
   });
 
+  // ======================= 7Z (7-Zip di Web Worker) =======================
+  var szWorker = null, szSeq = 0, szPending = {};
+  function sevenZip(msg, transfer) {
+    if (!szWorker) {
+      szWorker = new Worker(A.url('sevenzip-worker.js') + (A.v ? '?v=' + A.v : ''));
+      szWorker.onmessage = function (e) {
+        var d = e.data, pnd = szPending[d.id];
+        if (!pnd) return;
+        delete szPending[d.id];
+        if (d.ok) pnd.res(d);
+        else pnd.rej(A.userError('7-Zip gagal: ' + d.error));
+      };
+      szWorker.onerror = function () {
+        Object.keys(szPending).forEach(function (k) { szPending[k].rej(A.userError('Proses arsip berhenti. Kemungkinan file terlalu besar untuk memori browser ini.')); delete szPending[k]; });
+        szWorker.terminate();
+        szWorker = null;
+      };
+    }
+    return new Promise(function (res, rej) {
+      msg.id = ++szSeq;
+      szPending[msg.id] = { res: res, rej: rej };
+      szWorker.postMessage(msg, transfer || []);
+    });
+  }
+  var MAX_TOTAL = 700 * 1048576;
+
+  A.register('arsip-7z', function (root, p) {
+    var msg = q(root, '[data-msg]'), out = q(root, '[data-out]'), prog = A.progress(q(root, '[data-progress]'));
+    var run = q(root, '[data-run]'), clr = q(root, '[data-clear]'), zl = q(root, '[data-ziplist]'), allActs = q(root, '[data-allacts]');
+    var progEl = q(root, '[data-progress]'), extracted = [], arcName = 'arsip';
+    A.seg(root, 'mode', function () { A.msg(msg, ''); out.hidden = true; });
+    function busyBar(on, text) {
+      progEl.classList.toggle('indet', on);
+      if (on) prog.set(0.35, text); else prog.hide();
+    }
+
+    // --- buat 7z ---
+    var list = A.fileList(q(root, '[data-list]'), {
+      reorder: false,
+      onChange: function (items) { run.disabled = !items.length; clr.hidden = !items.length; },
+    });
+    A.drop(byId(p, 'files').closest('[data-drop]'), function (files) { A.msg(msg, ''); out.hidden = true; list.add(files); });
+    clr.addEventListener('click', function () { list.clear(); out.hidden = true; A.msg(msg, ''); });
+    run.addEventListener('click', async function () {
+      var items = list.items;
+      if (!items.length) return;
+      var total = items.reduce(function (s, it) { return s + it.file.size; }, 0);
+      if (total > MAX_TOTAL) { A.msg(msg, 'Total file ' + A.bytes(total) + ' terlalu besar untuk diproses di browser. Batasnya sekitar 700 MB.', 'warn'); return; }
+      A.busy(run, true, 'Mengompres…');
+      A.msg(msg, '');
+      out.hidden = true;
+      busyBar(true, 'Membaca file…');
+      try {
+        var files = [];
+        for (var i = 0; i < items.length; i++) files.push({ name: items[i].file.name, data: await items[i].file.arrayBuffer() });
+        busyBar(true, 'Mengompres ' + items.length + ' file dengan 7-Zip… (file besar butuh waktu lebih lama)');
+        var pass = byId(p, 'pass').value;
+        var r = await sevenZip({ cmd: 'create', files: files, level: byId(p, 'level').value, password: pass, hide: byId(p, 'hide').checked }, files.map(function (f) { return f.data; }));
+        var blob = new Blob([r.data], { type: 'application/x-7z-compressed' });
+        var nm = (byId(p, 'name').value.trim() || 'arsip').replace(/\.7z$/i, '').replace(/[\\/:*?"<>|]+/g, '-') + '.7z';
+        var saved = Math.round((1 - blob.size / total) * 100);
+        A.result(out, {
+          chip: { text: saved > 0 ? 'Hemat ' + saved + '%' : items.length + ' file dikemas', kind: 'good' },
+          detail: items.length + ' file · ' + A.bytes(total) + ' → ' + A.bytes(blob.size) + (pass ? ' · terkunci AES-256' : ''),
+          body: pass ? A.h('p', { class: 'hint', text: 'Arsip ini hanya bisa dibuka dengan kata sandi yang kamu isi. Simpan kata sandinya di tempat aman.' }) : null,
+          buttons: [{ label: 'Unduh 7z', onClick: function () { A.save(blob, nm); } }],
+        });
+      } catch (e) {
+        A.msg(msg, e.user ? e.message : 'Terjadi kesalahan: ' + e.message, 'crit');
+      } finally {
+        busyBar(false);
+        A.busy(run, false);
+      }
+    });
+
+    // --- buka / ekstrak ---
+    async function openArchive(f, password) {
+      busyBar(true, 'Membuka ' + f.name + '…');
+      try {
+        var r = await sevenZip({ cmd: 'extract', name: f.name, data: await f.arrayBuffer(), password: password || '' });
+        if (r.notArchive) { A.msg(msg, 'File ini bukan arsip yang dikenali, atau rusak.', 'crit'); return; }
+        if (r.needPassword) {
+          busyBar(false);
+          var pw;
+          try { pw = await A.askPassword(root, r.wrong, 'Arsip ini'); } catch (e) { A.msg(msg, 'Dibatalkan.', 'warn'); return; }
+          return openArchive(f, pw);
+        }
+        if (!r.files.length) { A.msg(msg, 'Arsip ini kosong.', 'warn'); return; }
+        extracted = r.files;
+        arcName = A.baseName(f.name);
+        render(f, r.partial);
+      } catch (e) {
+        A.msg(msg, e.user ? e.message : 'Terjadi kesalahan: ' + e.message, 'crit');
+      } finally { busyBar(false); }
+    }
+    function render(f, partial) {
+      zl.textContent = '';
+      var total = extracted.reduce(function (s, x) { return s + x.data.byteLength; }, 0);
+      zl.appendChild(A.h('div', { class: 'zrow' }, [A.h('span', { class: 'z-name', text: f.name + ' · ' + extracted.length + ' file · ' + A.bytes(total) }), A.h('span', { class: 'z-size', text: 'Ukuran' }), A.h('span', { style: 'width:32px' })]));
+      extracted.forEach(function (x) {
+        zl.appendChild(A.h('div', { class: 'zrow' }, [
+          A.h('span', { class: 'z-name', text: x.path }),
+          A.h('span', { class: 'z-size', text: A.bytes(x.data.byteLength) }),
+          A.iconBtn('dl', 'Unduh ' + x.path, false, function () { A.save(new Blob([x.data]), x.path.split('/').pop()); }),
+        ]));
+      });
+      zl.hidden = false;
+      allActs.hidden = extracted.length < 2;
+      if (partial) A.msg(msg, 'Sebagian isi arsip mungkin rusak atau tidak lengkap. File yang berhasil dibuka tetap ditampilkan.', 'warn');
+    }
+    A.drop(byId(p, 'arc').closest('[data-drop]'), function (files) {
+      var f = files[0];
+      A.msg(msg, '');
+      zl.hidden = true;
+      allActs.hidden = true;
+      if (f.size > MAX_TOTAL) { A.msg(msg, 'Arsip ' + A.bytes(f.size) + ' terlalu besar untuk dibuka di browser. Batasnya sekitar 700 MB.', 'warn'); return; }
+      openArchive(f, '');
+    });
+    q(root, '[data-all]').addEventListener('click', async function () {
+      if (!extracted.length) return;
+      A.toast('Menyiapkan ZIP…');
+      A.save(await A.zip(extracted.map(function (x) { return { name: x.path, blob: new Blob([x.data]) }; }), 6), arcName + '-isi.zip');
+    });
+  });
+
   // ======================= ZIP =======================
   A.register('arsip-zip', function (root, p) {
     var msg = q(root, '[data-msg]'), out = q(root, '[data-out]'), prog = A.progress(q(root, '[data-progress]'));

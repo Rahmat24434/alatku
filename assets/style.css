@@ -148,7 +148,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .field.wide{grid-column:1/-1}
 .label{font-size:13px;font-weight:700;color:var(--ink)}
 .hint{font-size:13px;color:var(--muted);margin:0}
-input[type=text],input[type=number],input[type=tel],input[type=date],input[type=search],select,textarea{width:100%;font-size:15px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 12px;transition:border-color .15s,box-shadow .15s;min-width:0}
+input[type=text],input[type=number],input[type=tel],input[type=date],input[type=search],input[type=password],select,textarea{width:100%;font-size:15px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 12px;transition:border-color .15s,box-shadow .15s;min-width:0}
 textarea{resize:vertical;min-height:96px;line-height:1.55}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%2355617a' stroke-width='2'><path d='M3 5l4 4 4-4'/></svg>");background-repeat:no-repeat;background-position:right 12px center;padding-right:34px}
@@ -191,6 +191,8 @@ select{appearance:none;-webkit-appearance:none;background-image:url("data:image/
 .progress .bar{height:8px;border-radius:999px;background:var(--surface-3);overflow:hidden}
 .progress .bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .2s}
 .progress span{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.progress.indet .bar i{width:35%!important;animation:indet 1.3s ease-in-out infinite}
+@keyframes indet{0%{transform:translateX(-100%)}100%{transform:translateX(290%)}}
 .msg{margin:0;padding:11px 13px;border-radius:11px;font-size:14px;background:var(--surface-2);border:1px solid var(--line)}
 .msg.good{background:var(--good-soft);border-color:transparent;color:var(--good)}
 .msg.warn{background:var(--warn-soft);border-color:transparent;color:var(--warn)}

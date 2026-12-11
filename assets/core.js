@@ -301,14 +301,14 @@
     } catch (e) { /* abaikan */ }
     return Promise.resolve();
   };
-  A.askPassword = function (root, wrong) {
+  A.askPassword = function (root, wrong, subject) {
     return new Promise(function (res, rej) {
       var old = root.querySelector('.pwask');
       if (old) old.remove();
       var id = 'pw-' + Math.random().toString(36).slice(2, 8);
       var input = A.h('input', { type: 'password', id: id, autocomplete: 'off' });
       var form = A.h('form', { class: 'pwask' }, [
-        A.h('label', { for: id, class: 'label', text: wrong ? 'Kata sandi salah. Coba lagi:' : 'PDF ini dikunci. Masukkan kata sandinya untuk membuka:' }),
+        A.h('label', { for: id, class: 'label', text: wrong ? 'Kata sandi salah. Coba lagi:' : (subject || 'PDF ini') + ' dikunci. Masukkan kata sandinya untuk membuka:' }),
         A.h('div', { class: 'btn-row' }, [
           input,
           A.h('button', { type: 'submit', class: 'btn btn-primary btn-sm', text: 'Buka' }),
