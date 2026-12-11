@@ -6,7 +6,7 @@
 window.ALATKU_CONFIG = {
   // Link halaman dukungan/donasi, misalnya Saweria atau Trakteer.
   // Contoh: 'https://saweria.co/namakamu'
-  donateUrl: '',
+  donateUrl: 'https://saweria.co/raditsalju',
   donateLabel: 'Dukung Alatku',
 
   // Google AdSense — isi hanya setelah akun AdSense disetujui.
