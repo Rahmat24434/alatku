@@ -120,6 +120,14 @@
         return A.h('button', { type: 'button', class: 'btn ' + (b.ghost ? 'btn-ghost' : 'btn-primary'), text: b.label, onclick: b.onClick });
       })));
     }
+    // Ajakan dukungan setelah alat berhasil dipakai (hanya di situs, jika link donasi diisi).
+    if (MODE === 'site' && o.chip && o.chip.kind === 'good' && /^https:\/\/\S+$/.test(A.cfg.donateUrl || '')) {
+      out.appendChild(A.h('p', { class: 'support' }, [
+        'Berhasil! Alatku gratis untuk semua. Kalau alat ini membantu, ',
+        A.h('a', { href: A.cfg.donateUrl, target: '_blank', rel: 'noopener', text: 'dukung lewat Saweria' }),
+        '.',
+      ]));
+    }
     out.hidden = false;
     try { out.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } catch (e) { /* abaikan */ }
   };
