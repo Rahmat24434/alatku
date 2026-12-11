@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rahmat24434.github.io/alatku/sitemap.xml
