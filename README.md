@@ -4,7 +4,7 @@ Perkakas online gratis berbahasa Indonesia untuk PDF, dokumen, gambar, dan teks.
 
 **Situs:** https://rahmat24434.github.io/alatku/
 
-## Daftar alat (22)
+## Daftar alat (23)
 
 **PDF**
 
@@ -22,6 +22,7 @@ Perkakas online gratis berbahasa Indonesia untuk PDF, dokumen, gambar, dan teks.
 
 - [Kompres Word, Excel & PowerPoint](https://rahmat24434.github.io/alatku/kompres-dokumen.html): Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.
 - [Buat & Buka ZIP](https://rahmat24434.github.io/alatku/arsip-zip.html): Satukan banyak file jadi ZIP, atau lihat dan ambil isi ZIP.
+- [Buat & Ekstrak 7z / RAR](https://rahmat24434.github.io/alatku/arsip-7z.html): Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.
 
 **Gambar**
 
