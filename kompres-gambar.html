@@ -21,6 +21,9 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=2d1f3824">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Alatku">
 </head>
 <body class="mode-site">
 <a class="skip" href="#main">Langsung ke isi</a>
@@ -97,5 +100,6 @@
 <script src="assets/core.js?v=2d1f3824"></script>
 <script src="assets/image-tools.js?v=2d1f3824"></script>
 <script>Alatku.boot();</script>
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
 </body>
 </html>
