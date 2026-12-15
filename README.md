@@ -14,7 +14,7 @@ Perkakas online gratis berbahasa Indonesia untuk PDF, dokumen, gambar, dan teks.
 - [Putar & Hapus Halaman PDF](https://rahmat24434.github.io/alatku/atur-halaman-pdf.html): Putar, hapus, dan urutkan ulang halaman PDF.
 - [JPG ke PDF](https://rahmat24434.github.io/alatku/jpg-ke-pdf.html): Ubah foto atau gambar jadi PDF ukuran A4 atau F4.
 - [PDF ke JPG](https://rahmat24434.github.io/alatku/pdf-ke-jpg.html): Ubah setiap halaman PDF jadi gambar JPG atau PNG.
-- [PDF ke Word](https://rahmat24434.github.io/alatku/pdf-ke-word.html): Ambil teks PDF ke file Word (.docx) agar bisa diedit.
+- [PDF ke Word](https://rahmat24434.github.io/alatku/pdf-ke-word.html): Ubah PDF jadi Word (.docx) yang bisa diedit dengan tata letak tetap (paragraf, tabel, garis, logo, gambar).
 - [Nomor Halaman PDF](https://rahmat24434.github.io/alatku/nomor-halaman-pdf.html): Tambahkan nomor halaman di posisi dan format pilihanmu.
 - [Watermark PDF](https://rahmat24434.github.io/alatku/watermark-pdf.html): Beri tanda seperti RAHASIA atau SALINAN di setiap halaman.
 
