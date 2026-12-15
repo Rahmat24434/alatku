@@ -620,45 +620,124 @@
     z.file('word/document.xml', X + '<w:document xmlns:w="' + W + '"><w:body>' + body + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>');
     return z.generateAsync({ type: 'blob', compression: 'DEFLATE', compressionOptions: { level: 6 }, mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
   }
+  // Mesin tata letak dimuat hanya saat dipakai (berkas terpisah agar alat PDF lain tetap ringan).
+  var WORD_JS = 'pdf-word.js?v=20261215a', wordLib = null;
+  function loadWordEngine() {
+    if (window.AlatkuPdfWord) return Promise.resolve(window.AlatkuPdfWord);
+    if (wordLib) return wordLib;
+    wordLib = new Promise(function (res, rej) {
+      var sc = document.createElement('script');
+      sc.src = A.url(WORD_JS);
+      sc.onload = function () { if (window.AlatkuPdfWord) res(window.AlatkuPdfWord); else { wordLib = null; rej(A.userError('Mesin konversi gagal dimuat. Muat ulang halaman lalu coba lagi.')); } };
+      sc.onerror = function () { wordLib = null; rej(A.userError('Mesin konversi gagal dimuat. Periksa koneksi internet lalu coba lagi.')); };
+      document.head.appendChild(sc);
+    });
+    return wordLib;
+  }
+  // Membuka PDF dengan nama huruf asli (dibutuhkan untuk memilih huruf yang sama di Word).
+  async function openPdfWithFonts(bytes, root, st) {
+    var po = A.pdfOptions;
+    A.pdfOptions = function () { var o = po(); o.fontExtraProperties = true; return o; };
+    try { return await A.openPdf(bytes, root, st); } finally { A.pdfOptions = po; }
+  }
   A.register('pdf-ke-word', function (root, p) {
     var u = parts(root), st = pdfInput(root, { engine: 'pdfjs' });
+    var hint = q(root, '[data-mode-hint]');
+    var HINTS = {
+      tata: 'Susunan tetap seperti PDF: paragraf, perataan, tab, tabel, garis, logo, gambar, ukuran kertas, dan pergantian halaman. Teksnya bisa langsung diedit di Word.',
+      teks: 'Hanya teks yang diambil, tanpa tata letak. Cocok untuk menyalin isi dokumen.',
+    };
+    var mode = A.seg(root, 'mode', function (v) { if (hint) hint.textContent = HINTS[v]; u.run.textContent = v === 'teks' ? 'Ambil Teks' : 'Ubah ke Word'; });
+    if (hint) hint.textContent = HINTS[mode.value];
+    u.run.textContent = mode.value === 'teks' ? 'Ambil Teks' : 'Ubah ke Word';
+
+    async function textOnly() {
+      var doc = await A.openPdf(st.bytes, root, st), pages = [], join = byId(p, 'join').checked, chars = 0;
+      try {
+        for (var i = 1; i <= doc.numPages; i++) {
+          u.prog.set((i - 1) / doc.numPages, 'Mengambil teks halaman ' + i + ' dari ' + doc.numPages + '…');
+          var page = await doc.getPage(i), tc = await page.getTextContent();
+          var lines = textLines(tc.items);
+          page.cleanup();
+          var paras = join ? joinLines(lines) : lines.filter(function (l) { return l; });
+          paras.forEach(function (t) { chars += t.length; });
+          pages.push(paras);
+        }
+      } finally { A.closePdf(doc); }
+      if (chars < 3) {
+        A.msg(u.msg, 'PDF ini tidak memiliki teks yang bisa diambil. Kemungkinan isinya hasil scan atau foto (berupa gambar). Pilih "Tata letak sama" untuk memasukkannya ke Word sebagai gambar; pembacaan teks dari gambar (OCR) belum tersedia di sini.', 'warn');
+        return;
+      }
+      u.prog.set(1, 'Menyusun file Word…');
+      var text = pages.map(function (ps) { return ps.join(join ? '\n\n' : '\n'); }).join('\n\n');
+      var docx = await buildDocx(pages), b = base(st.file.name);
+      var words = (text.match(/\S+/g) || []).length;
+      var ta = A.h('textarea', { class: 'textout', readonly: true, 'aria-label': 'Pratinjau teks hasil' });
+      ta.value = text;
+      A.result(u.out, {
+        chip: { text: 'Teks terambil', kind: 'good' }, detail: pages.length + ' halaman · ' + A.num(words) + ' kata',
+        body: [A.h('p', { class: 'hint', text: 'Hanya teks yang diambil; tata letak, tabel, dan gambar asli tidak ikut. Pilih "Tata letak sama" bila susunannya perlu dipertahankan.' }), ta],
+        buttons: [
+          { label: 'Unduh Word (.docx)', onClick: function () { A.save(docx, b + '.docx'); } },
+          { label: 'Unduh teks (.txt)', ghost: true, onClick: function () { A.save(new Blob([text], { type: 'text/plain;charset=utf-8' }), b + '.txt'); } },
+          { label: 'Salin teks', ghost: true, onClick: function () { A.copy(text); } },
+        ],
+      });
+    }
+
+    async function layout() {
+      u.prog.set(0, 'Menyiapkan mesin konversi…');
+      var W = await loadWordEngine();
+      var doc = await openPdfWithFonts(st.bytes, root, st), res;
+      try {
+        res = await W.convert(doc, {
+          title: base(st.file.name),
+          onProgress: function (i, n) {
+            if (i > n) u.prog.set(0.98, 'Menyusun file Word…');
+            else u.prog.set((i - 1) / n, 'Menganalisis tata letak halaman ' + i + ' dari ' + n + '…');
+          },
+        });
+      } finally { A.closePdf(doc); }
+      var s2 = res.stats, b = base(st.file.name), text = res.text;
+      var words = (text.match(/\S+/g) || []).length;
+      var notes = [];
+      if (words) {
+        notes.push('Paragraf, perataan, inden, tab, tabel (termasuk sel gabung dan warna sel), garis, logo, dan gambar ditempatkan seperti di PDF. Teks tetap bisa diedit.');
+        if (res.font) notes.push('Huruf utama: ' + res.font + '. Jika huruf ini belum terpasang di komputer, Word memakai huruf pengganti sehingga letak baris bisa sedikit bergeser.');
+      }
+      if (s2.scan) notes.push((s2.scan === s2.pages ? 'Semua halaman' : s2.scan + ' halaman') + ' berupa hasil scan/foto tanpa teks, jadi dimasukkan sebagai gambar utuh agar tampilannya tetap sama. Pembacaan teks dari gambar (OCR) belum tersedia di sini.');
+      if (s2.ocr) notes.push(s2.ocr + ' halaman hasil scan sudah memiliki lapisan teks (OCR); teks itu dijadikan teks Word yang bisa diedit, tanpa gambar scannya.');
+      if (s2.rotated) notes.push(s2.rotated + ' halaman yang teksnya miring diputar agar teks tegak.');
+      if (s2.failed) notes.push(s2.failed + ' halaman terlalu rumit untuk dianalisis, jadi dimasukkan sebagai gambar utuh.');
+      var allScan = s2.scan && s2.scan === s2.pages;
+      var detail = [s2.pages + ' halaman'];
+      if (words) detail.push(A.num(words) + ' kata');
+      if (s2.tables) detail.push(s2.tables + ' tabel');
+      if (s2.images) detail.push(s2.images + ' gambar');
+      var body = notes.map(function (t) { return A.h('p', { class: 'hint', text: t }); });
+      var buttons = [{ label: 'Unduh Word (.docx)', onClick: function () { A.save(res.blob, b + '.docx'); } }];
+      if (words) {
+        var ta = A.h('textarea', { class: 'textout', readonly: true, 'aria-label': 'Pratinjau teks hasil' });
+        ta.value = text;
+        body.push(ta);
+        buttons.push({ label: 'Salin teks', ghost: true, onClick: function () { A.copy(text); } });
+        buttons.push({ label: 'Unduh teks (.txt)', ghost: true, onClick: function () { A.save(new Blob([text], { type: 'text/plain;charset=utf-8' }), b + '.txt'); } });
+      }
+      A.result(u.out, {
+        chip: allScan ? { text: 'Berupa gambar', kind: 'warn' } : { text: 'Siap diunduh', kind: 'good' },
+        detail: detail.join(' · ') + ' · ' + A.bytes(res.blob.size),
+        body: body, buttons: buttons,
+      });
+    }
+
     u.run.addEventListener('click', async function () {
       if (!st.ok) return;
       A.msg(u.msg, '');
       u.out.hidden = true;
       A.busy(u.run, true);
       try {
-        var doc = await A.openPdf(st.bytes, root, st), pages = [], join = byId(p, 'join').checked, chars = 0;
-        try {
-          for (var i = 1; i <= doc.numPages; i++) {
-            u.prog.set((i - 1) / doc.numPages, 'Mengambil teks halaman ' + i + ' dari ' + doc.numPages + '…');
-            var page = await doc.getPage(i), tc = await page.getTextContent();
-            var lines = textLines(tc.items);
-            page.cleanup();
-            var paras = join ? joinLines(lines) : lines.filter(function (l) { return l; });
-            paras.forEach(function (t) { chars += t.length; });
-            pages.push(paras);
-          }
-        } finally { A.closePdf(doc); }
-        if (chars < 3) {
-          A.msg(u.msg, 'PDF ini tidak memiliki teks yang bisa diambil. Kemungkinan isinya hasil scan atau foto (berupa gambar). Pembacaan teks dari gambar (OCR) belum tersedia di sini.', 'warn');
-          return;
-        }
-        u.prog.set(1, 'Menyusun file Word…');
-        var text = pages.map(function (ps) { return ps.join(join ? '\n\n' : '\n'); }).join('\n\n');
-        var docx = await buildDocx(pages), b = base(st.file.name);
-        var words = (text.match(/\S+/g) || []).length;
-        var ta = A.h('textarea', { class: 'textout', readonly: true, 'aria-label': 'Pratinjau teks hasil' });
-        ta.value = text;
-        A.result(u.out, {
-          chip: { text: 'Teks terambil', kind: 'good' }, detail: pages.length + ' halaman · ' + A.num(words) + ' kata',
-          body: [A.h('p', { class: 'hint', text: 'Hanya teks yang diambil; tata letak, tabel, dan gambar asli tidak ikut.' }), ta],
-          buttons: [
-            { label: 'Unduh Word (.docx)', onClick: function () { A.save(docx, b + '.docx'); } },
-            { label: 'Unduh teks (.txt)', ghost: true, onClick: function () { A.save(new Blob([text], { type: 'text/plain;charset=utf-8' }), b + '.txt'); } },
-            { label: 'Salin teks', ghost: true, onClick: function () { A.copy(text); } },
-          ],
-        });
+        if (mode.value === 'teks') await textOnly();
+        else await layout();
       } catch (e) {
         A.msg(u.msg, A.pdfError(e), 'crit');
       } finally {
