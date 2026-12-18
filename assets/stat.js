@@ -2,8 +2,8 @@
    (Alatku, Hitungku, SiapCPNS, CVku, PasFotoku, Suratku, Psikotesku, Tanahku, Pangkatku, Bendaharaku).
 
    Dicatat di GoatCounter tanpa cookie: alamat halaman, judul, situs perujuk, lebar layar,
-   penanda pemakaian fitur, klik ke halaman dukungan Saweria, dan penekanan tombol bagikan hasil
-   (masing-masing sekali per kunjungan halaman). Isi file, isian formulir, dan hasil
+   penanda pemakaian fitur, klik ke halaman dukungan Saweria, penekanan tombol bagikan hasil, dan klik
+   tautan bertanda data-stat (masing-masing sekali per kunjungan halaman). Isi file, isian formulir, dan hasil
    hitungan TIDAK PERNAH dikirim. Dasbor: https://<KODE>.goatcounter.com
 
    Pemilik situs: buka halaman mana pun dengan akhiran #toggle-goatcounter (contoh:
@@ -100,8 +100,12 @@
   d.addEventListener('click', function (e) {
     var b = e.target && e.target.closest ? e.target.closest('button, a, [role="button"], input[type="submit"], input[type="button"]') : null;
     if (!b) return;
+    // tombol atau tautan bertanda data-stat dicatat dengan namanya sendiri, misalnya promo-siapcpns
+    var nama = b.hasAttribute('data-stat') ? (b.getAttribute('data-stat') || '').replace(/[^a-z0-9-]/gi, '').slice(0, 30) : '';
+    if (nama) peristiwa(nama, 'Klik ' + nama);
     // klik ke halaman dukungan Saweria dicatat di mana pun tautannya (termasuk header dan footer)
     if (b.tagName === 'A' && /(^|\.)saweria\.co$/i.test(b.hostname || '')) { peristiwa('saweria', 'Saweria'); return; }
+    if (nama) return;
     // tombol "Bagikan hasil" (Psikotesku, SiapCPNS) ditandai data-bagikan; isi hasilnya tidak ikut dikirim
     if (b.hasAttribute('data-bagikan')) { peristiwa('bagikan', 'Bagikan'); return; }
     if (luar(b)) return;
