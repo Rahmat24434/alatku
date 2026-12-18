@@ -2,7 +2,7 @@
    (Alatku, Hitungku, SiapCPNS, CVku, PasFotoku, Suratku, Psikotesku, Tanahku, Pangkatku, Bendaharaku).
 
    Dicatat di GoatCounter tanpa cookie: alamat halaman, judul, situs perujuk, lebar layar,
-   dan penanda pemakaian fitur (sekali per kunjungan halaman). Isi file, isian formulir, dan hasil
+   penanda pemakaian fitur, dan klik ke halaman dukungan Saweria (masing-masing sekali per kunjungan halaman). Isi file, isian formulir, dan hasil
    hitungan TIDAK PERNAH dikirim. Dasbor: https://<KODE>.goatcounter.com
 
    Pemilik situs: buka halaman mana pun dengan akhiran #toggle-goatcounter (contoh:
@@ -98,7 +98,10 @@
   d.addEventListener('input', isian, true);
   d.addEventListener('click', function (e) {
     var b = e.target && e.target.closest ? e.target.closest('button, a, [role="button"], input[type="submit"], input[type="button"]') : null;
-    if (!b || luar(b)) return;
+    if (!b) return;
+    // klik ke halaman dukungan Saweria dicatat di mana pun tautannya (termasuk header dan footer)
+    if (b.tagName === 'A' && /(^|\.)saweria\.co$/i.test(b.hostname || '')) { peristiwa('saweria', 'Saweria'); return; }
+    if (luar(b)) return;
     var teks = ((b.textContent || b.value || b.getAttribute('aria-label') || '') + '').replace(/\s+/g, ' ').trim().slice(0, 80);
     if (b.tagName === 'A') {
       var href = b.getAttribute('href') || '';
