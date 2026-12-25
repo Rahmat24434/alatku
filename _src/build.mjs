@@ -29,6 +29,7 @@ export const KATEGORI = [
   ['txt', 'Teks & Tulisan', 'Huruf unik, simbol, aksara, dan daftar pustaka'],
   ['hit', 'Kalkulator', 'Uang, listrik, kesehatan, sekolah, dan satuan'],
   ['acak', 'Undian & Kelas', 'Spin, arisan, bagi kelompok, dan soal cetak'],
+  ['main', 'Game & Kuis', 'Permainan kelas untuk papan interaktif, laptop, dan HP'],
   ['waktu', 'Waktu', 'Stopwatch, timer, jam, dan hitung mundur'],
   ['uji', 'Tes Perangkat', 'Cek keyboard, layar, kamera, mikrofon, dan internet'],
   ['ref', 'Kode & Layanan', 'Kode bank, plat nomor, dan situs resmi'],
@@ -291,6 +292,35 @@ tulis('untukmu.html', `<!DOCTYPE html>
 <div id="p"><noscript><div class="kosong"><p>Nyalakan JavaScript di browsermu untuk membuka ucapan ini.</p></div></noscript></div>
 <script src="assets/kejutan.js?v=${v('kejutan.js')}"></script>
 <script>(function(){var p=document.getElementById('p'),d=Kejutan.baca(location.hash);if(d){if(d.untuk)document.title='Untuk '+d.untuk;document.querySelector('meta[name=theme-color]').content=Kejutan.TEMA[d.tema].w[0];Kejutan.buka(p,d,{})}else{p.innerHTML='<div class="kosong"><p>Tautan ucapan ini tidak lengkap. Minta pengirimnya menyalin ulang, atau buat ucapanmu sendiri.</p><a href="kartu-ucapan-online.html">Buat ucapan</a></div>'}addEventListener('hashchange',function(){location.reload()});try{if(d&&location.hostname==='urusanku.id'&&localStorage.getItem('skipgc')!=='t')new Image().src='https://rahmat24434.goatcounter.com/count?p=%2Falatku%2Funtukmu.html&t=Ucapan%20dibuka&rnd='+Math.random().toString(36).slice(2)}catch(e){}})()</script>
+</body>
+</html>
+`);
+
+// ---------- halaman yang dibuka peserta kuis (isinya di belakang tanda #) ----------
+tulis('kuis.html', `<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuis</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Ada kuis untukmu">
+<meta property="og:description" content="Buka tautannya, isi nama, lalu kerjakan.">
+<meta property="og:image" content="${DASAR}assets/og-kuis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e2a5a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=${v('style.css')}">
+<style>html,body{margin:0;min-height:100%;background:#1e2a5a}.kosong{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;color:#fff;font-size:18px}.kosong a{background:#ffd166;color:#1e2a5a;font-weight:700;text-decoration:none;padding:.7em 1.5em;border-radius:99px}</style>
+</head>
+<body>
+<noscript><div class="kosong"><p>Nyalakan JavaScript di browsermu untuk membuka kuis ini.</p></div></noscript>
+<script>window.Alatku={$$:function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))},h:function(t,a,k){var e=document.createElement(t);Object.keys(a||{}).forEach(function(n){var v=a[n];if(v==null||v===false)return;if(n==='text')e.textContent=v;else if(n==='html')e.innerHTML=v;else if(n==='class')e.className=v;else if(n.slice(0,2)==='on'&&typeof v==='function')e.addEventListener(n.slice(2),v);else e.setAttribute(n,v===true?'':v)});(k||[]).forEach(function(c){if(c!=null)e.appendChild(typeof c==='string'?document.createTextNode(c):c)});return e}}</script>
+<script src="assets/main-inti.js?v=${v('main-inti.js')}"></script>
+<script src="assets/t-main-kuis.js?v=${v('t-main-kuis.js')}"></script>
+<script>Alatku.main.kuis.baca(location.hash).then(function(k){if(k){document.title=k.judul||'Kuis';Alatku.main.kuis.main(k,{polos:true})}else{var d=document.createElement('div');d.className='kosong';d.innerHTML='<p>Tautan kuis ini tidak lengkap. Minta pembuatnya menyalin ulang tautannya.</p><a href="buat-kuis.html">Buat kuis sendiri</a>';document.body.appendChild(d)}try{if(k&&location.hostname==='urusanku.id'&&localStorage.getItem('skipgc')!=='t')new Image().src='https://rahmat24434.goatcounter.com/count?p=%2Falatku%2Fkuis.html&t=Kuis%20dibuka&rnd='+Math.random().toString(36).slice(2)}catch(e){}});addEventListener('hashchange',function(){location.reload()})</script>
 </body>
 </html>
 `);

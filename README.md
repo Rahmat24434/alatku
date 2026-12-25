@@ -1,6 +1,6 @@
 # Alatku
 
-365 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+372 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -351,6 +351,16 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Pembuat TTS](https://urusanku.id/alatku/teka-teki-silang.html): Buat teka-teki silang dari kata dan petunjukmu.
 - [Pembuat Cari Kata](https://urusanku.id/alatku/cari-kata.html): Kotak huruf untuk mencari kata tersembunyi.
 - [Sudoku](https://urusanku.id/alatku/sudoku.html): Main sudoku tiga tingkat atau cetak soalnya.
+
+**Game & Kuis**
+
+- [Tarik Tambang Matematika](https://urusanku.id/alatku/tarik-tambang-matematika.html): Dua tim adu cepat berhitung, talinya ikut tertarik.
+- [Tarik Tambang Kuis](https://urusanku.id/alatku/tarik-tambang-kuis.html): Cerdas cermat dua tim, soalnya bisa buatan sendiri.
+- [Ular Tangga](https://urusanku.id/alatku/ular-tangga.html): 1 sampai 6 pemain, papannya baru setiap main, bisa pakai soal.
+- [Mancing Kata](https://urusanku.id/alatku/mancing-kata.html): Pancing ikan yang membawa kata, huruf, atau angka yang tepat.
+- [Puzzle Foto](https://urusanku.id/alatku/puzzle-foto.html): Ubah fotomu jadi puzzle 12 sampai 150 keping.
+- [Buat Kuis Online](https://urusanku.id/alatku/buat-kuis.html): Tulis soal, bagikan tautannya, nilai langsung keluar.
+- [Belajar Mengetik 10 Jari](https://urusanku.id/alatku/belajar-mengetik.html): 20 pelajaran bertahap dan game kata jatuh.
 
 **Waktu**
 
