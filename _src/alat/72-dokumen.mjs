@@ -62,7 +62,7 @@ ${LARI('Ubah ke PDF')}${P}`,
 ${LARI('Ubah ke PDF')}${P}`,
     how: ['Pilih file PowerPoint (.pptx).', 'Pilih jumlah slide per halaman. Untuk dibagikan lewat WhatsApp pakai 1, untuk dicetak pakai 4 atau 6.', 'Klik <strong>Ubah ke PDF</strong>, lihat hasilnya, lalu unduh.'],
     faq: [['Animasinya bagaimana?', 'PDF tidak punya animasi, jadi semua isi slide tampil sekaligus seperti saat slide sudah selesai diputar.'], ['Hurufnya bergeser sedikit, kenapa?', 'Biasanya karena slide memakai huruf khusus yang tidak umum. Buka lewat Chrome atau Edge di laptop yang punya huruf itu, lalu pilih <strong>Pakai huruf asli dari komputer ini</strong> setelah file diubah.'], ['Bisa untuk file .ppt lama?', 'Belum. Buka di PowerPoint atau Google Drive, simpan sebagai .pptx, lalu pilih di sini.'], ['Ukuran PDF-nya besar?', 'Slide dengan banyak foto memang besar. Perkecil dengan <a href="kompres-pdf.html">Kompres PDF</a>.'], PRIV],
-    terkait: ['pdf-ke-ppt', 'halaman-per-lembar', 'kompres-pdf', 'word-ke-pdf'],
+    terkait: ['edit-ppt', 'pdf-ke-ppt', 'buat-presentasi', 'halaman-per-lembar', 'kompres-pdf', 'word-ke-pdf'],
   },
   {
     id: 'csv-ke-excel', cat: 'doc', ikon: 'file-input', name: 'CSV ke Excel', short: 'CSV jadi XLSX rapi, nol di depan dan NIK tidak rusak.', kata: 'csv to excel xlsx convert csv berantakan satu kolom buka csv di excel pisah kolom titik koma tsv txt nik jadi e+15 angka nol hilang',

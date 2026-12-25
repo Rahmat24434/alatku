@@ -1,6 +1,6 @@
 # Alatku
 
-302 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+303 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -96,6 +96,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
 - [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 223 template.
 - [Buat Presentasi](https://urusanku.id/alatku/buat-presentasi.html): Slide untuk kantor, sekolah, sidang skripsi, dan proposal usaha.
+- [Edit PPT Online](https://urusanku.id/alatku/edit-ppt.html): Buka file PowerPoint, ubah isinya, lalu simpan lagi. Tanpa memasang apa pun.
 - [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
 - [Jedag Jedug (JJ) Foto](https://urusanku.id/alatku/jedag-jedug.html): Foto berganti pas di ketukan musik, 10 gaya.
 - [Gabung Video](https://urusanku.id/alatku/gabung-video.html): Satukan beberapa video dan foto jadi satu file.

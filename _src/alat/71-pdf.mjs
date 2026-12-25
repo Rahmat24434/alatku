@@ -75,7 +75,7 @@ ${LARI('Ubah ke Excel')}${P}`,
     panel: `${PDF('pdf-ke-ppt')}${KARTU}<div class="opts">${fSeg('cara', 'Hasil', [['edit', 'Tulisan bisa diedit'], ['gambar', 'Setiap halaman jadi gambar']], 'edit')}</div>${LARI('Ubah ke PowerPoint')}${P}`,
     how: ['Pilih PDF, misalnya paparan yang tersimpan sebagai PDF.', 'Pilih tulisan bisa diedit, atau gambar kalau yang penting tampilannya persis.', 'Klik <strong>Ubah ke PowerPoint</strong>, lalu buka di PowerPoint, WPS, atau Google Slides.'],
     faq: [['Kenapa hurufnya berbeda di komputerku?', 'PowerPoint memakai huruf yang terpasang di komputer. Kalau huruf aslinya tidak ada, dipakai huruf pengganti sehingga lebarnya bisa sedikit berubah.'], ['Bisakah memindahkan gambarnya satu per satu?', 'Tidak. Gambar, garis, dan latar menyatu sebagai satu gambar di belakang tulisan. Yang terpisah hanya kotak teksnya.'], PRIV],
-    terkait: ['pdf-ke-word', 'pdf-ke-jpg', 'pdf-ke-excel', 'kompres-dokumen'],
+    terkait: ['edit-ppt', 'buat-presentasi', 'pdf-ke-word', 'pdf-ke-jpg', 'pdf-ke-excel', 'kompres-dokumen'],
   },
   {
     id: 'scan-ke-pdf', cat: 'pdf', ikon: 'scan', name: 'Scan Dokumen ke PDF', short: 'Foto kertas jadi PDF lurus, putih, dan bersih.', kata: 'scan dokumen online pakai hp camscanner foto dokumen jadi pdf scanner kamera scan ktp ijazah',

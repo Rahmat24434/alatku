@@ -43,9 +43,11 @@
     ttd4: ['Tulisan 4', 'Alatku Ttd4', 'tulis-reenie-beanie.woff2', 400],
   });
   [['inter', 'Inter', 400, 'r'], ['interb', 'Inter tebal', 800, 'r'], ['lato', 'Lato', 400, 'r'], ['latob', 'Lato tebal', 900, 'r'], ['nunito', 'Nunito', 700, 'r'], ['quicksand', 'Quicksand', 700, 'r'], ['raleway', 'Raleway', 700, 'r'], ['josefin', 'Josefin Sans', 600, 'r'], ['comfortaa', 'Comfortaa', 700, 'r'], ['grotesk', 'Space Grotesk', 700, 'r'], ['spartan', 'League Spartan', 800, 't'], ['archivo', 'Archivo Black', 400, 't'], ['passion', 'Passion One', 700, 't'], ['titan', 'Titan One', 400, 't'], ['staat', 'Staatliches', 400, 't'], ['slab', 'Alfa Slab', 400, 't'], ['luckiest', 'Luckiest Guy', 400, 't'], ['bungee', 'Bungee', 400, 't'], ['baloo', 'Baloo', 800, 't'], ['robotoslab', 'Roboto Slab', 700, 'k'], ['merri', 'Merriweather', 400, 'k'], ['merrib', 'Merriweather tebal', 800, 'k'], ['dmserif', 'DM Serif', 400, 'k'], ['cormorant', 'Cormorant', 600, 'k'], ['italiana', 'Italiana', 400, 'k'], ['satisfy', 'Satisfy', 400, 's'], ['sacramento', 'Sacramento', 400, 's'], ['allura', 'Allura', 400, 's'], ['kaushan', 'Kaushan', 400, 's'], ['yellowtail', 'Yellowtail', 400, 's'], ['pinyon', 'Pinyon', 400, 's'], ['amatic', 'Amatic', 700, 's'], ['shadows', 'Shadows Into Light', 400, 's'], ['patrick', 'Patrick Hand', 400, 's'], ['indie', 'Indie Flower', 400, 's'], ['elite', 'Mesin tik', 400, 'u'], ['monoton', 'Monoton', 400, 'u'], ['orbitron', 'Orbitron', 800, 'u'], ['creepster', 'Creepster', 400, 'u'], ['fraktur', 'Fraktur', 700, 'u'], ['chewy', 'Chewy', 400, 'u'], ['amiri', 'Amiri (Arab)', 400, 'u']].forEach(function (z) { HURUF[z[0]] = [z[1], 'Alatku ' + z[1].replace(/[^\w ]/g, ''), 'huruf-' + z[0] + '.woff2', z[2], z[3]]; });
+  // huruf setara Office: lebar hurufnya sama, jadi PowerPoint yang dibuka di studio tidak berubah susunannya
+  [['calibri', 'Calibri (Carlito)', 'carlito', 'b i bi'], ['cambria', 'Cambria (Caladea)', 'caladea', 'b i bi'], ['georgia', 'Georgia (Gelasio)', 'gelasio', 'b i bi'], ['antiqua', 'Book Antiqua (Pagella)', 'pagella', 'b i bi'], ['gothic', 'Century Gothic (Adventor)', 'adventor', 'b'], ['bookman', 'Bookman (Bonum)', 'bonum', 'b'], ['schola', 'Century (Schola)', 'schola', 'b'], ['tahoma', 'Tahoma (DejaVu)', 'tahoma', 'b'], ['verdana', 'Verdana (DejaVu)', 'dejavu', 'b'], ['sempit', 'Arial Narrow', 'sempit', 'b'], ['corsiva', 'Corsiva (Chorus)', 'chorus', '']].forEach(function (z) { [''].concat(z[3] ? z[3].split(' ') : []).forEach(function (g) { HURUF[z[0] + g] = [z[1].replace(/( \(|$)/, (g[0] === 'b' ? ' tebal' : '') + (/i$/.test(g) ? ' miring' : '') + '$1'), 'Alatku ' + z[2] + g.toUpperCase(), 'dok/' + z[2] + '-' + (g || 'r') + '.ttf', g[0] === 'b' ? 700 : 400, 'o']; }); });
   // kelompok huruf: r rapi, t tebal untuk judul, k berkait, s tulisan tangan dan sambung, u unik
   Object.keys(HURUF).forEach(function (k) { if (!HURUF[k][4]) HURUF[k][4] = /^(montserrat|anton|bebas|oswald|bangers|righteous|fredoka)$/.test(k) ? 't' : /^(playfair|abril|cinzel|serif|serifb|serifi|serifbi)$/.test(k) ? 'k' : /^(lobster|pacifico|dancing|greatvibes|marker|caveat|ttd\d)$/.test(k) ? 's' : /^(pixel|mono|monob)$/.test(k) ? 'u' : 'r'; });
-  A.KEL_HURUF = [['', 'Semua'], ['t', 'Judul tebal'], ['r', 'Rapi'], ['k', 'Berkait'], ['s', 'Tulisan tangan'], ['u', 'Unik']];
+  A.KEL_HURUF = [['', 'Semua'], ['t', 'Judul tebal'], ['r', 'Rapi'], ['k', 'Berkait'], ['s', 'Tulisan tangan'], ['o', 'Office'], ['u', 'Unik']];
   var sudah = {};
   A.muatHuruf = function (k) {
     var h = HURUF[k];
@@ -61,26 +63,43 @@
   var uk = document.createElement('canvas').getContext('2d');
   // jarak antarhuruf (dalam em); browser lama yang belum mengenalnya memakai jarak biasa
   function jarakHuruf(c, j, u) { if ('letterSpacing' in c) c.letterSpacing = j ? (j * u).toFixed(2) + 'px' : '0px'; }
+  // ---------- gaya sebagian kata: o.rg = [[awal, akhir, { w: warna, b: tebal, i: miring, g: garis bawah, l: stabilo }]] menurut letak huruf di o.t ----------
+  function hurufGaya(f, m) { // huruf tebal dan miring yang asli kalau ada; kalau tidak, ditebalkan atau dimiringkan sendiri
+    var d = /^(sans|serif|calibri|cambria|georgia|antiqua)(b?i?)$/.exec(f), t = !!m.b, i = !!m.i; if (d) { var k = d[1] + (t || /b/.test(d[2]) ? 'b' : '') + (i || /i/.test(d[2]) ? 'i' : ''); if (HURUF[k]) return { f: k }; }
+    if (t && f === 'hanken') return { f: 'hankenb', condong: i }; if (t && !/b$/.test(f) && HURUF[f + 'b'] && HURUF[f + 'b'][3] >= 600) return { f: f + 'b', condong: i }; return { f: f, tbl: t && !(HURUF[f] && /b$/.test(f) && HURUF[f][3] >= 700 && /^(hanken|inter|lato|merri|mono|gothic|bookman|schola|tahoma|verdana|sempit)b$/.test(f)), condong: i };
+  }
+  function potongan(o, s, str) { var out = [], i = 0, n = str.length, R = o.rg || []; while (i < n) { var g = null, z = n; for (var q = 0; q < R.length; q++) { var a = R[q][0] - s, b = R[q][1] - s; if (a <= i && b > i) { g = R[q][2]; z = Math.min(n, b); break; } if (a > i) z = Math.min(z, a); } out.push([str.slice(i, z), g]); i = z; } return out; }
+  function lebarPotong(c, o, s, str, u) { var t = 0; potongan(o, s, str).forEach(function (p) { c.font = A.fontCss(p[1] ? hurufGaya(o.f, p[1]).f : o.f, u); t += c.measureText(p[0]).width; }); c.font = A.fontCss(o.f, u); return t; }
+  function urai(rg, n) { var h = new Array(n); (rg || []).forEach(function (r) { var s = JSON.stringify(r[2]); for (var i = Math.max(0, r[0]); i < Math.min(n, r[1]); i++) h[i] = s; }); return h; }
+  function padat(h) { var o = [], i = 0; while (i < h.length) { if (!h[i] || h[i] === '{}') { i++; continue; } var j = i; while (j < h.length && h[j] === h[i]) j++; o.push([i, j, JSON.parse(h[i])]); i = j; } return o.length ? o : undefined; }
+  // g: sifat yang dipasang; nilai null menghapus sifat itu
+  A.gayaiRentang = function (o, a, b, g) { var h = urai(o.rg, o.t.length); for (var i = Math.max(0, a); i < Math.min(b, h.length); i++) { var st = h[i] ? JSON.parse(h[i]) : {}, u = {}; Object.keys(g).forEach(function (k) { st[k] = g[k]; }); ['w', 'b', 'i', 'g', 'l'].forEach(function (k) { if (st[k]) u[k] = st[k]; }); h[i] = JSON.stringify(u); } o.rg = padat(h); return o.rg; };
+  // letak gaya ikut bergeser waktu tulisannya diubah: bagian depan dan belakang yang sama dipertahankan
+  A.geserRentang = function (rg, lama, baru) { if (!rg || !rg.length) return undefined; if (lama === baru) return rg; var p = 0, m = Math.min(lama.length, baru.length), s = 0; while (p < m && lama[p] === baru[p]) p++; while (s < m - p && lama[lama.length - 1 - s] === baru[baru.length - 1 - s]) s++; var h = urai(rg, lama.length), isi = p && h[p - 1] && (p >= lama.length - s || h[p] === h[p - 1] || !/\s/.test(baru[p] || '')) ? h[p - 1] : lama.length - s > p ? h[p] : undefined, o = h.slice(0, p); for (var i = 0; i < baru.length - p - s; i++) o.push(isi); return padat(o.concat(h.slice(lama.length - s, lama.length))); };
+  A.gayaDi = function (o, a, b) { var h = urai(o.rg, o.t.length), r = null; for (var i = a; i < Math.min(b, h.length); i++) { if (/\s/.test(o.t[i])) continue; var g = h[i] ? JSON.parse(h[i]) : {}; if (!r) r = Object.assign({}, g); else Object.keys(r).forEach(function (k) { if (r[k] !== g[k]) delete r[k]; }); } return r || {}; };
+  A.hurufRentang = function (o) { return (o.rg || []).map(function (r) { return hurufGaya(o.f, r[2]).f; }); }; A.potonganTeks = potongan; A.hurufGaya = hurufGaya;
+  // jarak dari tengah huruf (cara kanvas menulis) ke garis dasarnya, dalam em; dipakai saat mencocokkan letak dengan PDF dan PowerPoint
+  var td = {}; A.tengahHuruf = function (f) { if (td[f] != null) return td[f]; uk.font = A.fontCss(f, 100); uk.textBaseline = 'alphabetic'; var a = uk.measureText('x').fontBoundingBoxAscent; uk.textBaseline = 'middle'; var b = uk.measureText('x').fontBoundingBoxAscent; uk.textBaseline = 'alphabetic'; var v = a > 0 && b > 0 ? (a - b) / 100 : 0.32; if (document.fonts && document.fonts.check && document.fonts.check(A.fontCss(f, 20))) td[f] = v; return v; };
   function pecahBaris(o) {
     uk.font = A.fontCss(o.f, 100); jarakHuruf(uk, o.jarak, 100);
-    var ind = o.daftar ? (o.daftar === 'angka' ? (String(o.t).split('\n').length > 9 ? 200 : 152) : 124) : 0, batas = o.lebar ? Math.max(100, o.lebar / o.u * 100 - ind) : Infinity, out = [], tanda = [], no = 0;
-    String(o.kapital ? o.t.toUpperCase() : o.t).split('\n').forEach(function (p) { var n0 = out.length, isi = p.trim(); if (o.daftar) p = p.replace(/^\s+/, '');
-      var kata = p.split(' '), b = '';
+    var ind = o.daftar ? (o.daftar === 'angka' ? (String(o.t).split('\n').length > 9 ? 200 : 152) : 124) : 0, batas = o.lebar ? Math.max(100, o.lebar / o.u * 100 - ind) : Infinity, out = [], tanda = [], no = 0, po = [], op = 0, rg = o.rg && o.rg.length; function lb(t, s) { return rg ? lebarPotong(uk, o, s, t, 100) : uk.measureText(t).width; }
+    String(o.kapital ? o.t.toUpperCase() : o.t).split('\n').forEach(function (p) { var n0 = out.length, isi = p.trim(), p0 = op; op += p.length + 1; if (o.daftar) { p0 += p.length; p = p.replace(/^\s+/, ''); p0 -= p.length; }
+      var kata = p.split(' '), b = '', sb = p0, pw = p0;
       kata.forEach(function (w) {
-        var c = b ? b + ' ' + w : w;
-        if (b && uk.measureText(c).width > batas) { out.push(b); b = w; } else b = c;
+        var c = b ? b + ' ' + w : w; if (!b) sb = pw;
+        if (b && lb(c, sb) > batas) { out.push(b); po.push(sb); b = w; sb = pw; } else b = c; pw += w.length + 1;
         // kata yang lebih panjang dari batas dipotong per huruf
-        while (uk.measureText(b).width > batas && b.length > 1) { var n = b.length - 1; while (n > 1 && uk.measureText(b.slice(0, n)).width > batas) n--; out.push(b.slice(0, n)); b = b.slice(n); }
+        while (lb(b, sb) > batas && b.length > 1) { var n = b.length - 1; while (n > 1 && lb(b.slice(0, n), sb) > batas) n--; out.push(b.slice(0, n)); po.push(sb); b = b.slice(n); sb += n; }
       });
-      out.push(b); if (ind) for (var q = n0; q < out.length; q++) tanda.push(q > n0 || !isi ? '' : o.daftar === 'angka' ? ++no + '.' : o.daftar);
+      out.push(b); po.push(sb); if (ind) for (var q = n0; q < out.length; q++) tanda.push(q > n0 || !isi ? '' : o.daftar === 'angka' ? ++no + '.' : o.daftar);
     });
-    if (ind) { o.dft = tanda; o.ind = ind / 100; } else if (o.dft) { delete o.dft; delete o.ind; }
+    if (rg) o.po = po; else if (o.po) delete o.po; if (ind) { o.dft = tanda; o.ind = ind / 100; } else if (o.dft) { delete o.dft; delete o.ind; }
     return out;
   }
   A.ukurTeks = function (o) {
     o.br = pecahBaris(o);
     var w = 0;
-    o.br.forEach(function (b) { w = Math.max(w, uk.measureText(b).width); });
+    o.br.forEach(function (b, i) { w = Math.max(w, o.po ? lebarPotong(uk, o, o.po[i], b, 100) : uk.measureText(b).width); });
     var pad = o.latar ? 0.28 : 0.06;
     o.w = Math.max(o.u * 0.4, w * o.u / 100 + o.u * pad * 2 + (o.dft ? o.ind * o.u : 0));
     o.h = o.br.length * o.u * (o.spasi || 1.22) + (o.latar ? o.u * 0.18 : 0);
@@ -138,7 +157,7 @@
     var rata = o.dft ? 'left' : o.rata || 'center', pad = o.latar ? o.u * 0.28 : o.u * 0.06, tx = rata === 'left' ? -w / 2 + pad : rata === 'right' ? w / 2 - pad : 0, lh = o.u * (o.spasi || 1.22), y0 = -(o.br.length - 1) / 2 * lh, m = c.getTransform(), sk = Math.hypot(m.a, m.b) || 1; // bayangan kanvas tidak ikut skala, jadi dihitung sendiri
     if (o.condong) c.transform(1, 0, -0.21, 1, 0, 0);
     c.font = A.fontCss(o.f, o.u); c.textBaseline = 'middle'; c.lineJoin = 'round'; c.textAlign = 'left'; jarakHuruf(c, o.bs ? 0 : o.jarak, o.u);
-    var lebar = o.br.map(function (b) { return c.measureText(b).width - (o.bs ? 0 : (o.jarak || 0) * o.u); }), awal = lebar.map(function (l) { return rata === 'left' ? tx : rata === 'right' ? tx - l : -l / 2; }), sisa = o.tampil == null ? Infinity : o.tampil, ke = 0; if (o.dft) awal = awal.map(function (v) { return v + o.ind * o.u; });
+    var rg = o.po && !o.bs, lebar = o.br.map(function (b, i) { return (rg ? lebarPotong(c, o, o.po[i], b, o.u) : c.measureText(b).width) - (o.bs ? 0 : (o.jarak || 0) * o.u); }), awal = lebar.map(function (l) { return rata === 'left' ? tx : rata === 'right' ? tx - l : -l / 2; }), sisa = o.tampil == null ? Infinity : o.tampil, ke = 0; if (o.dft) awal = awal.map(function (v) { return v + o.ind * o.u; });
     if (o.bs) { /* teks melengkung tidak memakai kotak latar */ } else if (o.latar && o.baris) { c.fillStyle = o.latar; o.br.forEach(function (b, i) { if (!b.trim() || sisa <= 0) return; var n = sisa === Infinity ? lebar[i] : lebar[i] * Math.min(1, sisa / Math.max(1, b.length)); sisa -= b.length + 1; kotakBulat(c, awal[i] - pad, y0 + i * lh - lh / 2 - o.u * 0.03, n + pad * 2, lh + o.u * 0.06, o.u * 0.2); c.fill(); }); sisa = o.tampil == null ? Infinity : o.tampil; }
     else if (o.latar) { c.fillStyle = o.latar; kotakBulat(c, -w / 2, -h / 2, w, h, o.u * 0.22); c.fill(); }
     function tulis(b, x, y, warna, polos) {
@@ -152,16 +171,21 @@
       c.fillText(b, x, y); c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetY = 0;
     }
     var nHuruf = 0, iHuruf = 0; if (o.huruf) nHuruf = o.br.join('').replace(/ /g, '').length; // animasi per huruf
-    function satu(k, x, y, cw) { var z = o.huruf(iHuruf++, nHuruf) || {}; if (z.a != null && z.a <= 0.004) return; var a0 = c.globalAlpha; c.save(); c.translate(x + (z.x || 0) * o.u, y + (z.y || 0) * o.u); if (z.r) c.rotate(z.r); c.scale((z.s == null ? 1 : z.s) * (z.sx == null ? 1 : z.sx), z.s == null ? 1 : z.s); if (z.a != null) c.globalAlpha = a0 * z.a; tulis(z.t || k, -cw / 2, 0, z.w || null); c.restore(); }
+    function berwarna(b, i, x, y) { // baris yang sebagian katanya bergaya lain: stabilo dulu, lalu tulisannya
+      var P = potongan(o, o.po[i], b), xs = [], xx = x; P.forEach(function (p) { var g = p[1], hg = g && hurufGaya(o.f, g); if (hg) c.font = A.fontCss(hg.f, o.u); var lw = c.measureText(p[0]).width; xs.push([xx, lw, hg]); if (g && g.l) { c.fillStyle = g.l; kotakBulat(c, xx - o.u * 0.05, y - o.u * 0.55, lw + o.u * 0.1, o.u * 1.12, o.u * 0.12); c.fill(); } xx += lw; if (hg) c.font = A.fontCss(o.f, o.u); });
+      P.forEach(function (p, n) { var g = p[1], q = xs[n], hg = q[2], t0 = o.tbl; if (!g) { tulis(p[0], q[0], y, null); return; } c.font = A.fontCss(hg.f, o.u); if (hg.tbl) o.tbl = true; if (hg.condong) { c.save(); c.transform(1, 0, -0.21, 1, 0.21 * y, 0); } tulis(p[0], q[0], y, g.w || null); if (hg.condong) c.restore(); if (t0) o.tbl = t0; else delete o.tbl; if (g.g) { c.fillStyle = g.w || o.warna; c.fillRect(q[0], y + o.u * 0.44, q[1], Math.max(1, o.u * 0.06)); } c.font = A.fontCss(o.f, o.u); });
+    }
+    function warnaKe(i, n) { if (!rg) return null; var g = potongan(o, o.po[i] + n, o.br[i][n] || ' ')[0]; return g && g[1] && g[1].w || null; }
+    function satu(k, x, y, cw, wr) { var z = o.huruf(iHuruf++, nHuruf) || {}; if (z.a != null && z.a <= 0.004) return; var a0 = c.globalAlpha; c.save(); c.translate(x + (z.x || 0) * o.u, y + (z.y || 0) * o.u); if (z.r) c.rotate(z.r); c.scale((z.s == null ? 1 : z.s) * (z.sx == null ? 1 : z.sx), z.s == null ? 1 : z.s); if (z.a != null) c.globalAlpha = a0 * z.a; tulis(z.t || k, -cw / 2, 0, z.w || wr || null); c.restore(); }
     if (o.bs) { o.bs.forEach(function (q) { c.save(); c.translate(q[1], q[2]); c.rotate(q[3]); if (o.huruf) satu(q[0], 0, 0, q[4]); else tulis(q[0], -q[4] / 2, 0, null); c.restore(); }); return; }
-    if (o.huruf) { o.br.forEach(function (b, i) { var z = Array.from(b), y = y0 + i * lh, sb = 0; z.forEach(function (k, n) { var kn = c.measureText(z.slice(0, n + 1).join('')).width, cw = kn - sb; if (k !== ' ') satu(k, awal[i] + sb + cw / 2, y, cw); sb = kn; }); }); return; }
+    if (o.huruf) { o.br.forEach(function (b, i) { var z = Array.from(b), y = y0 + i * lh, sb = 0; z.forEach(function (k, n) { var kn = c.measureText(z.slice(0, n + 1).join('')).width, cw = kn - sb; if (k !== ' ') satu(k, awal[i] + sb + cw / 2, y, cw, warnaKe(i, z.slice(0, n).join('').length)); sb = kn; }); }); return; }
     o.br.forEach(function (b, i) {
       var y = y0 + i * lh, x = awal[i], utuh = b;
       if (sisa <= 0) return; if (o.dft && o.dft[i] && (o.kata == null || ke < o.kata)) tandaDaftar(c, o, o.dft[i], tx, y);
       if (sisa !== Infinity) { b = Array.from(b).slice(0, sisa).join(''); sisa -= utuh.length + 1; if (!b) return; }
       if (o.sorot || o.kata != null) { utuh.split(' ').forEach(function (k, n, z) { var u = ke++, x1 = x + (n ? c.measureText(z.slice(0, n).join(' ') + ' ').width : 0), lw; if (!k || o.kata != null && u >= o.kata) return; var kena = o.sorot && o.sorot.i === u; if (kena && o.sorot.l) { lw = c.measureText(k).width; c.fillStyle = o.sorot.l; kotakBulat(c, x1 - o.u * 0.14, y - lh * 0.47, lw + o.u * 0.28, lh * 0.94, o.u * 0.18); c.fill(); } tulis(k, x1, y, kena ? o.sorot.w : null, kena && o.sorot.l); }); }
-      else tulis(b, x, y, null);
-      if (o.garis) { c.fillStyle = o.warna; c.fillRect(x, y + o.u * 0.44, c.measureText(b).width, Math.max(1, o.u * 0.06)); }
+      else if (rg) berwarna(b, i, x, y); else tulis(b, x, y, null);
+      if (o.garis) { c.fillStyle = o.warna; c.fillRect(x, y + o.u * 0.44, rg ? lebar[i] : c.measureText(b).width, Math.max(1, o.u * 0.06)); }
     });
     if (o.kilap > 0 && o.kilap < 1) { var kx = -w * 0.8 + w * 1.6 * o.kilap, kg = c.createLinearGradient(kx - o.u * 0.9, -o.u * 0.3, kx + o.u * 0.9, o.u * 0.3); kg.addColorStop(0, 'rgba(255,255,255,0)'); kg.addColorStop(0.5, 'rgba(255,255,255,.95)'); kg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = kg; o.br.forEach(function (b, i) { c.fillText(b, awal[i], y0 + i * lh); }); }
   }
