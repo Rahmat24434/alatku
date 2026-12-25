@@ -1,6 +1,6 @@
 # Alatku
 
-211 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+230 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -83,6 +83,28 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
 - [Favicon & ICO](https://urusanku.id/alatku/gambar-ke-ico.html): Ubah logo jadi ikon situs dan ikon Windows.
 - [Ukuran Foto 2R, 3R, 4R](https://urusanku.id/alatku/ukuran-foto.html): Tabel ukuran cetak foto dalam cm, inci, dan piksel.
+
+**Video & Audio**
+
+- [Kompres Video](https://urusanku.id/alatku/kompres-video.html): Perkecil ukuran video untuk WhatsApp, email, atau unggahan.
+- [Potong Video](https://urusanku.id/alatku/potong-video.html): Ambil bagian yang penting saja, bisa tanpa menurunkan kualitas.
+- [Video ke MP3](https://urusanku.id/alatku/video-ke-mp3.html): Ambil suara dari video jadi MP3, M4A, atau WAV.
+- [Potong MP3](https://urusanku.id/alatku/potong-mp3.html): Potong lagu dan rekaman dengan gelombang suara.
+- [Gabung MP3](https://urusanku.id/alatku/gabung-mp3.html): Satukan beberapa lagu atau rekaman jadi satu file.
+- [Ubah Format Audio](https://urusanku.id/alatku/konversi-mp3.html): M4A, WAV, OPUS, OGG, dan FLAC ke MP3 atau sebaliknya.
+- [Ubah Video ke MP4](https://urusanku.id/alatku/konversi-video-mp4.html): MOV iPhone, MKV, dan WebM jadi MP4 yang bisa dibuka di mana saja.
+- [Video ke GIF](https://urusanku.id/alatku/video-ke-gif.html): Potongan video jadi GIF bergerak.
+- [Hapus Suara Video](https://urusanku.id/alatku/hapus-suara-video.html): Bisukan video tanpa mengubah gambarnya.
+- [Hapus Vokal Lagu](https://urusanku.id/alatku/hapus-vokal.html): Lagu jadi karaoke, atau ambil vokalnya saja.
+- [Rekam Suara](https://urusanku.id/alatku/rekam-suara.html): Perekam suara online, simpan MP3 atau WAV.
+- [Rekam Layar](https://urusanku.id/alatku/rekam-layar.html): Rekam layar laptop dengan suara, hasilnya MP4.
+- [Suara ke Teks](https://urusanku.id/alatku/suara-ke-teks.html): Ketik pakai suara dalam bahasa Indonesia.
+- [Teks ke Suara](https://urusanku.id/alatku/teks-ke-suara.html): Teks dibacakan dalam bahasa Indonesia.
+- [Putar Video](https://urusanku.id/alatku/putar-video.html): Betulkan video yang miring, terbalik, atau seperti cermin.
+- [Ambil Gambar dari Video](https://urusanku.id/alatku/video-ke-jpg.html): Simpan adegan video jadi foto resolusi penuh.
+- [Buat Nada Dering](https://urusanku.id/alatku/nada-dering.html): Potong lagu jadi nada dering Android dan iPhone.
+- [Ubah Tempo dan Nada Lagu](https://urusanku.id/alatku/ubah-tempo-lagu.html): Percepat atau pelankan lagu, naik atau turunkan nadanya.
+- [Perbesar Volume MP3](https://urusanku.id/alatku/perbesar-volume-mp3.html): Keraskan rekaman yang pelan, tambah bas, tanpa pecah.
 
 **Teks & Tulisan**
 

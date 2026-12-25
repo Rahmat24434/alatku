@@ -711,3 +711,39 @@ p.big-out,p.pw-out{margin:0}
 .pra-pdf .lembar{position:relative;width:100%;max-width:900px;flex:none;background:#fff;box-shadow:0 1px 5px rgba(10,20,50,.2)}
 .pra-pdf .lembar canvas{display:block;width:100%;height:auto}
 .pra-pdf .no{position:absolute;right:8px;bottom:8px;padding:2px 8px;border-radius:999px;background:rgba(15,23,42,.72);color:#fff;font-size:12px;font-variant-numeric:tabular-nums}
+.pra-media{display:block;width:100%;max-height:62vh;border-radius:12px;background:#0b1020}
+audio.pra-media{background:none;height:48px}
+img.pra-media{width:auto;max-width:100%;margin:0 auto;background:none}
+.pemutar{display:grid;place-items:center;overflow:hidden;border-radius:12px;background:var(--surface-2)}
+.pemutar video{max-height:52vh}
+.panggung-putar{position:relative;display:block;margin:0 auto;background:#0b1020}
+.panggung-putar video{position:absolute;left:50%;top:50%;translate:-50% -50%;max-height:none;max-width:none;object-fit:contain;border-radius:0}
+[data-kerja]{gap:14px}
+.gw{position:relative;height:56px;border-radius:10px;background:var(--surface-2);touch-action:pan-y;user-select:none;margin:4px 12px}
+.gw.tinggi{height:84px}
+.gw-isi{position:absolute;inset:0;width:100%;height:100%;border-radius:10px}
+.gw-luar{position:absolute;top:0;bottom:0;background:color-mix(in srgb,var(--surface) 72%,transparent)}
+.gw-luar.kiri{left:0;border-radius:10px 0 0 10px}.gw-luar.kanan{right:0;border-radius:0 10px 10px 0}
+.gw-peg{position:absolute;top:-4px;bottom:-4px;width:16px;border-radius:6px;background:var(--accent);cursor:ew-resize;touch-action:none}
+.gw-peg::before{content:"";position:absolute;inset:0 -12px}
+.gw-peg::after{content:"";position:absolute;left:7px;top:32%;bottom:32%;width:2px;border-radius:2px;background:#fff}
+.gw-peg.kiri{translate:-100% 0}
+.gw-peg:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:2px}
+.gw-jarum{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--crit);pointer-events:none}
+.gw-isian{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:12px}
+.gw-isian>div{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.gw-wkt{display:flex;gap:4px}.gw-wkt input{width:96px;text-align:center;font-variant-numeric:tabular-nums}.gw-wkt .btn{min-width:38px;padding-inline:0;font-size:17px}
+.gw-dur output{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;line-height:44px}
+.galeri{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeri figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}.galeri img{display:block;width:100%;height:auto}.galeri figcaption{display:flex;align-items:center;gap:4px;padding:4px 4px 4px 10px;font-size:13px;font-variant-numeric:tabular-nums}.galeri figcaption span{flex:1}
+.perekam{display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 0}
+.tb-rekam{width:84px;height:84px;border-radius:50%;border:5px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer;padding:0}
+.tb-rekam i{width:56px;height:56px;border-radius:50%;background:#e0352b;transition:border-radius .18s,width .18s,height .18s}
+.tb-rekam[data-status=rekam] i,.tb-rekam[data-status=jeda] i{width:32px;height:32px;border-radius:7px}
+.tb-rekam[data-status=rekam]{border-color:#e0352b}.tb-rekam:disabled{opacity:.5}
+.rek-waktu{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums}
+.rek-meter{width:100%;height:64px;border-radius:10px;background:var(--surface-2)}
+.rek-daftar{display:flex;flex-direction:column;gap:12px}.rekaman{display:flex;flex-direction:column;gap:8px;padding:12px;border:1px solid var(--line);border-radius:12px}.rek-kpl{display:flex;align-items:center;gap:10px}.rek-kpl .hint{flex:1;margin:0}.rekaman select{width:auto}
+.rek-layar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}.rek-layar .rek-waktu{font-size:26px}
+.btn-bahaya{background:#d1332a!important;color:#fff!important}
+.sementara{min-height:1.5em;margin:0;color:var(--muted);text-align:center}

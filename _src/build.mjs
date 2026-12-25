@@ -55,6 +55,7 @@ const URUT = {
   pdf: 'kompres-pdf gabung-pdf pdf-ke-word word-ke-pdf jpg-ke-pdf pdf-ke-jpg edit-pdf tanda-tangan-pdf pisah-pdf pdf-ke-excel excel-ke-pdf kompres-pdf-200kb scan-ke-pdf ppt-ke-pdf pdf-ke-ppt kunci-pdf buka-kunci-pdf hapus-halaman-pdf putar-pdf atur-halaman-pdf nomor-halaman-pdf watermark-pdf pdf-ke-teks potong-pdf halaman-per-lembar',
   doc: 'gambar-ke-teks foto-ke-excel kompres-dokumen',
   img: 'hapus-background kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
+  av: 'kompres-video potong-video video-ke-mp3 potong-mp3 gabung-mp3 konversi-mp3 konversi-video-mp4 video-ke-gif hapus-suara-video hapus-vokal rekam-suara rekam-layar suara-ke-teks teks-ke-suara',
   hit: 'kalkulator-ilmiah hitung-umur kalkulator-persen kurs-dollar kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual kalkulator-emas biaya-listrik-alat kalkulator-bensin',
 };
 for (const [k, d] of Object.entries(URUT)) {
