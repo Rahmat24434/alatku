@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import { DROP, LU, e, STUDIO_VIDEO } from '../bantu.mjs';
 import { tbl } from './10-uang.mjs';
-const P = '{{PESAN}}', JS = ['lapis.js', 'foto.js', 'ikon-studio.js', 'studio-ui.js', 'hias.js', 'bentuk.js', 'ikon-desain.js', 'desain.js', 'desain-data.js', 'template-desain.js', 'template-dokumen.js', 't-desain.js'];
+const P = '{{PESAN}}', JS = ['lapis.js', 'foto.js', 'ikon-studio.js', 'studio-ui.js', 'hias.js', 'bentuk-studio.js', 'ikon-desain.js', 'desain.js', 'desain-data.js', 'template-desain.js', 'template-dokumen.js', 't-desain.js'];
 const MALAS = [...STUDIO_VIDEO, 't-latar.js', 'desain-elemen.js', 'desain-sunting.js', 'desain-papan.js', 'desain-berkas.js', 'desain-tayang.js', 'desain-foto.js', 'desain-maket.js', 'pdf-tools.js', 'pdf-word.js', 't-pdfubah.js', 'gifenc.js', 'desain-pptx.js', 't-gambar.js'];
 // jumlah template dan ikon dihitung dari skripnya supaya angkanya selalu benar
 const kotak = { window: { Alatku: {} }, console, Math }; vm.createContext(kotak); for (const f of ['hias.js', 'ikon-desain.js', 'template-desain.js', 'template-dokumen.js']) vm.runInContext(fs.readFileSync(new URL('../../assets/' + f, import.meta.url), 'utf8'), kotak, { filename: f });
