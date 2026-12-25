@@ -55,8 +55,8 @@ for (const f of fs.readdirSync(path.join(SRC, 'alat')).filter((f) => f.endsWith(
 const URUT = {
   pdf: 'kompres-pdf gabung-pdf pdf-ke-word word-ke-pdf jpg-ke-pdf pdf-ke-jpg edit-pdf tanda-tangan-pdf pisah-pdf pdf-ke-excel excel-ke-pdf kompres-pdf-200kb scan-ke-pdf ppt-ke-pdf pdf-ke-ppt kunci-pdf buka-kunci-pdf hapus-halaman-pdf putar-pdf atur-halaman-pdf nomor-halaman-pdf watermark-pdf pdf-ke-teks potong-pdf halaman-per-lembar',
   doc: 'gambar-ke-teks foto-ke-excel kompres-dokumen',
-  img: 'hapus-background kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
-  kon: 'edit-video desain-gambar gabung-video foto-jadi-video tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara potong-feed ukuran-konten hashtag buat-caption buat-bio teleprompter balik-video hapus-noise-suara',
+  img: 'hapus-background hapus-objek kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
+  kon: 'edit-video desain-gambar gabung-video foto-jadi-video tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara teks-di-video crop-video pecah-video kolase-video watermark-video mp3-ke-mp4 green-screen-video buat-stiker thumbnail-youtube buat-quotes buat-poster kartu-ucapan buat-undangan buat-sertifikat daftar-menu template-story buat-logo kartu-nama buat-spanduk potong-feed susun-feed ukuran-konten hashtag buat-caption buat-bio ide-konten teleprompter balik-video gif-ke-mp4 hapus-noise-suara monetisasi-youtube penghasilan-youtube engagement-rate',
   av: 'kompres-video potong-video video-ke-mp3 potong-mp3 gabung-mp3 konversi-mp3 konversi-video-mp4 video-ke-gif hapus-suara-video hapus-vokal rekam-suara rekam-layar suara-ke-teks teks-ke-suara',
   hit: 'kalkulator-ilmiah hitung-umur kalkulator-persen kurs-dollar kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual kalkulator-emas biaya-listrik-alat kalkulator-bensin',
 };
@@ -221,7 +221,7 @@ for (const t of ALAT) tulis(url(t), halaman({ judul: /\| Alatku$/.test(t.title) 
 // ---------- beranda ----------
 const tampak = ALAT.filter((t) => !t.sembunyi);
 const adaAv = tampak.some((t) => t.cat === 'av'), adaWord = tampak.some((t) => t.id === 'word-ke-pdf');
-const POPULER = ['word-ke-pdf', 'kompres-pdf', 'edit-video', 'desain-gambar', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'roda-undian', 'kompres-video'].filter((id) => tampak.some((t) => t.id === id));
+const POPULER = ['word-ke-pdf', 'kompres-pdf', 'edit-video', 'desain-gambar', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'hapus-objek', 'buat-stiker', 'buat-caption', 'kompres-video', 'pecah-video', 'roda-undian'].filter((id) => tampak.some((t) => t.id === id));
 const kartu = (t) => `<a class="tool-card" href="${url(t)}" data-search="${e([t.name, t.short, t.kata || '', t.id.replace(/-/g, ' ')].join(' ').toLowerCase())}">
   ${ubin(t)}<span class="tc-text"><b>${e(t.name)}</b><span>${e(t.short)}</span></span>
 </a>`;

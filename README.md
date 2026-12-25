@@ -1,6 +1,6 @@
 # Alatku
 
-254 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+275 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -49,6 +49,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Foto & Gambar**
 
 - [Hapus Background Foto](https://urusanku.id/alatku/hapus-background.html): Latar foto jadi transparan, putih, atau diganti gambar lain.
+- [Hapus Objek di Foto](https://urusanku.id/alatku/hapus-objek.html): Coret benda atau orang yang mengganggu, langsung hilang.
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
 - [Kompres Foto 200 KB](https://urusanku.id/alatku/kompres-foto-200kb.html): Untuk syarat unggah CPNS, beasiswa, dan lamaran.
 - [Perjelas Foto (HD)](https://urusanku.id/alatku/perjelas-foto.html): Foto buram atau pecah jadi lebih tajam dan besar.
@@ -97,12 +98,18 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Efek Suara Gratis](https://urusanku.id/alatku/efek-suara.html): 83 bunyi untuk video: whoosh, boom, ba dum tss, tepuk tangan.
 - [Pembuat Musik Latar](https://urusanku.id/alatku/musik-latar.html): Musik baru sekali klik, panjangnya bisa diatur, bebas klaim.
 - [Pengubah Suara](https://urusanku.id/alatku/pengubah-suara.html): Jadi robot, tupai, raksasa, radio lama, atau bergema.
-- [Video Mundur & Bolak-balik](https://urusanku.id/alatku/balik-video.html): Putar video terbalik atau jadikan boomerang.
-- [Hapus Noise Suara](https://urusanku.id/alatku/hapus-noise-suara.html): Buang desis, dengung kipas, dan suara latar rekaman.
+- [Tambah Teks di Video](https://urusanku.id/alatku/teks-di-video.html): Tulisan bergaya dan bergerak, letaknya tinggal digeser.
+- [Crop Video](https://urusanku.id/alatku/crop-video.html): Buang pinggir video, ambil bagian yang perlu saja.
+- [Pecah Video Jadi Part](https://urusanku.id/alatku/pecah-video.html): Bagi video panjang jadi beberapa bagian untuk status WA.
+- [Kolase Video](https://urusanku.id/alatku/kolase-video.html): Beberapa video tampil bersamaan dalam satu layar.
+- [Watermark & Logo Video](https://urusanku.id/alatku/watermark-video.html): Tempel nama akun atau logo di video, bisa berpindah-pindah.
+- [Lagu Jadi Video (MP3 ke MP4)](https://urusanku.id/alatku/mp3-ke-mp4.html): MP3 jadi video dengan sampul dan gelombang yang ikut musik.
+- [Ganti Latar Green Screen](https://urusanku.id/alatku/green-screen-video.html): Hapus latar hijau di video lalu ganti foto atau video lain.
+- [Buat Stiker WA](https://urusanku.id/alatku/buat-stiker.html): Foto jadi stiker dengan garis tepi dan tulisan.
 - [Thumbnail YouTube](https://urusanku.id/alatku/thumbnail-youtube.html): Templat sampul video yang tulisannya terbaca di HP.
 - [Buat Quotes Gambar](https://urusanku.id/alatku/buat-quotes.html): Kata-kata bijak jadi gambar yang siap diposting.
-- [Kartu Ucapan Digital](https://urusanku.id/alatku/kartu-ucapan.html): Lebaran, Ramadan, Natal, ulang tahun, wisuda, dan duka cita.
 - [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
+- [Kartu Ucapan Digital](https://urusanku.id/alatku/kartu-ucapan.html): Lebaran, Ramadan, Natal, ulang tahun, wisuda, dan duka cita.
 - [Undangan Digital](https://urusanku.id/alatku/buat-undangan.html): Pernikahan, aqiqah, syukuran, ulang tahun, buka bersama.
 - [Sertifikat Massal](https://urusanku.id/alatku/buat-sertifikat.html): Satu desain, ratusan nama dari Excel, jadi satu PDF.
 - [Daftar Menu & Harga](https://urusanku.id/alatku/daftar-menu.html): Menu warung, kafe, laundry, salon, siap cetak.
@@ -110,6 +117,20 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Logo](https://urusanku.id/alatku/buat-logo.html): Logo usaha dari ikon, tulisan, dan bentuk. PNG transparan.
 - [Kartu Nama & Kartu ID](https://urusanku.id/alatku/kartu-nama.html): Kartu nama, kartu panitia, dan kartu peserta siap cetak.
 - [Spanduk & Banner](https://urusanku.id/alatku/buat-spanduk.html): Spanduk warung, acara, X-banner, dan sampul media sosial.
+- [Potong Foto untuk Feed](https://urusanku.id/alatku/potong-feed.html): Bagi satu foto jadi 3, 6, atau 9 kotak, atau carousel menyambung.
+- [Rencana Feed](https://urusanku.id/alatku/susun-feed.html): Lihat dulu susunan feed sebelum diposting, geser urutannya.
+- [Ukuran Semua Medsos](https://urusanku.id/alatku/ukuran-konten.html): Satu foto jadi ukuran Instagram, TikTok, YouTube, dan lainnya.
+- [Hashtag Generator](https://urusanku.id/alatku/hashtag.html): Pilihan hashtag Indonesia sesuai topik dan batas platform.
+- [Caption Generator](https://urusanku.id/alatku/buat-caption.html): Caption jualan, kegiatan, liburan, dan ucapan, tinggal ubah.
+- [Buat Bio Medsos](https://urusanku.id/alatku/buat-bio.html): Contoh bio Instagram, TikTok, dan WA lengkap dengan hitungan huruf.
+- [Ide Konten & Kalender](https://urusanku.id/alatku/ide-konten.html): Rencana konten sebulan lengkap dengan hari besar, unduh Excel.
+- [Teleprompter Online](https://urusanku.id/alatku/teleprompter.html): Naskah berjalan sambil merekam dengan kamera depan.
+- [Video Mundur & Bolak-balik](https://urusanku.id/alatku/balik-video.html): Putar video terbalik atau jadikan boomerang.
+- [GIF ke MP4](https://urusanku.id/alatku/gif-ke-mp4.html): Ubah GIF jadi video supaya bisa jadi status dan story.
+- [Hapus Noise Suara](https://urusanku.id/alatku/hapus-noise-suara.html): Buang desis, dengung kipas, dan suara latar rekaman.
+- [Cek Syarat Monetisasi YouTube](https://urusanku.id/alatku/monetisasi-youtube.html): Syarat baru mulai 1 Februari 2027: 8.000 jam tayang.
+- [Penghasilan YouTube](https://urusanku.id/alatku/penghasilan-youtube.html): Perkiraan pendapatan dari tayangan dan RPM kanalmu.
+- [Engagement Rate](https://urusanku.id/alatku/engagement-rate.html): Hitung ER Instagram dan TikTok dari pengikut atau jangkauan.
 
 **Video & Audio**
 
