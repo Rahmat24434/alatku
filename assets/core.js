@@ -493,6 +493,29 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setNav(false); });
     A.$$('.rail a').forEach(function (a) { a.addEventListener('click', function () { setNav(false); }); });
 
+    // pencarian di daftar alat (samping)
+    var rc = A.$('#rail-cari');
+    if (rc) {
+      var grup = A.$$('.rail-grup'), semula = grup.map(function (g) { return g.open; }), kosongR = A.$('.rail-kosong');
+      rc.addEventListener('input', function () {
+        var words = rc.value.trim().toLowerCase().split(/\s+/).filter(Boolean), ada = false;
+        grup.forEach(function (g, i) {
+          var n = 0;
+          A.$$('a', g).forEach(function (a) {
+            var t = (a.textContent + ' ' + (a.dataset.k || '')).toLowerCase(), ok = words.every(function (w) { return t.indexOf(w) >= 0; });
+            a.hidden = !ok; if (ok) n++;
+          });
+          g.hidden = !n; if (n) ada = true;
+          g.open = words.length ? n > 0 : semula[i];
+        });
+        if (kosongR) kosongR.hidden = ada;
+      });
+      rc.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var a = A.$('.rail-grup:not([hidden]) a:not([hidden])'); if (a && rc.value.trim()) location.href = a.href; } });
+      // posisi gulir daftar supaya alat yang sedang dibuka terlihat
+      var kini = A.$('.rail a[aria-current="page"]'), rail = A.$('.rail');
+      if (kini && rail && kini.offsetTop > rail.clientHeight - 60) rail.scrollTop = kini.offsetTop - rail.clientHeight / 2;
+    }
+
     var search = A.$('#tool-search');
     if (search) search.addEventListener('input', function () {
       var words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean), any = false;
