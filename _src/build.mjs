@@ -1,0 +1,264 @@
+// Membangun semua halaman Alatku di akar repo ini.
+//   node _src/build.mjs            (perlu: npm i lucide-static di folder mana pun, lalu LUCIDE=<folder>/node_modules/lucide-static)
+// Sumber: _src/lama.json (halaman lama), _src/alat/*.mjs (alat baru), assets/k-*.js (kalkulator: dibaca juga di sini
+// supaya formulir dan contoh hasilnya sudah ada di HTML tanpa menunggu JavaScript).
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import crypto from 'node:crypto';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { LAMA } from './lama-alat.mjs';
+
+const SRC = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(SRC, '..');
+const DASAR = 'https://urusanku.id/alatku/';
+const LUCIDE = process.env.LUCIDE || '/home/claude/alat-libs/node_modules/lucide-static';
+const hariIni = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+const e = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const baca = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const v = (f) => crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets', f))).digest('hex').slice(0, 8);
+
+export const KATEGORI = [
+  ['pdf', 'PDF', 'Kompres, ubah, gabung, dan edit PDF'],
+  ['doc', 'Dokumen & Arsip', 'Word, Excel, ZIP, dan RAR'],
+  ['img', 'Foto & Gambar', 'Kompres, potong, ganti latar, dan ubah format'],
+  ['av', 'Video & Audio', 'Kompres video, potong lagu, dan rekam layar'],
+  ['txt', 'Teks & Tulisan', 'Huruf unik, simbol, aksara, dan daftar pustaka'],
+  ['hit', 'Kalkulator', 'Uang, listrik, kesehatan, sekolah, dan satuan'],
+  ['acak', 'Undian & Kelas', 'Spin, arisan, bagi kelompok, dan soal cetak'],
+  ['waktu', 'Waktu', 'Stopwatch, timer, jam, dan hitung mundur'],
+  ['uji', 'Tes Perangkat', 'Cek keyboard, layar, kamera, mikrofon, dan internet'],
+  ['ref', 'Kode & Layanan', 'Kode bank, plat nomor, dan situs resmi'],
+  ['dev', 'Keamanan & Pengembang', 'Kata sandi, hash, JSON, dan Base64'],
+];
+
+// ---------- kalkulator ----------
+const kotak = { console, Math, Date, JSON, Intl, Number, String, Array, Object, isFinite, isNaN, parseFloat, parseInt };
+kotak.window = kotak; kotak.globalThis = kotak;
+vm.createContext(kotak);
+const berkasKalk = {}; // kalkulator -> berkas skripnya
+for (const f of ['kalk.js', ...fs.readdirSync(path.join(ROOT, 'assets')).filter((f) => /^k-.*\.js$/.test(f)).sort()]) {
+  vm.runInContext(baca('assets/' + f), kotak, { filename: f });
+  for (const id of Object.keys(kotak.Alatku._kalk)) berkasKalk[id] ??= f;
+}
+const K = kotak.Alatku || {};
+
+// ---------- daftar alat ----------
+const lama = JSON.parse(fs.readFileSync(path.join(SRC, 'lama.json'), 'utf8'));
+const ALAT = LAMA.map((t) => ({ ...t, title: lama[t.id].title, desc: lama[t.id].desc, isi: lama[t.id].isi, js: lama[t.id].skrip, ld: lama[t.id].ld }));
+for (const f of fs.readdirSync(path.join(SRC, 'alat')).filter((f) => f.endsWith('.mjs')).sort()) {
+  const m = await import(pathToFileURL(path.join(SRC, 'alat', f)).href);
+  for (const t of m.default) ALAT.push(t);
+}
+const idSudah = new Set();
+for (const t of ALAT) {
+  if (idSudah.has(t.id)) throw new Error('id ganda: ' + t.id);
+  idSudah.add(t.id);
+  if (!KATEGORI.some((c) => c[0] === t.cat)) throw new Error('kategori tidak dikenal: ' + t.id);
+  for (const k of ['name', 'short', 'title', 'desc']) if (!t[k]) throw new Error(`${t.id} belum punya ${k}`);
+  if (t.title.length > 68) console.warn('judul panjang', t.id, t.title.length);
+  if (t.desc.length > 170) console.warn('deskripsi panjang', t.id, t.desc.length);
+}
+const belum = new Set(); // alat yang disebut tetapi belum dibuat
+const cari = (id) => { const t = ALAT.find((x) => x.id === id); if (!t) throw new Error('alat tidak ada: ' + id); return t; };
+
+function ikon(t) {
+  if (!t.ikonSvg) {
+    const s = fs.readFileSync(path.join(LUCIDE, 'icons', t.ikon + '.svg'), 'utf8');
+    t.ikonSvg = s.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, '').replace(/\s*\n\s*/g, '').trim();
+  }
+  return `<svg viewBox="0 0 24 24" aria-hidden="true">${t.ikonSvg}</svg>`;
+}
+const ubin = (t, kelas = '') => `<span class="ticon cat-${t.cat}${kelas}">${ikon(t)}</span>`;
+const url = (t) => t.id + '.html';
+
+// ---------- kerangka ----------
+const RUMAH = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg>';
+function rel(aktif) {
+  const kat = aktif && aktif.cat;
+  return `<nav class="rail" id="rail" aria-label="Semua alat">
+  <div class="rail-head"><b>Semua alat</b><button type="button" class="rail-close" data-close-nav aria-label="Tutup daftar alat">×</button></div>
+  <div class="rail-cari"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="rail-cari" placeholder="Cari alat" aria-label="Cari alat" autocomplete="off"></div>
+  <a class="navlink navhome" href="./"${aktif ? '' : ' aria-current="page"'}><span class="ticon cat-home">${RUMAH}</span><span>Beranda</span></a>
+${KATEGORI.map(([id, nama]) => {
+    const ts = ALAT.filter((t) => t.cat === id && !t.sembunyi);
+    if (!ts.length) return '';
+    return `  <details class="rail-grup cat-g-${id}"${id === kat ? ' open' : ''}><summary>${e(nama)}<small>${ts.length}</small></summary>${ts.map((t) => `<a href="${url(t)}"${aktif && t.id === aktif.id ? ' aria-current="page"' : ''}${t.kata ? ` data-k="${e(t.kata)}"` : ''}>${e(t.name)}</a>`).join('')}</details>`;
+  }).filter(Boolean).join('\n')}
+  <p class="rail-kosong" hidden>Tidak ada alat yang cocok.</p>
+</nav>`;
+}
+
+const FOOT = `<footer class="foot">
+  <p class="privacy-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4-3 7-7 9-4-2-7-5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg><span>File dan isianmu diolah di perangkatmu sendiri, tidak diunggah ke server. Alat yang butuh internet, seperti kurs dan tes kecepatan, memberi tahu di halamannya.</span></p>
+  <nav class="foot-links" aria-label="Tautan situs"><a href="./">Beranda</a><a href="tentang.html">Tentang</a><a href="kebijakan-privasi.html">Kebijakan Privasi</a><a href="/siapcpns/">Latihan CPNS</a><a href="/hitungku/">Kalkulator gaji &amp; pajak</a><a href="/cvku/">Buat CV</a><a href="/pasfotoku/">Ganti latar pas foto</a><a href="/suratku/">Surat &amp; kuitansi</a><a href="/psikotesku/">Latihan psikotes</a><a href="/tanahku/">Hitung luas tanah</a><a href="/pangkatku/">Angka kredit &amp; pangkat PNS</a><a href="/bendaharaku/">Pajak bendahara</a><a href="https://github.com/Rahmat24434/alatku" rel="noopener">Kode sumber</a><a class="donate" data-donate hidden href="#">Dukung Alatku</a></nav>
+  <p class="copy">© 2026 Alatku, bagian dari <a href="https://urusanku.id/">Urusanku</a>. <span style="white-space:nowrap">Created by Rahmat Ridhatullah</span></p>
+</footer>`;
+
+function halaman({ judul, desc, kanonik, isi, js = [], aktif, ld = [], kepala = '', robots = '' }) {
+  const V = v('core.js');
+  return `<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${e(judul)}</title>
+<meta name="description" content="${e(desc)}">
+${robots}${kanonik ? `<link rel="canonical" href="${kanonik}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alatku">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="${e(judul)}">
+<meta property="og:description" content="${e(desc)}">
+<meta property="og:url" content="${kanonik}">
+<meta property="og:image" content="${DASAR}assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+` : ''}${ld.map((x) => `<script type="application/ld+json">${typeof x === 'string' ? x : JSON.stringify(x)}</script>\n`).join('')}<meta name="author" content="Rahmat Ridhatullah">
+<meta name="theme-color" content="#2f6fe0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=${v('style.css')}">
+${kepala}<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Alatku">
+</head>
+<body class="mode-site">
+<a class="skip" href="#main">Langsung ke isi</a>
+<header class="topbar">
+  <a class="brand" href="./" data-nav-home>
+    <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6 3 3 6-6a4 4 0 0 0 5.4-5.4l-2.3 2.3-2.4-.6-.6-2.4z"/></svg></span>
+    <span class="brand-text"><b>Alatku</b><small>${ALAT.filter((t) => !t.sembunyi).length} alat online gratis, langsung di browser</small></span>
+  </a>
+  <a class="tag" href="https://urusanku.id/">Bagian dari Urusanku</a>
+  <button type="button" class="nav-toggle" aria-controls="rail" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Semua alat</span></button>
+</header>
+<div class="shell">
+${rel(aktif)}
+<main id="main" class="stage">
+${isi}
+</main>
+</div>
+${FOOT}
+<div class="scrim" data-close-nav hidden></div>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>window.ALATKU_MODE="site";window.ALATKU_ASSETS="assets/";window.ALATKU_V="${V}";</script>
+<script src="assets/config.js?v=${v('config.js')}"></script>
+<script src="assets/core.js?v=${V}"></script>
+${js.map((f) => `<script src="assets/${f}?v=${v(f)}"></script>\n`).join('')}<script>Alatku.boot();</script>
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
+</body>
+</html>
+`;
+}
+
+// ---------- halaman alat ----------
+function terkait(t) {
+  const lain = ALAT.filter((x) => x.cat === t.cat && x.id !== t.id && !x.sembunyi);
+  const i = lain.findIndex((x) => ALAT.indexOf(x) > ALAT.indexOf(t));
+  const urut = [...lain.slice(Math.max(0, i)), ...lain.slice(0, Math.max(0, i))];
+  const pilih = [...new Set([...(t.terkait || []).filter((id) => ALAT.some((x) => x.id === id) || void belum.add(id)).map(cari), ...urut])].filter((x) => x.id !== t.id).slice(0, 10);
+  if (!pilih.length) return '';
+  return `<section class="related"><h2>Alat lain yang sering dipakai bersama</h2><div class="rel-list">${pilih.map((x) => `<a class="rel-link" href="${url(x)}">${ubin(x)}<span>${e(x.name)}</span></a>`).join('')}</div></section>`;
+}
+const PESAN = `<div class="progress" data-progress hidden><div class="bar"><i></i></div><span></span></div>
+<p class="msg" data-msg role="status" aria-live="polite" hidden></p>
+<div class="result" data-out hidden></div>`;
+
+function isiAlat(t) {
+  const kat = KATEGORI.find((c) => c[0] === t.cat);
+  const remah = `<nav class="crumbs" aria-label="Lokasi"><a href="./">Beranda</a><span aria-hidden="true">/</span><a href="./#${t.cat}">${e(kat[1])}</a></nav>`;
+  if (t.lama) return `<article class="view" data-view="${t.id}">${remah}\n${t.isi}\n${terkait(t)}</article>`;
+  let badan = t.panel || '';
+  if (t.kalk) {
+    const spec = K._kalk && K._kalk[t.kalk];
+    if (!spec) throw new Error('kalkulator belum didaftarkan: ' + t.kalk);
+    badan = K.kalkHtml(t.kalk, spec);
+  }
+  const tool = t.kalk || t.tool || t.id;
+  const how = t.how ? `<div><h2>${e(t.howJudul || 'Cara memakai')}</h2><ol class="how">${t.how.map((x) => `<li>${x}</li>`).join('')}</ol></div>` : '';
+  const faq = t.faq ? `<div><h2>Pertanyaan umum</h2><dl class="faq">${t.faq.map(([q, a]) => `<dt>${e(q)}</dt><dd>${a}</dd>`).join('')}</dl></div>` : '';
+  const sumber = t.sumber ? `<p class="sumber">Sumber: ${t.sumber.map(([l, u]) => (u ? `<a href="${u}" rel="noopener">${e(l)}</a>` : e(l))).join(', ')}.</p>` : '';
+  return `<article class="view" data-view="${t.id}">${remah}
+<section class="panel" data-tool="${tool}"${t.atur ? ` data-atur="${e(JSON.stringify(t.atur))}"` : ''}>
+  <header class="panel-head">${ubin(t)}<div><h1>${e(t.h1 || t.name)}</h1><p>${t.intro || e(t.short)}</p></div></header>
+  <div class="panel-body">
+${badan.replace('{{PESAN}}', PESAN)}</div>
+</section>
+<div class="ad-slot" data-ad hidden></div>
+${t.isi ? `<section class="prose isi">${t.isi}${sumber}</section>\n` : ''}${how || faq ? `<section class="guide">\n  ${how}\n  ${faq}\n</section>\n` : ''}${!t.isi && sumber ? sumber : ''}${terkait(t)}</article>`;
+}
+
+function ldAlat(t) {
+  const kat = KATEGORI.find((c) => c[0] === t.cat);
+  return [
+    { '@context': 'https://schema.org', '@type': 'WebApplication', name: `${t.name} | Alatku`, url: DASAR + url(t), description: t.desc, applicationCategory: t.cat === 'av' || t.cat === 'img' ? 'MultimediaApplication' : 'UtilitiesApplication', operatingSystem: 'Web', inLanguage: 'id', offers: { '@type': 'Offer', price: '0', priceCurrency: 'IDR' } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Alatku', DASAR], [kat[1], DASAR + '#' + t.cat], [t.name, DASAR + url(t)]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) },
+  ];
+}
+
+const adaHal = (f) => ALAT.some((t) => url(t) === f) || ['tentang.html', 'kebijakan-privasi.html', '404.html'].includes(f);
+const tulis = (f, s) => fs.writeFileSync(path.join(ROOT, f), !f.endsWith('.html') ? s : s.replace(/<a href="([a-z0-9-]+\.html)">([^<]*)<\/a>/g, (m, u, t) => (adaHal(u) ? m : (belum.add(u), t))));
+const jsAlat = (t) => [...new Set([...(t.kalk ? ['kalk.js', berkasKalk[t.kalk]] : []), ...(t.js || [])])];
+for (const t of ALAT) tulis(url(t), halaman({ judul: /\| Alatku$/.test(t.title) ? t.title : `${t.title} | Alatku`, desc: t.desc, kanonik: DASAR + url(t), isi: isiAlat(t), js: jsAlat(t), aktif: t, ld: ldAlat(t) }));
+
+// ---------- beranda ----------
+const tampak = ALAT.filter((t) => !t.sembunyi);
+const POPULER = ['word-ke-pdf', 'kompres-pdf', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'roda-undian', 'kompres-video'].filter((id) => tampak.some((t) => t.id === id));
+const kartu = (t) => `<a class="tool-card" href="${url(t)}" data-search="${e([t.name, t.short, t.kata || '', t.id.replace(/-/g, ' ')].join(' ').toLowerCase())}">
+  ${ubin(t)}<span class="tc-text"><b>${e(t.name)}</b><span>${e(t.short)}</span></span>
+</a>`;
+const LUAR = `<section class="cat-block" data-cat-block>
+  <h2>Aplikasi lain dari Urusanku <small>Situs gratis dari pembuat yang sama</small></h2>
+  <div class="tool-grid">${[['/hitungku/', 'Hitungku', 'PPh 21, THR, gaji PNS, KPR, zakat, dan imsakiyah.', 'gaji pajak thr zakat kpr pensiun'], ['/suratku/', 'Suratku', 'Surat izin, surat kuasa, kuitansi, dan kalender 2027.', 'surat kuitansi nota kalender'], ['/siapcpns/', 'SiapCPNS', 'Simulasi CAT SKD dan latihan TWK, TIU, TKP.', 'cpns skd cat'], ['/pasfotoku/', 'PasFotoku', 'Ganti latar pas foto merah, biru, atau putih.', 'pas foto latar merah biru'], ['/cvku/', 'CVku', 'CV ramah ATS dan surat lamaran kerja.', 'cv lamaran kerja'], ['/psikotesku/', 'Psikotesku', 'Latihan Kraepelin, Pauli, dan psikotes kerja.', 'psikotes kraepelin pauli']].map(([u, n, s, k]) => `<a class="tool-card" href="${u}" data-search="${e([n, s, k].join(' ').toLowerCase())}">
+  <span class="ticon cat-home"><img src="${u}assets/${u === '/hitungku/' ? '' : 'img/'}favicon.svg" alt="" width="24" height="24" loading="lazy"></span><span class="tc-text"><b>${n}</b><span>${s}</span></span>
+</a>`).join('')}</div>
+</section>`;
+const beranda = `<div class="view" data-view="beranda"><section class="hero">
+  <h1>${tampak.length} alat online gratis untuk pekerjaan sehari-hari</h1>
+  <p>Kompres dan ubah PDF, edit foto, potong lagu, hitung tagihan, sampai spin undian. File yang kamu pilih diolah di perangkatmu sendiri, tidak diunggah ke server.</p>
+  <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="tool-search" placeholder="Cari alat, misalnya: word ke pdf" aria-label="Cari alat" autocomplete="off"></div>
+  <ul class="cepat" aria-label="Sering dicari">${POPULER.map((id) => `<li><a href="${id}.html">${e(cari(id).name)}</a></li>`).join('')}</ul>
+</section>
+<nav class="lompat-kat" aria-label="Kategori alat">${KATEGORI.map(([id, n]) => (tampak.some((t) => t.cat === id) ? `<a href="#${id}" class="cat-${id}">${e(n)}</a>` : '')).join('')}</nav>
+${KATEGORI.map(([id, n, b]) => { const ts = tampak.filter((t) => t.cat === id); return ts.length ? `<section class="cat-block" data-cat-block id="${id}">
+  <h2>${e(n)} <small>${e(b)}</small></h2>
+  <div class="tool-grid">${ts.map(kartu).join('')}</div>
+</section>` : ''; }).filter(Boolean).join('\n')}
+<div class="ad-slot" data-ad hidden></div>
+${LUAR}
+<p class="noresult" data-noresult hidden>Belum ada alat yang cocok. Coba kata lain, atau minta dibuatkan lewat tombol komentar di bawah.</p>
+</div>`;
+tulis('index.html', halaman({ judul: `Alatku: ${tampak.length} Alat Online Gratis untuk PDF, Foto, Video, dan Hitungan`, desc: `${tampak.length} alat online gratis berbahasa Indonesia: kompres PDF, Word ke PDF, hapus background foto, potong lagu, kurs dolar, spin undian, dan banyak lagi. Tanpa daftar.`, kanonik: DASAR, isi: beranda, aktif: null,
+  ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Alatku', url: DASAR, inLanguage: 'id', creator: { '@type': 'Person', name: 'Rahmat Ridhatullah' } }, { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: tampak.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: DASAR + url(t) })) }] }));
+
+// ---------- halaman teks ----------
+const teks = fs.existsSync(path.join(SRC, 'teks.mjs')) ? (await import('./teks.mjs')).default : {};
+for (const id of ['tentang', 'kebijakan-privasi']) {
+  const t = { ...lama[id], ...(teks[id] || {}) };
+  tulis(id + '.html', halaman({ judul: t.title, desc: t.desc, kanonik: DASAR + id + '.html', isi: t.isi, aktif: { id, cat: '' } }));
+}
+
+// ---------- peta situs ----------
+const tglLama = {};
+for (const m of (fs.existsSync(path.join(ROOT, 'sitemap.xml')) ? baca('sitemap.xml') : '').matchAll(/<loc>[^<]*\/alatku\/([^<]*)<\/loc><lastmod>([^<]+)/g)) tglLama[m[1]] = m[2];
+const sidikFile = path.join(SRC, 'sidik.json');
+const sidikLama = fs.existsSync(sidikFile) ? JSON.parse(fs.readFileSync(sidikFile, 'utf8')) : {};
+const sidikBaru = {};
+const daftar = ['', ...ALAT.map(url), 'tentang.html', 'kebijakan-privasi.html'];
+const baris = daftar.map((u) => {
+  const s = baca(u || 'index.html');
+  const inti = s.slice(s.indexOf('<main'), s.indexOf('</main>')).replace(/<section class="related">[\s\S]*?<\/section>/, '');
+  const h = crypto.createHash('sha1').update(inti).digest('hex').slice(0, 10);
+  const lm = sidikLama[u] && sidikLama[u][0] === h ? sidikLama[u][1] : (!sidikLama[u] && tglLama[u] && ALAT.find((t) => url(t) === u && t.lama) ? tglLama[u] : hariIni);
+  sidikBaru[u] = [h, lm];
+  return `  <url><loc>${DASAR}${u}</loc><lastmod>${lm}</lastmod></url>`;
+});
+fs.writeFileSync(sidikFile, JSON.stringify(sidikBaru, null, 0));
+tulis('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${baris.join('\n')}\n</urlset>\n`);
+
+// ---------- README ----------
+tulis('README.md', `# Alatku\n\n${tampak.length} alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.\n\nBuka: ${DASAR}\n\nFile dan isian diolah di perangkat pengguna. Halaman dibangun dari \`_src/\` dengan \`node _src/build.mjs\`.\n\n${KATEGORI.map(([id, n]) => { const ts = tampak.filter((t) => t.cat === id); return ts.length ? `**${n}**\n\n${ts.map((t) => `- [${t.name}](${DASAR}${url(t)}): ${t.short}`).join('\n')}` : ''; }).filter(Boolean).join('\n\n')}\n`);
+console.log(`${ALAT.length} alat (${tampak.length} tampil), ${daftar.length} URL di peta situs`);
+if (belum.size) console.log('disebut tetapi belum ada:', [...belum].join(', '));

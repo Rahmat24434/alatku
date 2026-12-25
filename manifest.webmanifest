@@ -1,7 +1,7 @@
 {
-  "name": "Alatku — Perkakas PDF, Dokumen & Gambar",
+  "name": "Alatku: Alat Online Gratis",
   "short_name": "Alatku",
-  "description": "Kompres PDF, gabung PDF, JPG ke PDF, kompres foto, tanda tangan, dan perkakas lain yang berjalan di perangkatmu.",
+  "description": "Alat PDF, foto, teks, kalkulator, undian, dan tes perangkat berbahasa Indonesia yang berjalan di perangkatmu.",
   "lang": "id",
   "start_url": "./",
   "scope": "./",

@@ -1,0 +1,28 @@
+// Alat Alatku yang lebih dulu ada: isinya di lama.json, di sini hanya nama, kategori, ikon, dan ringkasannya.
+const D = '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/>';
+export const LAMA = [
+  ['kompres-pdf', 'pdf', 'Kompres PDF', 'Perkecil ukuran PDF, bisa sampai target seperti di bawah 1 MB.', D + '<path d="M9.5 11l2.5 2.5 2.5-2.5M9.5 18.5L12 16l2.5 2.5"/>', 'kecilkan compress'],
+  ['kompres-pdf-200kb', 'pdf', 'Kompres PDF 200 KB', 'Target 200 KB untuk syarat unggah SSCASN dan beasiswa.', D + '<path d="M9.5 11l2.5 2.5 2.5-2.5M9.5 18.5L12 16l2.5 2.5"/>', 'kecilkan compress 100kb 300kb'],
+  ['gabung-pdf', 'pdf', 'Gabung PDF', 'Satukan beberapa file PDF jadi satu, urutannya bisa diatur.', '<path d="M4 4h7v8H4zM13 12h7v8h-7z"/><path d="M11 8h2.5A2.5 2.5 0 0 1 16 10.5V12"/>', 'merge satukan'],
+  ['pisah-pdf', 'pdf', 'Pisah PDF', 'Ambil halaman tertentu atau pecah PDF per halaman.', '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8.2 8.4L20 18M8.2 15.6L20 6"/>', 'split pecah ekstrak halaman'],
+  ['atur-halaman-pdf', 'pdf', 'Putar & Hapus Halaman PDF', 'Putar, hapus, dan urutkan ulang halaman PDF.', '<path d="M9 4h8v11H9z"/><path d="M4 12a8 8 0 0 0 13.5 5.8"/><path d="M18 21v-3.5h-3.5"/>', 'rotate delete urutkan'],
+  ['jpg-ke-pdf', 'pdf', 'JPG ke PDF', 'Ubah foto atau gambar jadi PDF ukuran A4 atau F4.', '<rect x="3" y="4" width="10" height="9" rx="1"/><path d="M3 11l3-2.5 3 2.5 1.5-1.2L13 12"/><path d="M15 8h3l3 3v9h-8v-4"/>', 'png gambar foto'],
+  ['pdf-ke-jpg', 'pdf', 'PDF ke JPG', 'Ubah setiap halaman PDF jadi gambar JPG atau PNG.', D + '<circle cx="10" cy="12" r="1.3"/><path d="M8 18l3-3 2 2 1.5-1.5L16 17"/>', 'png gambar foto'],
+  ['pdf-ke-word', 'pdf', 'PDF ke Word', 'Ubah PDF jadi Word (.docx) yang bisa diedit, tata letak tetap.', D + '<path d="M8.6 11.5l1.2 6 1.7-4.2 1.7 4.2 1.2-6"/>', 'docx convert konversi'],
+  ['nomor-halaman-pdf', 'pdf', 'Nomor Halaman PDF', 'Tambahkan nomor halaman di posisi dan format pilihanmu.', D + '<path d="M10.5 12.5l1.5-1v6.5M10.2 18h3.6"/>', 'page number'],
+  ['watermark-pdf', 'pdf', 'Watermark PDF', 'Beri tanda seperti RAHASIA atau SALINAN di setiap halaman.', D + '<path d="M12 10.5c-1.7 2.1-2.6 3.5-2.6 4.8a2.6 2.6 0 0 0 5.2 0c0-1.3-.9-2.7-2.6-4.8z"/>', 'cap stempel'],
+  ['kompres-dokumen', 'doc', 'Kompres Word, Excel & PowerPoint', 'Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.', D + '<path d="M9 12h6M9 15h6M9 18h3.5"/>', 'docx xlsx pptx kecilkan'],
+  ['arsip-zip', 'doc', 'Buat & Buka ZIP', 'Satukan banyak file jadi ZIP, atau lihat dan ambil isi ZIP.', '<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9"/><path d="M10 13h4"/>', 'unzip ekstrak'],
+  ['arsip-7z', 'doc', 'Buat & Ekstrak 7z / RAR', 'Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.', '<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9"/><path d="M9.5 12.5h5l-2.5 5.5"/>', 'rar ekstrak unrar'],
+  ['kompres-gambar', 'img', 'Kompres Gambar', 'Perkecil foto, bisa sampai target seperti di bawah 200 KB.', '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/>', 'foto kecilkan 200kb 100kb jpg'],
+  ['ubah-ukuran-gambar', 'img', 'Ubah Ukuran & Pas Foto', 'Ubah piksel gambar atau buat pas foto 2×3, 3×4, 4×6.', '<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>', 'resize piksel 2x3 3x4 4x6'],
+  ['konversi-gambar', 'img', 'Konversi Gambar', 'Ubah format gambar antara PNG, JPG, dan WebP.', '<path d="M4 7h13l-3-3M20 17H7l3 3"/>', 'png jpg webp convert'],
+  ['tanda-tangan', 'img', 'Tanda Tangan Online', 'Buat tanda tangan PNG transparan dari coretan atau foto.', '<path d="M3 17c3-1 4-6 6-6s1 6 3 6 3-4 5-4 2 2 4 2"/><path d="M3 21h18"/>', 'ttd signature'],
+  ['qr-code', 'img', 'Pembuat QR Code', 'QR untuk link, WiFi, atau WhatsApp. Unduh PNG/SVG.', '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M20 14v.01M14 20v.01M20 20v.01M17 17h.01"/>', 'barcode qris'],
+  ['hitung-kata', 'txt', 'Hitung Kata', 'Jumlah kata, karakter, kalimat, dan waktu baca.', '<path d="M4 6h16M4 12h16M4 18h10"/>', 'karakter huruf word counter'],
+  ['alat-teks', 'txt', 'Ubah Huruf & Rapikan Teks', 'Huruf besar/kecil, hapus spasi ganda, urutkan baris.', '<path d="M4 18l5-12 5 12M6 14h6"/><path d="M15 18l3-7 3 7M16.2 15.5h3.6"/>', 'kapital uppercase lowercase'],
+  ['terbilang', 'txt', 'Terbilang Rupiah', 'Ubah angka jadi kata untuk kuitansi dan surat.', '<path d="M5 19V5h4a3 3 0 0 1 0 6H5M9 11l3 8"/><path d="M15 21v-9h2.5a2.5 2.5 0 0 1 0 5H15"/>', 'angka huruf kuitansi'],
+  ['buat-sandi', 'dev', 'Pembuat Kata Sandi', 'Kata sandi acak yang kuat, dibuat di perangkatmu.', '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 3l3 3M15 5l2 2"/>', 'password generator'],
+  ['hitung-umur', 'hit', 'Hitung Umur & Tanggal', 'Umur per tanggal tertentu, selisih hari, dan hari kerja.', '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>', 'usia selisih tanggal'],
+  ['kalkulator-persen', 'hit', 'Kalkulator Persen & Diskon', 'Hitung persen, diskon, dan kenaikan harga.', '<path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>', 'potongan harga'],
+].map(([id, cat, name, short, ikon, kata]) => ({ id, cat, name, short, ikonSvg: ikon, kata, lama: true }));
