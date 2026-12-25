@@ -1,0 +1,16 @@
+// Gambar contoh untuk menu depan Desainku dan halaman depan urusanku.id: kartu template dan tangkapan layar studio. Pakai: node _src/contoh-desain.cjs (server uji harus hidup)
+const { chromium } = require('/opt/npm-tools/node_modules/playwright'), fs = require('fs'), path = require('path');
+const OUT = path.join(__dirname, '..', 'contoh', 'desain'), KARTU = 'n-tahunbaru pr-usaha cr-tips d2-nikahbiru pt-peta m-foto pl-target if-langkah pr-pelajaran q2-kertas p2-akhirtahun dk-proposal pr-bulanan if-data l2-kopi'.split(' ');
+(async () => {
+  fs.mkdirSync(OUT, { recursive: true }); const b = await chromium.launch({ args: ['--no-proxy-server', '--host-resolver-rules=MAP urusanku.id 127.0.0.1:8443, MAP * ~NOTFOUND', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), c = await b.newContext({ ignoreHTTPSErrors: true, serviceWorkers: 'block', viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1.25 }), p = await c.newPage(); p.on('pageerror', e => console.log('GALAT', e.message));
+  await p.goto('https://urusanku.id/alatku/desain-gambar.html'); await p.waitForTimeout(900);
+  const simpan = (n, u) => fs.writeFileSync(path.join(OUT, n + '.webp'), Buffer.from(u.split(',')[1], 'base64'));
+  // foto contoh supaya kotak fotonya tidak kosong
+  const F = {}; for (const f of ['kopi', 'keluarga', 'gunung', 'bunga', 'anak', 'kota']) F[f] = 'data:image/webp;base64,' + fs.readFileSync(path.join(__dirname, '..', 'contoh', f + '.webp')).toString('base64');
+  for (const id of KARTU) { const u = await p.evaluate(async ([id, F]) => { const A = Alatku, D = A.desain, z = await D.siapkan(D.TEMPLAT.find(t => t.id === id)), n = Object.keys(F); let i = 0; for (const o of z.hal[0].ob) if (o.j === 'gambar') { const im = new Image(); im.src = F[n[i++ % n.length]]; await im.decode(); o.im = im; delete o.kosong; } const c = D.kanvasHalaman(z, z.hal[0], Math.min(1, 900 / z.w)); return A.draw(c, 480, 480 * z.h / z.w).toDataURL('image/webp', 0.84); }, [id, F]); simpan(id, u); }
+  if (!process.argv.includes('kartu')) {
+    await p.evaluate(async (F) => { window.st = await Alatku.desain.buka({ w: 1920, h: 1080, ukuranPasti: true, panel: 'elemen' }); const S = (window.S = st.S), D = Alatku.desain; await st.pakaiTemplat(D.TEMPLAT.find(t => t.id === 'pr-bulanan')); const im = new Image(); im.src = F.kota; await im.decode(); const c = Alatku.canvas(im.width, im.height); c.getContext('2d').drawImage(im, 0, 0); const m = S.catatMedia(await Alatku.toBlob(c, 'image/jpeg', 0.9), c, 'kota.jpg'); S.D.hal.forEach(h => h.ob.forEach(o => { if (o.j === 'gambar') S.isiFoto(o, m); })); S.pindahHal(3); S.L.pilih(S.L.objek.find(o => o.j === 'grafik')); S.lukisHal(); }, F);
+    await p.waitForTimeout(3000); await p.evaluate(() => { const r = document.querySelector('.st-roti'); if (r) r.remove(); }); const g = 'data:image/png;base64,' + (await p.screenshot()).toString('base64'); simpan('studio', await p.evaluate(async (g) => { const im = new Image(); im.src = g; await im.decode(); return Alatku.draw(im, 1200, 750).toDataURL('image/webp', 0.86); }, g));
+  }
+  await b.close(); console.log(fs.readdirSync(OUT).map(f => f + ' ' + Math.round(fs.statSync(path.join(OUT, f)).size / 1024) + 'KB').join(', '));
+})().catch(e => { console.error(e); process.exit(1); });

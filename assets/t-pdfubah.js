@@ -62,11 +62,9 @@
     });
     return z.generateAsync({ type: 'blob', compression: 'DEFLATE', mimeType: 'application/vnd.openxmlformats-officedocument.presentationml.presentation' });
   };
-  A.register('pdf-ke-ppt', function (root, p) {
-    var u = D.bagian(root), st = D.masuk(root, { engine: 'pdfjs' }), cara = A.seg(root, 'cara');
-    jalan(u, async function () {
-      var slide = [], W0 = 0, H0 = 0, nK = 0;
-      if (cara.value === 'edit') {
+  // Halaman PDF dipecah jadi latar tanpa tulisan dan kotak-kotak teks. Dipakai PDF ke PowerPoint dan impor PDF di studio desain.
+  A.bacaSlidePdf = async function (st, root, u, tiap) {
+    var W0 = 0, H0 = 0, nK = 0;
         var m = await model(st, root, u, 'Membaca'), W = m.W;
         for (var i = 1; i <= m.doc.numPages; i++) {
           u.prog.set(0.8 + 0.18 * (i - 1) / m.doc.numPages, 'Menyusun slide ' + i + ' dari ' + m.doc.numPages); var M = m.models[i - 1], pg = await m.doc.getPage(i), vp = pg.getViewport({ scale: 1 }), kt = [], s = Math.min(2.4, 2200 / Math.max(vp.width, vp.height)), blok = []; if (!W0) { W0 = vp.width; H0 = vp.height; }
@@ -77,8 +75,15 @@
             grup.forEach(function (ls) { var x0 = Math.min.apply(null, ls.map(function (l) { return l.x0; })), x1 = Math.max.apply(null, ls.map(function (l) { return l.x1; })), n = ls.length, lh = n > 1 ? (ls[n - 1].top - ls[0].top) / (n - 1) : ls[0].size * 1.2, rata = 'l'; if (n > 1) { var dL = 0, dC = 0, dR = 0; ls.forEach(function (l) { dL = Math.max(dL, l.x0 - x0); dR = Math.max(dR, x1 - l.x1); dC = Math.max(dC, Math.abs((l.x0 + l.x1) / 2 - (x0 + x1) / 2)); }); if (dL > 3 && dC < 3) rata = 'ctr'; else if (dL > 3 && dR < 2) rata = 'r'; }
               kt.push({ x: x0, y: ls[0].top - Math.max(0, lh - ls[0].size * 1.17) * 0.5, w: x1 - x0 + 2, h: ls[n - 1].bot - ls[0].top + 2, rata: rata, lh: lh, baris: ls.map(function (l) { var r = [], a = null; l.items.forEach(function (it) { var t = it.str, c = it.color ? W.hex6(it.color) : '000000'; if (a && it.x0 - a.x1 > 0.12 * it.size && !/\s$/.test(a.r.t) && !/^\s/.test(t)) t = ' ' + t; if (a && a.r.font === it.f.family && Math.abs(a.r.sz - it.size) < 0.3 && a.r.b === !!it.f.bold && a.r.i === !!it.f.italic && a.r.col === c) a.r.t += t; else r.push({ t: t, font: it.f.family, sz: it.size, b: !!it.f.bold, i: !!it.f.italic, col: c }); a = { r: r[r.length - 1], x1: it.x1 }; }); return r; }) }); nK++; }); });
           var zz = Math.min(W0 / vp.width, H0 / vp.height), lx = (W0 - vp.width * zz) / 2, ly = (H0 - vp.height * zz) / 2; if (Math.abs(zz - 1) > 0.002 || lx > 0.5 || ly > 0.5) kt.forEach(function (b) { b.x = b.x * zz + lx; b.y = b.y * zz + ly; b.w *= zz; b.h *= zz; b.lh *= zz; b.baris.forEach(function (l) { l.forEach(function (r) { r.sz *= zz; }); }); });
-          slide.push({ latar: { blob: await A.toBlob(kv, 'image/jpeg', 0.88), ext: 'jpeg' }, lx: lx, ly: ly, lw: vp.width * zz, lh: vp.height * zz, kotak: kt }); kv.width = kv.height = 0; pg.cleanup(); }
-        A.closePdf(m.doc);
+          await tiap({ kanvas: kv, lx: lx, ly: ly, lw: vp.width * zz, lh: vp.height * zz, kotak: kt, W: W0, H: H0, i: i, n: m.doc.numPages }); kv.width = kv.height = 0; pg.cleanup(); }
+    A.closePdf(m.doc); return { W: W0, H: H0, kotak: nK };
+  };
+  A.register('pdf-ke-ppt', function (root, p) {
+    var u = D.bagian(root), st = D.masuk(root, { engine: 'pdfjs' }), cara = A.seg(root, 'cara');
+    jalan(u, async function () {
+      var slide = [], W0 = 0, H0 = 0, nK = 0, i;
+      if (cara.value === 'edit') {
+        var hsl = await A.bacaSlidePdf(st, root, u, async function (z) { slide.push({ latar: { blob: await A.toBlob(z.kanvas, 'image/jpeg', 0.88), ext: 'jpeg' }, lx: z.lx, ly: z.ly, lw: z.lw, lh: z.lh, kotak: z.kotak }); }); W0 = hsl.W; H0 = hsl.H; nK = hsl.kotak;
       } else {
         var doc = await A.openPdf(st.bytes, root, st); for (i = 1; i <= doc.numPages; i++) { u.prog.set((i - 1) / doc.numPages, 'Mengubah halaman ' + i + ' dari ' + doc.numPages); var h = await doc.getPage(i), v = h.getViewport({ scale: 1 }); if (!W0) { W0 = v.width; H0 = v.height; } var c = await D.gambarHalaman(h, Math.min(3, 2400 / Math.max(v.width, v.height))), z1 = Math.min(W0 / v.width, H0 / v.height); slide.push({ latar: { blob: await A.toBlob(c, 'image/jpeg', 0.9), ext: 'jpeg' }, lx: (W0 - v.width * z1) / 2, ly: (H0 - v.height * z1) / 2, lw: v.width * z1, lh: v.height * z1 }); c.width = c.height = 0; h.cleanup(); } A.closePdf(doc);
       }

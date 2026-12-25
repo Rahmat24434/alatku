@@ -1,6 +1,6 @@
 # Alatku
 
-294 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+302 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -92,8 +92,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Konten & Medsos**
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
+- [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 223 template.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
-- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 172 template.
+- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 223 template.
+- [Buat Presentasi](https://urusanku.id/alatku/buat-presentasi.html): Slide untuk kantor, sekolah, sidang skripsi, dan proposal usaha.
 - [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
 - [Jedag Jedug (JJ) Foto](https://urusanku.id/alatku/jedag-jedug.html): Foto berganti pas di ketukan musik, 10 gaya.
 - [Gabung Video](https://urusanku.id/alatku/gabung-video.html): Satukan beberapa video dan foto jadi satu file.
@@ -120,6 +122,12 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lagu Jadi Video (MP3 ke MP4)](https://urusanku.id/alatku/mp3-ke-mp4.html): MP3 jadi video dengan sampul dan gelombang yang ikut musik.
 - [Ganti Latar Green Screen](https://urusanku.id/alatku/green-screen-video.html): Hapus latar hijau di video lalu ganti foto atau video lain.
 - [Buat Stiker WA](https://urusanku.id/alatku/buat-stiker.html): Foto jadi stiker dengan garis tepi dan tulisan.
+- [Buat Carousel](https://urusanku.id/alatku/buat-carousel.html): Postingan geser Instagram, TikTok, dan LinkedIn dalam satu berkas.
+- [Buat Infografis](https://urusanku.id/alatku/buat-infografis.html): Data dan langkah-langkah jadi gambar yang mudah dipahami.
+- [Papan Tulis dan Peta Pikiran](https://urusanku.id/alatku/papan-tulis.html): Mind map, diagram alur, kanban, SWOT, dan struktur organisasi.
+- [Mockup Kaus, Mug, dan HP](https://urusanku.id/alatku/mockup-desain.html): Tempel desainmu ke kaus, mug, tas, HP, poster, dan baliho.
+- [Template Dokumen](https://urusanku.id/alatku/template-dokumen.html): Proposal, laporan, invoice, penawaran, notulen, SOP, brosur, dan CV.
+- [Planner dan Kalender 2027](https://urusanku.id/alatku/buat-planner.html): Kalender 2027, planner mingguan, jadwal pelajaran, dan jurnal Ramadan.
 - [Thumbnail YouTube](https://urusanku.id/alatku/thumbnail-youtube.html): Template sampul video yang tulisannya terbaca di HP.
 - [Buat Quotes Gambar](https://urusanku.id/alatku/buat-quotes.html): Kata-kata bijak jadi gambar yang siap diposting.
 - [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
