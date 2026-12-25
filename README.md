@@ -1,6 +1,6 @@
 # Alatku
 
-372 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+382 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -65,6 +65,15 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat & Ekstrak 7z / RAR](https://urusanku.id/alatku/arsip-7z.html): Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.
 - [CSV ke Excel](https://urusanku.id/alatku/csv-ke-excel.html): CSV jadi XLSX rapi, nol di depan dan NIK tidak rusak.
 - [Excel ke CSV](https://urusanku.id/alatku/excel-ke-csv.html): Lembar Excel jadi CSV siap diimpor ke aplikasi.
+- [Buat Struktur Organisasi](https://urusanku.id/alatku/struktur-organisasi.html): Tulis jabatannya, bagannya jadi sendiri.
+- [Buat Mind Map](https://urusanku.id/alatku/mind-map.html): Peta konsep dan peta pikiran dari daftar tulisan.
+- [Buat Flowchart](https://urusanku.id/alatku/flowchart.html): Diagram alur jadi dari daftar langkah.
+- [Buat Pohon Keluarga](https://urusanku.id/alatku/pohon-keluarga.html): Silsilah dari kakek nenek sampai cucu.
+- [Diagram Fishbone](https://urusanku.id/alatku/diagram-fishbone.html): Tulang ikan untuk mencari akar masalah.
+- [Buat Gantt Chart](https://urusanku.id/alatku/gantt-chart.html): Jadwal kegiatan per minggu atau per bulan.
+- [Buat Timeline](https://urusanku.id/alatku/garis-waktu.html): Garis waktu sejarah, perjalanan, dan rencana.
+- [Buat Analisis SWOT](https://urusanku.id/alatku/analisis-swot.html): Kekuatan, kelemahan, peluang, dan ancaman dalam empat kotak.
+- [Buat Diagram Venn](https://urusanku.id/alatku/diagram-venn.html): Dua atau tiga himpunan beserta irisannya.
 
 **Foto & Gambar**
 
@@ -227,6 +236,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Keyboard Arab Online](https://urusanku.id/alatku/keyboard-arab.html): Ketik huruf Arab dan harakat tanpa pasang keyboard.
 - [Sandi Morse](https://urusanku.id/alatku/sandi-morse.html): Teks ke Morse dan sebaliknya, lengkap dengan bunyi.
 - [Sandi Pramuka](https://urusanku.id/alatku/sandi-pramuka.html): Sandi kotak, rumput, semaphore, AN, AZ, dan angka.
+- [Word Cloud (Awan Kata)](https://urusanku.id/alatku/word-cloud.html): Kata yang paling sering muncul jadi paling besar.
 
 **Kalkulator**
 

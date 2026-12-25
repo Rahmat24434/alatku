@@ -25,6 +25,7 @@
 
     // ---------- mulai kosong dan dari foto ----------
     A.$$('[data-uk]', root).forEach(function (b) { b.addEventListener('click', function () { var u = b.dataset.uk; if (u === 'sendiri') { buka({ panel: 'ukuran' }); return; } u = u.split('x').map(Number); buka({ w: u[0], h: u[1], ukuranPasti: true, panel: 'tambahteks' }); }); });
+    A.$$('[data-panelawal]', root).forEach(function (b) { b.addEventListener('click', function () { buka({ w: 1080, h: 1350, panel: b.dataset.panelawal, templat: null }).then(function () { if (b.dataset.panelawal === 'bagan' && root._st) root._st.S.buatBagan(); else if (root._st && root._st.S.hp.matches) root._st.panel(b.dataset.panelawal); }); }); });
     A.$$('[data-jenis]', root).forEach(function (b) { b.addEventListener('click', function () { var u = b.dataset.ukuran.split('x').map(Number); buka({ w: u[0], h: u[1], panel: 'templat', tab: b.dataset.jenis }); }); });
     // PDF menjadi halaman desain, berkas .alatku membuka proyek dari perangkat lain
     async function bukaPdf(f) { await buka({ w: 1240, h: 1754, panel: 'tambahteks', templat: null }); if (root._st) { try { await root._st.S.imporPdf(f, true); } catch (e) { root._st.S.roti(e.user ? e.message : 'PDF gagal dibuka: ' + e.message, 5000); } } }
