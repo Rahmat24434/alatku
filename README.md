@@ -93,7 +93,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
-- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 91 templat.
+- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 172 template.
 - [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
 - [Jedag Jedug (JJ) Foto](https://urusanku.id/alatku/jedag-jedug.html): Foto berganti pas di ketukan musik, 10 gaya.
 - [Gabung Video](https://urusanku.id/alatku/gabung-video.html): Satukan beberapa video dan foto jadi satu file.
@@ -120,14 +120,14 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lagu Jadi Video (MP3 ke MP4)](https://urusanku.id/alatku/mp3-ke-mp4.html): MP3 jadi video dengan sampul dan gelombang yang ikut musik.
 - [Ganti Latar Green Screen](https://urusanku.id/alatku/green-screen-video.html): Hapus latar hijau di video lalu ganti foto atau video lain.
 - [Buat Stiker WA](https://urusanku.id/alatku/buat-stiker.html): Foto jadi stiker dengan garis tepi dan tulisan.
-- [Thumbnail YouTube](https://urusanku.id/alatku/thumbnail-youtube.html): Templat sampul video yang tulisannya terbaca di HP.
+- [Thumbnail YouTube](https://urusanku.id/alatku/thumbnail-youtube.html): Template sampul video yang tulisannya terbaca di HP.
 - [Buat Quotes Gambar](https://urusanku.id/alatku/buat-quotes.html): Kata-kata bijak jadi gambar yang siap diposting.
 - [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
 - [Kartu Ucapan Digital](https://urusanku.id/alatku/kartu-ucapan.html): Lebaran, Ramadan, Natal, ulang tahun, wisuda, dan duka cita.
 - [Undangan Digital](https://urusanku.id/alatku/buat-undangan.html): Pernikahan, aqiqah, syukuran, ulang tahun, buka bersama.
 - [Sertifikat Massal](https://urusanku.id/alatku/buat-sertifikat.html): Satu desain, ratusan nama dari Excel, jadi satu PDF.
 - [Daftar Menu & Harga](https://urusanku.id/alatku/daftar-menu.html): Menu warung, kafe, laundry, salon, siap cetak.
-- [Templat Story](https://urusanku.id/alatku/template-story.html): Story Instagram, WhatsApp, dan TikTok ukuran 9:16.
+- [Template Story](https://urusanku.id/alatku/template-story.html): Story Instagram, WhatsApp, dan TikTok ukuran 9:16.
 - [Buat Logo](https://urusanku.id/alatku/buat-logo.html): Logo usaha dari ikon, tulisan, dan bentuk. PNG transparan.
 - [Kartu Nama & Kartu ID](https://urusanku.id/alatku/kartu-nama.html): Kartu nama, kartu panitia, dan kartu peserta siap cetak.
 - [Spanduk & Banner](https://urusanku.id/alatku/buat-spanduk.html): Spanduk warung, acara, X-banner, dan sampul media sosial.
