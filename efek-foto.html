@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#2f6fe0">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=ea4d8933">
+<link rel="stylesheet" href="assets/style.css?v=ce1b5474">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Alatku">
@@ -61,7 +61,8 @@
 <section class="panel" data-tool="efek-foto">
   <header class="panel-head"><span class="ticon cat-kon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></span><div><h1>Efek Foto</h1><p>Glitch, film lama, neon, lukisan, salju, dan bingkai.</p></div></header>
   <div class="panel-body">
-<label class="drop" for="efek-foto--file" data-drop><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><b>Pilih foto</b><span>JPG, PNG, WebP, HEIC, atau GIF</span><input type="file" id="efek-foto--file" class="sr-only" accept="image/*,.heic,.heif"></label><div class="filecard" data-info hidden></div>
+<label class="drop" for="efek-foto--file" data-drop><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><b>Pilih foto</b><span>JPG, PNG, WebP, HEIC, atau GIF</span><input type="file" id="efek-foto--file" class="sr-only" accept="image/*,.heic,.heif"></label><section class="ef-contoh" data-contoh><p>Mau lihat dulu? Ketuk contohnya, fotomu menyusul.</p><ul><li><button type="button" data-f="kucing" data-e="kartun"><img src="contoh/ef/kucing-kartun.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Kartun</span></button></li><li><button type="button" data-f="kota" data-e="tepineon"><img src="contoh/ef/kota-tepineon.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Tepi neon</span></button></li><li><button type="button" data-f="bunga" data-e="lukisanminyak"><img src="contoh/ef/bunga-lukisanminyak.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Lukisan minyak</span></button></li><li><button type="button" data-f="konser" data-e="glitch"><img src="contoh/ef/konser-glitch.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Glitch</span></button></li><li><button type="button" data-f="gunung" data-e="salju"><img src="contoh/ef/gunung-salju.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Salju</span></button></li><li><button type="button" data-f="kopi" data-e="sketsa"><img src="contoh/ef/kopi-sketsa.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Sketsa pensil</span></button></li><li><button type="button" data-f="pantai" data-e="popart"><img src="contoh/ef/pantai-popart.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Pop art</span></button></li><li><button type="button" data-f="nikah" data-e="valentine"><img src="contoh/ef/nikah-valentine.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Penuh cinta</span></button></li><li><button type="button" data-f="keluarga" data-e="fotoinstan"><img src="contoh/ef/keluarga-fotoinstan.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Foto instan</span></button></li><li><button type="button" data-f="masjid" data-e="lenteraraya"><img src="contoh/ef/masjid-lenteraraya.webp" width="144" height="192" alt="" loading="lazy" decoding="async"><span>Lentera Ramadan</span></button></li></ul></section>
+<div class="filecard" data-info hidden></div>
 <div data-kerja hidden><div class="ef-dua"><div class="ef-kiri"><div data-layar></div><p class="hint" data-ket></p></div>
 <div class="ef-kanan studio-mini"><div class="field wide"><span class="label">Pilih</span><div class="seg" role="group" aria-label="Pilih" data-seg="jenis"><button type="button" data-v="efek" aria-pressed="true">189 efek</button><button type="button" data-v="filter" aria-pressed="false">75 filter</button></div></div><div class="ef-atur" data-atur-efek hidden></div><div class="ef-kisi" data-kisi></div></div></div>
 <div class="opts"><div class="field"><label class="label" for="efek-foto--hasil">Simpan sebagai</label><select id="efek-foto--hasil"><option value="jpg" selected>Foto JPG</option><option value="png">Foto PNG</option><option value="mp4">Video 6 detik, efeknya bergerak</option></select></div></div></div>
@@ -85,12 +86,12 @@
 </footer>
 <div class="scrim" data-close-nav hidden></div>
 <div class="toast" role="status" aria-live="polite"></div>
-<script>window.ALATKU_MODE="site";window.ALATKU_ASSETS="assets/";window.ALATKU_V="f6a801aa";window.ALATKU_S={"media.js":"aec769c3","lapis.js":"2922ba80","suara.js":"8024edea","bunyi.js":"ce34bf65","musik.js":"aab16a21","foto.js":"2a5c3c0b","mesin-video.js":"f49c8725","hias.js":"6bfa4aad","efek.js":"5beead8a","judul.js":"8d90a4e2","template-video.js":"b52e8526","ucapan.js":"0a4a9adf","ikon-studio.js":"49086555","studio-ui.js":"bd44a885","studio.js":"76913c8d","studio.css":"115dbfc0"};</script>
+<script>window.ALATKU_MODE="site";window.ALATKU_ASSETS="assets/";window.ALATKU_V="f6a801aa";window.ALATKU_S={"media.js":"e12aefa1","lapis.js":"2922ba80","suara.js":"8024edea","bunyi.js":"ce34bf65","musik.js":"aab16a21","foto.js":"2a5c3c0b","mesin-video.js":"f49c8725","hias.js":"6bfa4aad","efek.js":"5beead8a","judul.js":"8d90a4e2","template-video.js":"b52e8526","ucapan.js":"0a4a9adf","ikon-studio.js":"49086555","studio-ui.js":"bd44a885","studio.js":"76913c8d","studio.css":"467c91dc"};</script>
 <script src="assets/config.js?v=dd84a357"></script>
 <script src="assets/core.js?v=f6a801aa"></script>
-<script src="assets/media.js?v=aec769c3"></script>
+<script src="assets/media.js?v=e12aefa1"></script>
 <script src="assets/t-videomudah.js?v=c68a79d2"></script>
-<script src="assets/t-efek.js?v=f6225acd"></script>
+<script src="assets/t-efek.js?v=5c875abf"></script>
 <script>Alatku.boot();</script>
 <script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
 </body>

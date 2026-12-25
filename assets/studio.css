@@ -105,7 +105,7 @@ body.studio-buka{overflow:hidden}
 .stp-tab button{flex:none;padding:6px 12px!important;border-radius:99px;font-weight:600!important;font-size:13px!important;color:var(--sm)!important;white-space:nowrap}
 .stp-tab button[aria-pressed=true]{background:var(--s3);color:var(--st)!important}
 .stp-b{display:grid;gap:6px}.stp-b>.lb,.studio .lb1{font-size:12.5px;font-weight:600;color:var(--sm)}
-.stp-g{display:grid;grid-template-columns:104px 1fr 52px;gap:10px;align-items:center}.stp-g label{font-size:13px;color:var(--sm);font-weight:600}.stp-g output{font-family:var(--mono);font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.stp-g{display:grid;grid-template-columns:104px minmax(0,1fr) 52px;gap:10px;align-items:center}.stp-g label{font-size:13px;color:var(--sm);font-weight:600}.stp-g output{font-family:var(--mono);font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
 .stp-c{display:flex;flex-wrap:wrap;gap:6px}
 .stp-c button{padding:7px 12px!important;border-radius:9px;background:var(--s2)!important;font-size:13px!important;font-weight:600!important;border:1px solid transparent!important}
 .stp-c button:hover{background:var(--s3)!important}

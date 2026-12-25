@@ -67,4 +67,14 @@
   A.SKRIP_VIDEO = ['lapis.js', 'suara.js', 'bunyi.js', 'musik.js', 'foto.js', 'mesin-video.js', 'hias.js', 'efek.js', 'judul.js'];
   A.SKRIP_STUDIO = A.SKRIP_VIDEO.concat(['template-video.js', 'ucapan.js', 'ikon-studio.js', 'studio-ui.js', 'studio.js']);
   A.sidikTv = function (id, x) { return new URL('contoh/tv/' + id + '.' + x, document.baseURI).href; }; // gambar dan cuplikan contoh template
+  // ---------- cuplikan bergerak di galeri ----------
+  // Laptop: bergerak saat ditunjuk. HP: yang sedang terlihat bergerak sendiri, paling banyak tiga sekaligus.
+  A.hidupTv = function (kis) {
+    var h = A.h, diam = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, hemat = navigator.connection && navigator.connection.saveData, tunjuk = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches, jalan = []; if (diam || hemat && !tunjuk) return { segar: function () {}, henti: function () {} };
+    function putar(b) { var v = q(b, 'video'); if (!v) { v = h('video', { muted: '', loop: '', playsinline: '', preload: 'auto', 'aria-hidden': 'true', tabindex: '-1' }); v.muted = true; v.src = b.dataset.v; v.addEventListener('playing', function () { b.classList.add('gerak'); }); q(b, '.tv-g').appendChild(v); } var p = v.play(); if (p) p.catch(function () {}); if (jalan.indexOf(b) < 0) jalan.push(b); }
+    function henti(b) { var v = q(b, 'video'); b.classList.remove('gerak'); if (v) v.pause(); jalan = jalan.filter(function (z) { return z !== b; }); }
+    if (tunjuk) { kis.addEventListener('pointerover', function (e) { var b = e.target.closest('.tv'); if (b && jalan.indexOf(b) < 0) { jalan.slice().forEach(henti); putar(b); } }); kis.addEventListener('pointerleave', function () { jalan.slice().forEach(henti); }); kis.addEventListener('focusin', function (e) { var b = e.target.closest('.tv'); if (b) { jalan.slice().forEach(henti); putar(b); } }); }
+    else if (window.IntersectionObserver) { var lihat = []; var io = new IntersectionObserver(function (es) { es.forEach(function (x) { var i = lihat.indexOf(x.target); if (x.isIntersecting) { if (i < 0) lihat.push(x.target); } else { if (i >= 0) lihat.splice(i, 1); henti(x.target); } }); lihat.sort(function (a, b) { var x = a.getBoundingClientRect(), y = b.getBoundingClientRect(); return x.top - y.top || x.left - y.left; }); lihat.slice(0, 3).forEach(putar); lihat.slice(3).forEach(henti); }, { threshold: 0.7 }); A.$$('.tv', kis).forEach(function (b) { io.observe(b); }); }
+    return { segar: function () { jalan.slice().forEach(function (b) { if (b.closest('[hidden]')) henti(b); }); }, henti: function () { jalan.slice().forEach(henti); } };
+  };
 })();

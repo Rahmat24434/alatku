@@ -1,0 +1,106 @@
+{
+ "foto": [
+  {
+   "f": "kucing",
+   "id": "kartun",
+   "n": "Kartun"
+  },
+  {
+   "f": "kota",
+   "id": "tepineon",
+   "n": "Tepi neon"
+  },
+  {
+   "f": "bunga",
+   "id": "lukisanminyak",
+   "n": "Lukisan minyak"
+  },
+  {
+   "f": "konser",
+   "id": "glitch",
+   "n": "Glitch"
+  },
+  {
+   "f": "gunung",
+   "id": "salju",
+   "n": "Salju"
+  },
+  {
+   "f": "kopi",
+   "id": "sketsa",
+   "n": "Sketsa pensil"
+  },
+  {
+   "f": "pantai",
+   "id": "popart",
+   "n": "Pop art"
+  },
+  {
+   "f": "nikah",
+   "id": "valentine",
+   "n": "Penuh cinta"
+  },
+  {
+   "f": "keluarga",
+   "id": "fotoinstan",
+   "n": "Foto instan"
+  },
+  {
+   "f": "masjid",
+   "id": "lenteraraya",
+   "n": "Lentera Ramadan"
+  }
+ ],
+ "video": [
+  {
+   "f": "konser",
+   "id": "rgb",
+   "n": "RGB geser"
+  },
+  {
+   "f": "pantai",
+   "id": "vhs",
+   "n": "VHS"
+  },
+  {
+   "f": "kota",
+   "id": "hujan",
+   "n": "Hujan"
+  },
+  {
+   "f": "anak",
+   "id": "konfeti",
+   "n": "Konfeti"
+  },
+  {
+   "f": "kopi",
+   "id": "tiga",
+   "n": "Layar tiga"
+  },
+  {
+   "f": "nikah",
+   "id": "cahaya",
+   "n": "Cahaya bocor"
+  },
+  {
+   "f": "kucing",
+   "id": "piksel8",
+   "n": "Game 8-bit"
+  },
+  {
+   "f": "masjid",
+   "id": "kembangapi",
+   "n": "Kembang api"
+  },
+  {
+   "f": "sawah",
+   "id": "filmtua",
+   "n": "Film tua"
+  },
+  {
+   "f": "gunung",
+   "id": "badaisalju",
+   "n": "Badai salju"
+  }
+ ]
+}

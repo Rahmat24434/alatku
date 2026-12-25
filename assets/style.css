@@ -867,13 +867,18 @@ img.pra-media{width:auto;max-width:100%;margin:0 auto;background:none}
 @media (prefers-reduced-motion:reduce){.tv-muat{animation-duration:3s}}
 /* efek video dan efek foto: kisi contoh memakai gaya panel editor dengan warna halaman */
 .studio-mini{--s1:var(--surface);--s2:var(--surface-2);--s3:var(--surface-3);--sg:var(--line);--st:var(--ink);--sm:var(--muted);--sa:var(--c-kon);--sb:var(--c-kon)}
-.ef-dua{display:grid;gap:20px}.ef-kiri,.ef-kanan{min-width:0}.ef-kanan{display:grid;gap:14px;align-content:start}.ef-kiri .hint{text-align:center;margin:8px 0 0;min-height:1.4em}
+.ef-dua{display:grid;gap:20px}.ef-kiri,.ef-kanan{min-width:0}.ef-kanan{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}.ef-kiri .hint{text-align:center;margin:8px 0 0;min-height:1.4em}
 .ef-kisi{max-height:min(560px,64vh);overflow-y:auto;scrollbar-width:thin;padding:2px 6px 2px 2px;margin-right:-6px}.ef-kisi .stp-k{grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:11px}
 .studio-mini .stp-k button,.studio-mini .stp-kt button{border:0;background:none;padding:0;font:inherit;cursor:pointer;color:var(--muted)}.studio-mini .stp-kt button{font-size:13px}.studio-mini .stp-kt{padding-bottom:4px}
 .studio-mini input[type=search]{border:1.5px solid var(--line);background:var(--surface-2);border-radius:10px;padding:9px 12px;font:inherit;color:var(--ink)}
 .studio-mini .stp-k button .kt svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-.ef-atur{display:grid;gap:12px;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:12px 14px}.ef-atur[hidden]{display:none}.ef-satu{display:grid;gap:9px}.ef-satu+.ef-satu{border-top:1px solid var(--line);padding-top:12px}.ef-kpl{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ef-atur{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:12px 14px}.ef-atur[hidden]{display:none}.ef-satu{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}.ef-atur input[type=range]{min-width:0;width:100%;padding:0;border:0;background:none;accent-color:var(--c-kon)}.ef-satu+.ef-satu{border-top:1px solid var(--line);padding-top:12px}.ef-kpl{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .ef-atur input[type=text]{border:1.5px solid var(--line);background:var(--surface);border-radius:9px;padding:8px 10px;font:inherit;color:var(--ink);width:100%}
 .studio-mini .stp-w button{border:1px solid var(--line);cursor:pointer}
+.tv-mulai{display:grid;gap:10px;min-width:0}.tv-mulai-k{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.tv-mulai-k a{font-size:14.5px;font-weight:600}
+.tv-geser{list-style:none;margin:0;padding:3px 3px 8px;display:flex;gap:12px;overflow-x:auto;scrollbar-width:thin;scroll-snap-type:x proximity}.tv-geser li{flex:0 0 112px;scroll-snap-align:start}.tv-geser .tv b{font-size:13.5px;font-weight:600;line-height:1.3}
+.ef-contoh{display:grid;gap:9px;min-width:0}.ef-contoh[hidden]{display:none}.ef-contoh p{margin:0;color:var(--muted);font-size:14.5px}.ef-contoh ul{list-style:none;margin:0;padding:3px 3px 8px;display:flex;gap:11px;overflow-x:auto;scrollbar-width:thin}
+.ef-contoh li{flex:0 0 92px}.ef-contoh button{display:block;width:100%;border:0;background:none;padding:0;font:inherit;color:var(--ink);cursor:pointer;text-align:left}.ef-contoh img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:11px;background:var(--surface-3);margin-bottom:6px;transition:box-shadow .15s}
+.ef-contoh button:hover img,.ef-contoh button:focus-visible img{box-shadow:0 0 0 3px var(--c-kon)}.ef-contoh button:focus-visible{outline:0}.ef-contoh span{display:block;font-size:13px;line-height:1.3}
 @media (min-width:820px){.ef-dua{grid-template-columns:minmax(280px,1fr) minmax(300px,420px);gap:26px}.ef-kiri{position:sticky;top:78px;align-self:start}}
 .studio-mini .cek{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
