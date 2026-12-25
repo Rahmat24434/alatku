@@ -356,6 +356,8 @@
     return viaImg(blob);
   };
   A.dims = function (im) { return { w: im.naturalWidth || im.width, h: im.naturalHeight || im.height }; };
+  // lebar bagian dalam sebuah elemen, tanpa padding
+  A.lebarIsi = function (el) { var c = getComputedStyle(el); return Math.max(0, el.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight)); };
   A.canvas = function (w, h) {
     var c = document.createElement('canvas');
     c.width = Math.max(1, Math.round(w));
@@ -493,45 +495,48 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setNav(false); });
     A.$$('.rail a').forEach(function (a) { a.addEventListener('click', function () { setNav(false); }); });
 
-    // pencarian di daftar alat (samping)
+    // pencarian: mesinnya (cari.js) dimuat saat kotak cari pertama kali dipakai
+    var mesinCari = null;
+    function denganMesin(cb) {
+      if (window.AlatkuCari) { cb(window.AlatkuCari); return; }
+      if (!mesinCari) mesinCari = new Promise(function (res, rej) { var s = document.createElement('script'), src = A.$('[data-cari]'); s.src = src ? src.dataset.cari : A.url('cari.js'); s.onload = function () { res(window.AlatkuCari); }; s.onerror = function () { mesinCari = null; rej(new Error('cari')); }; document.head.appendChild(s); });
+      mesinCari.then(cb, function () { /* kotak cari diam saja kalau internet putus */ });
+    }
     var rc = A.$('#rail-cari');
     if (rc) {
-      var grup = A.$$('.rail-grup'), semula = grup.map(function (g) { return g.open; }), kosongR = A.$('.rail-kosong');
-      rc.addEventListener('input', function () {
-        var words = rc.value.trim().toLowerCase().split(/\s+/).filter(Boolean), ada = false;
-        grup.forEach(function (g, i) {
-          var n = 0;
-          A.$$('a', g).forEach(function (a) {
-            var t = (a.textContent + ' ' + (a.dataset.k || '')).toLowerCase(), ok = words.every(function (w) { return t.indexOf(w) >= 0; });
-            a.hidden = !ok; if (ok) n++;
-          });
-          g.hidden = !n; if (n) ada = true;
-          g.open = words.length ? n > 0 : semula[i];
+      var grup = A.$$('.rail-grup'), semula = grup.map(function (g) { return g.open; }), kosongR = A.$('.rail-kosong'), tautR = A.$$('.rail-grup a'), cariR = null, atasR = null;
+      var cariRel = function () {
+        denganMesin(function (buat) {
+          cariR = cariR || buat(tautR.map(function (a) { return { nama: a.textContent, kata: (a.dataset.k || '') + ' ' + a.getAttribute('href').replace(/\.html$/, '') }; }));
+          var isi = rc.value.trim(), h = isi ? cariR(isi) : null, kena = {}; atasR = h && h[0] ? tautR[h[0].i] : null; if (h) h.forEach(function (x) { kena[x.i] = 1; });
+          tautR.forEach(function (a, i) { a.hidden = !!h && !kena[i]; });
+          grup.forEach(function (g, i) { var ada = !h || A.$$('a', g).some(function (a) { return !a.hidden; }); g.hidden = !ada; g.open = h ? ada : semula[i]; });
+          if (kosongR) kosongR.hidden = !h || h.length > 0;
         });
-        if (kosongR) kosongR.hidden = ada;
-      });
-      rc.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var a = A.$('.rail-grup:not([hidden]) a:not([hidden])'); if (a && rc.value.trim()) location.href = a.href; } });
+      };
+      rc.addEventListener('input', cariRel); rc.addEventListener('focus', function () { denganMesin(function () {}); }, { once: true });
+      rc.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (atasR && rc.value.trim()) location.href = atasR.href; } });
       // posisi gulir daftar supaya alat yang sedang dibuka terlihat
       var kini = A.$('.rail a[aria-current="page"]'), rail = A.$('.rail');
       if (kini && rail && kini.offsetTop > rail.clientHeight - 60) rail.scrollTop = kini.offsetTop - rail.clientHeight / 2;
     }
 
     var search = A.$('#tool-search');
-    if (search) search.addEventListener('input', function () {
-      var words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean), any = false;
-      A.$$('[data-cat-block]').forEach(function (blk) {
-        var vis = 0;
-        A.$$('.tool-card', blk).forEach(function (c) {
-          var ok = words.every(function (w) { return c.dataset.search.indexOf(w) >= 0; });
-          c.hidden = !ok;
-          if (ok) vis++;
+    if (search) {
+      var blok = A.$$('[data-cat-block]'), kartuS = [], cariB = null, hasilB = null, nr = A.$('[data-noresult]'), lompat = A.$('.lompat-kat');
+      blok.forEach(function (b) { A.$$('.tool-card', b).forEach(function (c) { kartuS.push(c); }); });
+      var cariBeranda = function () {
+        denganMesin(function (buat) {
+          cariB = cariB || buat(kartuS.map(function (c) { var b = A.$('b', c); return { nama: b ? b.textContent : '', kata: c.dataset.search }; }));
+          var isi = search.value.trim(), h = isi ? cariB(isi) : null;
+          if (!hasilB) { hasilB = A.h('section', { class: 'cat-block', hidden: true }, [A.h('h2', { text: 'Hasil pencarian' }), A.h('div', { class: 'tool-grid', 'aria-live': 'polite' })]); blok[0].parentNode.insertBefore(hasilB, blok[0]); }
+          var g = hasilB.lastChild; g.textContent = ''; if (h) h.slice(0, 30).forEach(function (x) { g.appendChild(kartuS[x.i].cloneNode(true)); });
+          hasilB.hidden = !h || !h.length; blok.forEach(function (b) { b.hidden = !!h; }); if (lompat) lompat.hidden = !!h; if (nr) nr.hidden = !h || h.length > 0;
         });
-        blk.hidden = !vis;
-        if (vis) any = true;
-      });
-      var nr = A.$('[data-noresult]');
-      if (nr) nr.hidden = any;
-    });
+      };
+      search.addEventListener('input', cariBeranda); search.addEventListener('focus', function () { denganMesin(function () {}); }, { once: true }); if (search.value) cariBeranda();
+      search.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var a = hasilB && !hasilB.hidden && A.$('.tool-card', hasilB); if (a) location.href = a.href; } });
+    }
 
     if (MODE === 'app') {
       window.addEventListener('hashchange', route);

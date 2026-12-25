@@ -747,6 +747,9 @@
     });
   });
 
+  // dipakai alat PDF di berkas lain (t-pdfubah.js, t-pdfedit.js)
+  A.pdf = { masuk: pdfInput, bingkai: frame, bagian: parts, gambarHalaman: renderPage, mesinWord: loadWordEngine, bukaHuruf: openPdfWithFonts, blob: pdfBlob, cap: stamp, UKURAN: SIZES };
+
   // ======================= NOMOR HALAMAN =======================
   A.register('nomor-halaman-pdf', function (root, p) {
     var u = parts(root), st = pdfInput(root, { engine: 'pdflib' });

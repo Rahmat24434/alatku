@@ -4,7 +4,7 @@ export default {
     title: 'Tentang Alatku',
     desc: 'Alatku adalah kumpulan alat online gratis berbahasa Indonesia yang berjalan di browser tanpa mengunggah file.',
     isi: `<article class="view prose" data-view="tentang"><h1>Tentang Alatku</h1>
-<p>Alatku adalah kumpulan alat online gratis berbahasa Indonesia untuk pekerjaan sehari-hari: mengompres dan mengubah PDF, merapikan dokumen Office, mengolah gambar, menghitung listrik, cicilan, dan nilai sekolah, membuat tulisan unik, mengundi nama, sampai mengecek keyboard dan kamera.</p>
+<p>Alatku adalah kumpulan alat online gratis berbahasa Indonesia untuk pekerjaan sehari-hari: mengompres, mengubah, dan mengedit PDF, memindai dokumen, menghapus latar dan memperjelas foto, menghitung listrik, cicilan, dan nilai sekolah, membuat tulisan unik, mengundi nama, sampai mengecek keyboard dan kamera.</p>
 <p>Situs ini bagian dari <a href="https://urusanku.id/">Urusanku</a>, dibuat oleh Rahmat Ridhatullah.</p>
 <h2>Bagaimana Alatku bekerja</h2>
 <p>Alat berjalan langsung di browser perangkatmu. File yang kamu pilih dibaca dan diproses di komputer atau HP-mu sendiri, lalu hasilnya diunduh dari sana juga. Tidak ada file yang diunggah ke server, sehingga dokumen pribadi seperti KTP, ijazah, atau surat dinas tetap berada di tanganmu.</p>
@@ -19,7 +19,13 @@ export default {
 <li>pdf-lib (lisensi MIT) untuk menyusun dan mengubah PDF.</li>
 <li>JSZip (lisensi MIT) untuk file ZIP dan dokumen Office.</li>
 <li>7-Zip karya Igor Pavlov, lewat 7z-wasm (lisensi GNU LGPL dengan pembatasan unRAR) untuk membuat dan membuka arsip 7z, RAR, dan lainnya. Kode sumbernya tersedia di <a href="https://www.7-zip.org" rel="noopener">7-zip.org</a> dan <a href="https://github.com/use-strict/7z-wasm" rel="noopener">github.com/use-strict/7z-wasm</a>.</li>
-<li>QR Code Generator oleh Kazuhiko Arase (lisensi MIT).</li>
+<li>libheif dan libde265 (lisensi GNU LGPL 3.0) untuk membuka foto HEIC dari iPhone. Kode sumbernya di <a href="https://github.com/strukturag/libheif" rel="noopener">github.com/strukturag/libheif</a>.</li>
+<li>QPDF (lisensi Apache 2.0) untuk mengunci dan membuka kunci PDF.</li>
+<li>Tesseract OCR lewat Tesseract.js (lisensi Apache 2.0) untuk membaca teks di gambar.</li>
+<li>U2-Net dan MODNet (lisensi Apache 2.0) untuk menghapus latar foto, dijalankan dengan ONNX Runtime (lisensi MIT).</li>
+<li>Real-ESRGAN (lisensi BSD 3-Clause) untuk memperjelas foto.</li>
+<li>ZXing-C++ (lisensi Apache 2.0), JsBarcode, dan QR Code Generator oleh Kazuhiko Arase (lisensi MIT) untuk QR dan barcode.</li>
+<li>gifenc (lisensi MIT) untuk membuat GIF.</li>
 <li>Ikon Lucide (lisensi ISC).</li>
 <li>Huruf Hanken Grotesk, Bricolage Grotesque, Spline Sans Mono, Noto, dan beberapa huruf tulisan tangan (SIL Open Font License dan Apache 2.0).</li>
 </ul>
@@ -35,7 +41,7 @@ export default {
 <h2>File dan isian yang kamu proses</h2>
 <p>Pemrosesan file di Alatku (PDF, dokumen Office, gambar, suara, video, dan teks) dilakukan di dalam browser perangkatmu. File tidak dikirim ke server Alatku atau pihak lain, dan Alatku tidak menyimpan salinannya. Angka yang kamu isi di kalkulator juga dihitung di perangkatmu.</p>
 <h2>Kamera, mikrofon, dan sensor</h2>
-<p>Alat seperti tes kamera, cermin, tes mikrofon, dan waterpass meminta izin ke browser lebih dulu. Gambar dan suaranya hanya ditampilkan di layarmu, tidak dikirim ke mana pun. Izinnya bisa dicabut kapan saja lewat setelan browser.</p>
+<p>Alat seperti scan QR, tes kamera, tes mikrofon, dan waterpass meminta izin ke browser lebih dulu. Gambar dan suaranya hanya diolah di perangkatmu, tidak dikirim ke mana pun. Izinnya bisa dicabut kapan saja lewat setelan browser.</p>
 <h2>Yang tersimpan di perangkatmu</h2>
 <p>Beberapa alat menyimpan isian terakhirmu, seperti catatan, daftar nama undian, dan jumlah tasbih, di penyimpanan browser supaya tidak hilang saat halaman ditutup. Isinya hanya ada di perangkat itu dan terhapus bila kamu membersihkan data situs.</p>
 <h2>Alat yang menghubungi layanan lain</h2>
@@ -44,6 +50,7 @@ export default {
 <li><b>Cek alamat IP</b> meminta alamat IP dan perkiraan lokasimu dari Cloudflare, dengan cadangan ipify.</li>
 <li><b>Tes kecepatan internet</b> mengunduh dan mengunggah data acak ke server Cloudflare.</li>
 </ul>
+<p>Alat seperti hapus background, perjelas foto, dan gambar ke teks mengunduh modelnya dari situs ini ke perangkatmu saat pertama dipakai. Yang bergerak hanya modelnya ke perangkatmu, fotomu tidak dikirim ke mana pun.</p>
 <p>Seperti kunjungan ke situs mana pun, layanan itu dapat melihat alamat IP-mu. Permintaannya baru dikirim saat kamu membuka alat tersebut.</p>
 <h2>Data yang tercatat</h2>
 <p>Alatku tidak memiliki akun pengguna dan tidak mengumpulkan data pribadi. Situs ini dihosting oleh GitHub Pages; seperti layanan hosting pada umumnya, GitHub dapat mencatat data teknis seperti alamat IP untuk keamanan dan operasional. Lihat <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Pernyataan Privasi GitHub</a>.</p>

@@ -50,6 +50,18 @@ for (const f of fs.readdirSync(path.join(SRC, 'alat')).filter((f) => f.endsWith(
   const m = await import(pathToFileURL(path.join(SRC, 'alat', f)).href);
   for (const t of m.default) ALAT.push(t);
 }
+// urutan di dalam kategori: yang paling sering dicari lebih dulu, sisanya mengikuti urutan berkas
+const URUT = {
+  pdf: 'kompres-pdf gabung-pdf pdf-ke-word word-ke-pdf jpg-ke-pdf pdf-ke-jpg edit-pdf tanda-tangan-pdf pisah-pdf pdf-ke-excel excel-ke-pdf kompres-pdf-200kb scan-ke-pdf ppt-ke-pdf pdf-ke-ppt kunci-pdf buka-kunci-pdf hapus-halaman-pdf putar-pdf atur-halaman-pdf nomor-halaman-pdf watermark-pdf pdf-ke-teks potong-pdf halaman-per-lembar',
+  doc: 'gambar-ke-teks foto-ke-excel kompres-dokumen',
+  img: 'hapus-background kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
+  hit: 'kalkulator-ilmiah hitung-umur kalkulator-persen kurs-dollar kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual kalkulator-emas biaya-listrik-alat kalkulator-bensin',
+};
+for (const [k, d] of Object.entries(URUT)) {
+  const u = d.split(' '), n = (t) => { const i = u.indexOf(t.id); return i < 0 ? 999 : i; };
+  const isi = ALAT.filter((t) => t.cat === k).map((t, i) => [n(t), i, t]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
+  let j = 0; for (let i = 0; i < ALAT.length; i++) if (ALAT[i].cat === k) ALAT[i] = isi[j++];
+}
 const idSudah = new Set();
 for (const t of ALAT) {
   if (idSudah.has(t.id)) throw new Error('id ganda: ' + t.id);
@@ -78,7 +90,7 @@ function rel(aktif) {
   const kat = aktif && aktif.cat;
   return `<nav class="rail" id="rail" aria-label="Semua alat">
   <div class="rail-head"><b>Semua alat</b><button type="button" class="rail-close" data-close-nav aria-label="Tutup daftar alat">×</button></div>
-  <div class="rail-cari"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="rail-cari" placeholder="Cari alat" aria-label="Cari alat" autocomplete="off"></div>
+  <div class="rail-cari"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="rail-cari" data-cari="assets/cari.js?v=${v('cari.js')}" placeholder="Cari alat" aria-label="Cari alat" autocomplete="off"></div>
   <a class="navlink navhome" href="./"${aktif ? '' : ' aria-current="page"'}><span class="ticon cat-home">${RUMAH}</span><span>Beranda</span></a>
 ${KATEGORI.map(([id, nama]) => {
     const ts = ALAT.filter((t) => t.cat === id && !t.sembunyi);
@@ -205,7 +217,8 @@ for (const t of ALAT) tulis(url(t), halaman({ judul: /\| Alatku$/.test(t.title) 
 
 // ---------- beranda ----------
 const tampak = ALAT.filter((t) => !t.sembunyi);
-const POPULER = ['word-ke-pdf', 'kompres-pdf', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'roda-undian', 'kompres-video'].filter((id) => tampak.some((t) => t.id === id));
+const adaAv = tampak.some((t) => t.cat === 'av'), adaWord = tampak.some((t) => t.id === 'word-ke-pdf');
+const POPULER = ['word-ke-pdf', 'kompres-pdf', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'roda-undian', 'kompres-video'].filter((id) => tampak.some((t) => t.id === id));
 const kartu = (t) => `<a class="tool-card" href="${url(t)}" data-search="${e([t.name, t.short, t.kata || '', t.id.replace(/-/g, ' ')].join(' ').toLowerCase())}">
   ${ubin(t)}<span class="tc-text"><b>${e(t.name)}</b><span>${e(t.short)}</span></span>
 </a>`;
@@ -217,8 +230,8 @@ const LUAR = `<section class="cat-block" data-cat-block>
 </section>`;
 const beranda = `<div class="view" data-view="beranda"><section class="hero">
   <h1>${tampak.length} alat online gratis untuk pekerjaan sehari-hari</h1>
-  <p>Kompres dan ubah PDF, edit foto, potong lagu, hitung tagihan, sampai spin undian. File yang kamu pilih diolah di perangkatmu sendiri, tidak diunggah ke server.</p>
-  <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="tool-search" placeholder="Cari alat, misalnya: word ke pdf" aria-label="Cari alat" autocomplete="off"></div>
+  <p>${adaAv ? 'Kompres dan ubah PDF, edit foto, potong lagu, hitung tagihan, sampai spin undian.' : 'Kompres dan edit PDF, hapus latar foto, scan dokumen, hitung tagihan, sampai spin undian.'} File yang kamu pilih diolah di perangkatmu sendiri, tidak diunggah ke server.</p>
+  <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="tool-search" placeholder="Cari alat, misalnya: ${adaWord ? 'word ke pdf' : 'kompres foto'}" aria-label="Cari alat" autocomplete="off"></div>
   <ul class="cepat" aria-label="Sering dicari">${POPULER.map((id) => `<li><a href="${id}.html">${e(cari(id).name)}</a></li>`).join('')}</ul>
 </section>
 <nav class="lompat-kat" aria-label="Kategori alat">${KATEGORI.map(([id, n]) => (tampak.some((t) => t.cat === id) ? `<a href="#${id}" class="cat-${id}">${e(n)}</a>` : '')).join('')}</nav>
@@ -230,7 +243,7 @@ ${KATEGORI.map(([id, n, b]) => { const ts = tampak.filter((t) => t.cat === id); 
 ${LUAR}
 <p class="noresult" data-noresult hidden>Belum ada alat yang cocok. Coba kata lain, atau minta dibuatkan lewat tombol komentar di bawah.</p>
 </div>`;
-tulis('index.html', halaman({ judul: `Alatku: ${tampak.length} Alat Online Gratis untuk PDF, Foto, Video, dan Hitungan`, desc: `${tampak.length} alat online gratis berbahasa Indonesia: kompres PDF, Word ke PDF, hapus background foto, potong lagu, kurs dolar, spin undian, dan banyak lagi. Tanpa daftar.`, kanonik: DASAR, isi: beranda, aktif: null,
+tulis('index.html', halaman({ judul: `Alatku: ${tampak.length} Alat Online Gratis untuk PDF, Foto, ${adaAv ? 'Video, ' : ''}dan Hitungan`, desc: `${tampak.length} alat online gratis berbahasa Indonesia: kompres PDF, ${adaWord ? 'Word ke PDF' : 'edit PDF'}, hapus background foto, ${adaAv ? 'potong lagu' : 'scan dokumen'}, kurs dolar, spin undian, dan banyak lagi. Tanpa daftar.`, kanonik: DASAR, isi: beranda, aktif: null,
   ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Alatku', url: DASAR, inLanguage: 'id', creator: { '@type': 'Person', name: 'Rahmat Ridhatullah' } }, { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: tampak.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: DASAR + url(t) })) }] }));
 
 // ---------- halaman teks ----------

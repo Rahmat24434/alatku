@@ -49,7 +49,7 @@
 
   // ======================= KOMPRES GAMBAR =======================
   async function compressTarget(file, maxBytes, type) {
-    if (file.size <= maxBytes && /jpe?g/i.test(file.type) && type === 'image/jpeg') return { blob: file, kept: true };
+    if (file.size <= maxBytes && /jpe?g/i.test(file.type) && type === 'image/jpeg') return { blob: file, kept: true, reached: true };
     var im = await A.loadImage(file), d = A.dims(im), scale = A.fit(d.w, d.h, 0).s, smallest = null;
     var bg = type === 'image/jpeg' ? '#ffffff' : null;
     try {

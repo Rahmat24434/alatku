@@ -1938,6 +1938,7 @@
       if (M.notes && M.notes.rotated) stats.rotated++;
       models.push(M);
     }
+    if (opts.modelSaja) return { models: models, stats: stats };
     if (opts.onProgress) opts.onProgress(doc.numPages + 1, doc.numPages);
     // Word 2013+ (mode 15) menyempitkan spasi pada paragraf rata kiri-kanan; aplikasi lain tidak.
     // Mode dipilih sesuai pembuat PDF agar pemenggalan baris sama dengan aslinya.
@@ -1961,5 +1962,5 @@
     return { W: vp1.width, H: vp1.height, RL: 36, RR: vp1.width - 36, blocks: [], images: [{ x: 0, y: 0, w: vp1.width, h: vp1.height, blob: blob, ext: 'jpeg', big: true }], notes: { scan: true } };
   }
 
-  window.AlatkuPdfWord = { convert: convert, parseFontName: parseFontName };
+  window.AlatkuPdfWord = { convert: convert, parseFontName: parseFontName, paraText: paraText, segText: segText, hex6: hex6, capture: capture, buildLines: buildLines };
 })();

@@ -1,6 +1,6 @@
 # Alatku
 
-160 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+206 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -9,29 +9,75 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **PDF**
 
 - [Kompres PDF](https://urusanku.id/alatku/kompres-pdf.html): Perkecil ukuran PDF, bisa sampai target seperti di bawah 1 MB.
-- [Kompres PDF 200 KB](https://urusanku.id/alatku/kompres-pdf-200kb.html): Target 200 KB untuk syarat unggah SSCASN dan beasiswa.
 - [Gabung PDF](https://urusanku.id/alatku/gabung-pdf.html): Satukan beberapa file PDF jadi satu, urutannya bisa diatur.
-- [Pisah PDF](https://urusanku.id/alatku/pisah-pdf.html): Ambil halaman tertentu atau pecah PDF per halaman.
-- [Putar & Hapus Halaman PDF](https://urusanku.id/alatku/atur-halaman-pdf.html): Putar, hapus, dan urutkan ulang halaman PDF.
+- [PDF ke Word](https://urusanku.id/alatku/pdf-ke-word.html): Ubah PDF jadi Word (.docx) yang bisa diedit, tata letak tetap.
 - [JPG ke PDF](https://urusanku.id/alatku/jpg-ke-pdf.html): Ubah foto atau gambar jadi PDF ukuran A4 atau F4.
 - [PDF ke JPG](https://urusanku.id/alatku/pdf-ke-jpg.html): Ubah setiap halaman PDF jadi gambar JPG atau PNG.
-- [PDF ke Word](https://urusanku.id/alatku/pdf-ke-word.html): Ubah PDF jadi Word (.docx) yang bisa diedit, tata letak tetap.
+- [Edit PDF](https://urusanku.id/alatku/edit-pdf.html): Ganti tulisan, tambah teks, gambar, stabilo, dan coretan.
+- [Tanda Tangan PDF](https://urusanku.id/alatku/tanda-tangan-pdf.html): Coret, unggah, atau ketik tanda tangan lalu tempel.
+- [Pisah PDF](https://urusanku.id/alatku/pisah-pdf.html): Ambil halaman tertentu atau pecah PDF per halaman.
+- [PDF ke Excel](https://urusanku.id/alatku/pdf-ke-excel.html): Tabel di PDF jadi file XLSX yang bisa dihitung.
+- [Kompres PDF 200 KB](https://urusanku.id/alatku/kompres-pdf-200kb.html): Target 200 KB untuk syarat unggah SSCASN dan beasiswa.
+- [Scan Dokumen ke PDF](https://urusanku.id/alatku/scan-ke-pdf.html): Foto kertas jadi PDF lurus, putih, dan bersih.
+- [PDF ke PowerPoint](https://urusanku.id/alatku/pdf-ke-ppt.html): Setiap halaman jadi slide yang tulisannya bisa diedit.
+- [Kunci PDF dengan Sandi](https://urusanku.id/alatku/kunci-pdf.html): Pasang kata sandi supaya hanya penerima yang bisa membuka.
+- [Buka Kunci PDF](https://urusanku.id/alatku/buka-kunci-pdf.html): Hilangkan kata sandi PDF milikmu.
+- [Hapus Halaman PDF](https://urusanku.id/alatku/hapus-halaman-pdf.html): Buang halaman kosong atau yang tidak perlu.
+- [Putar PDF](https://urusanku.id/alatku/putar-pdf.html): Luruskan halaman PDF yang miring atau terbalik.
+- [Putar & Hapus Halaman PDF](https://urusanku.id/alatku/atur-halaman-pdf.html): Putar, hapus, dan urutkan ulang halaman PDF.
 - [Nomor Halaman PDF](https://urusanku.id/alatku/nomor-halaman-pdf.html): Tambahkan nomor halaman di posisi dan format pilihanmu.
 - [Watermark PDF](https://urusanku.id/alatku/watermark-pdf.html): Beri tanda seperti RAHASIA atau SALINAN di setiap halaman.
+- [PDF ke Teks](https://urusanku.id/alatku/pdf-ke-teks.html): Ambil semua tulisan PDF, termasuk hasil scan.
+- [Potong Tepi PDF](https://urusanku.id/alatku/potong-pdf.html): Buang tepi putih atau ambil sebagian halaman.
+- [Beberapa Halaman per Lembar](https://urusanku.id/alatku/halaman-per-lembar.html): Cetak 2, 4, 6, atau 9 halaman di satu kertas.
+- [PDF Jadi Buku Kecil](https://urusanku.id/alatku/buku-kecil-pdf.html): Atur urutan halaman untuk dicetak bolak-balik lalu dilipat.
+- [PDF Hitam Putih](https://urusanku.id/alatku/pdf-hitam-putih.html): Hemat tinta warna, scan jadi lebih bersih.
 
 **Dokumen & Arsip**
 
+- [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
+- [Foto Tabel ke Excel](https://urusanku.id/alatku/foto-ke-excel.html): Tabel di foto atau scan jadi file XLSX yang bisa dihitung.
 - [Kompres Word, Excel & PowerPoint](https://urusanku.id/alatku/kompres-dokumen.html): Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.
 - [Buat & Buka ZIP](https://urusanku.id/alatku/arsip-zip.html): Satukan banyak file jadi ZIP, atau lihat dan ambil isi ZIP.
 - [Buat & Ekstrak 7z / RAR](https://urusanku.id/alatku/arsip-7z.html): Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.
 
 **Foto & Gambar**
 
+- [Hapus Background Foto](https://urusanku.id/alatku/hapus-background.html): Latar foto jadi transparan, putih, atau diganti gambar lain.
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
+- [Kompres Foto 200 KB](https://urusanku.id/alatku/kompres-foto-200kb.html): Untuk syarat unggah CPNS, beasiswa, dan lamaran.
+- [Perjelas Foto (HD)](https://urusanku.id/alatku/perjelas-foto.html): Foto buram atau pecah jadi lebih tajam dan besar.
+- [Crop Foto](https://urusanku.id/alatku/crop-foto.html): Potong, putar, dan luruskan foto dengan ukuran pas.
 - [Ubah Ukuran & Pas Foto](https://urusanku.id/alatku/ubah-ukuran-gambar.html): Ubah piksel gambar atau buat pas foto 2×3, 3×4, 4×6.
-- [Konversi Gambar](https://urusanku.id/alatku/konversi-gambar.html): Ubah format gambar antara PNG, JPG, dan WebP.
-- [Tanda Tangan Online](https://urusanku.id/alatku/tanda-tangan.html): Buat tanda tangan PNG transparan dari coretan atau foto.
+- [Tulis Teks di Foto](https://urusanku.id/alatku/teks-di-foto.html): Tambah tulisan, logo, dan stiker di atas foto.
+- [Gabung Foto & Kolase](https://urusanku.id/alatku/gabung-foto.html): Satukan 2 sampai 12 foto jadi satu gambar.
+- [Edit Foto & Filter](https://urusanku.id/alatku/edit-foto.html): Kecerahan, kontras, warna, ketajaman, dan 12 filter.
+- [Scan QR & Barcode](https://urusanku.id/alatku/scan-qr.html): Baca QR dari kamera, foto, atau tangkapan layar.
 - [Pembuat QR Code](https://urusanku.id/alatku/qr-code.html): QR untuk link, WiFi, atau WhatsApp. Unduh PNG/SVG.
+- [HEIC ke JPG](https://urusanku.id/alatku/heic-ke-jpg.html): Ubah foto iPhone supaya bisa dibuka di semua perangkat.
+- [WebP ke JPG](https://urusanku.id/alatku/webp-ke-jpg.html): Ubah gambar WebP dari internet jadi JPG biasa.
+- [JPG ke PNG](https://urusanku.id/alatku/jpg-ke-png.html): Format tanpa kompresi, cocok untuk diedit lagi.
+- [PNG ke JPG](https://urusanku.id/alatku/png-ke-jpg.html): Ukuran file jadi jauh lebih kecil.
+- [JPG ke WebP](https://urusanku.id/alatku/jpg-ke-webp.html): Gambar situs web jadi lebih ringan.
+- [Konversi Gambar](https://urusanku.id/alatku/konversi-gambar.html): Ubah format gambar antara PNG, JPG, dan WebP.
+- [Foto Kotak Tanpa Crop](https://urusanku.id/alatku/foto-tanpa-crop.html): Pas untuk foto profil WA, feed, dan story tanpa terpotong.
+- [Buat & Pasang Twibbon](https://urusanku.id/alatku/twibbon.html): Pasang fotomu di bingkai acara, tanpa aplikasi.
+- [Sensor Foto & Blur Wajah](https://urusanku.id/alatku/sensor-foto.html): Tutup wajah, plat nomor, atau nomor di tangkapan layar.
+- [Watermark Foto & KTP](https://urusanku.id/alatku/watermark-foto.html): Beri tanda di foto, dokumen, atau KTP sebelum dikirim.
+- [Pembuat Barcode](https://urusanku.id/alatku/buat-barcode.html): EAN-13, Code 128, dan label A4 siap cetak.
+- [Putar & Cermin Foto](https://urusanku.id/alatku/putar-foto.html): Perbaiki foto miring atau terbalik, banyak sekaligus.
+- [Crop Foto Bulat](https://urusanku.id/alatku/crop-foto-bulat.html): Foto profil berbentuk lingkaran, latar transparan.
+- [Tanda Tangan Online](https://urusanku.id/alatku/tanda-tangan.html): Buat tanda tangan PNG transparan dari coretan atau foto.
+- [Foto Hitam Putih](https://urusanku.id/alatku/foto-hitam-putih.html): Ubah foto warna jadi hitam putih yang tegas.
+- [Foto Jadi Sketsa](https://urusanku.id/alatku/foto-ke-sketsa.html): Ubah foto jadi gambar pensil, tinta, atau kartun.
+- [Buat Meme](https://urusanku.id/alatku/buat-meme.html): Teks atas bawah gaya meme di gambar apa pun.
+- [Buat GIF dari Foto](https://urusanku.id/alatku/buat-gif.html): Beberapa foto jadi satu animasi bergerak.
+- [Foto Polaroid Siap Cetak](https://urusanku.id/alatku/foto-polaroid.html): Susun foto polaroid di kertas A4 dengan tulisan.
+- [Susun Foto untuk Dicetak](https://urusanku.id/alatku/cetak-foto.html): Isi satu lembar A4 dengan foto 2R, 3R, 4R, atau 3×4.
+- [Kode Warna & Palet](https://urusanku.id/alatku/kode-warna.html): Ambil warna dari foto, dapatkan HEX, RGB, HSL, dan CMYK.
+- [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
+- [Favicon & ICO](https://urusanku.id/alatku/gambar-ke-ico.html): Ubah logo jadi ikon situs dan ikon Windows.
+- [Ukuran Foto 2R, 3R, 4R](https://urusanku.id/alatku/ukuran-foto.html): Tabel ukuran cetak foto dalam cm, inci, dan piksel.
 
 **Teks & Tulisan**
 
@@ -57,17 +103,24 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Kalkulator**
 
+- [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
 - [Hitung Umur & Tanggal](https://urusanku.id/alatku/hitung-umur.html): Umur per tanggal tertentu, selisih hari, dan hari kerja.
 - [Kalkulator Persen & Diskon](https://urusanku.id/alatku/kalkulator-persen.html): Hitung persen, diskon, dan kenaikan harga.
-- [Kalkulator PPN 12% & 11%](https://urusanku.id/alatku/kalkulator-ppn.html): Hitung PPN, DPP nilai lain 11/12, dan harga sebelum pajak.
-- [Kalkulator HPP & Harga Jual](https://urusanku.id/alatku/kalkulator-harga-jual.html): Tentukan harga jual, margin, dan balik modal usaha kecil.
+- [Kurs Dolar Hari Ini](https://urusanku.id/alatku/kurs-dollar.html): 1 dolar berapa rupiah, juga riyal, ringgit, dan won.
+- [Kalkulator BMI / IMT](https://urusanku.id/alatku/kalkulator-bmi.html): Cek indeks massa tubuh dewasa menurut Kemenkes.
 - [Kalkulator Cicilan & Pinjaman](https://urusanku.id/alatku/kalkulator-cicilan.html): Cicilan per bulan dengan bunga flat, anuitas, atau efektif.
 - [Simulasi KUR 2026](https://urusanku.id/alatku/simulasi-kur.html): Tabel angsuran KUR 5 juta sampai 500 juta per bulan.
-- [Kalkulator Investasi & Bunga Majemuk](https://urusanku.id/alatku/kalkulator-investasi.html): Perkiraan nilai tabungan rutin dengan bunga berbunga.
-- [Kalkulator Bunga Deposito](https://urusanku.id/alatku/kalkulator-deposito.html): Bunga bersih deposito setelah pajak 20%.
 - [Kalkulator Token Listrik](https://urusanku.id/alatku/kalkulator-token-listrik.html): Token 50 ribu, 100 ribu, atau 200 ribu dapat berapa kWh.
+- [Kalkulator Weton Jawa](https://urusanku.id/alatku/kalkulator-weton.html): Weton, neptu, wuku, dan hitungan jodoh.
+- [Kalkulator Kehamilan (HPL)](https://urusanku.id/alatku/hari-perkiraan-lahir.html): Usia kandungan dan hari perkiraan lahir.
+- [Kalkulator Masa Subur](https://urusanku.id/alatku/kalkulator-masa-subur.html): Perkiraan masa subur dan haid berikutnya.
+- [Kalkulator PPN 12% & 11%](https://urusanku.id/alatku/kalkulator-ppn.html): Hitung PPN, DPP nilai lain 11/12, dan harga sebelum pajak.
+- [Kalkulator HPP & Harga Jual](https://urusanku.id/alatku/kalkulator-harga-jual.html): Tentukan harga jual, margin, dan balik modal usaha kecil.
+- [Kalkulator Emas](https://urusanku.id/alatku/kalkulator-emas.html): Nilai emas dari berat, kadar, dan harga hari ini.
 - [Biaya Listrik per Alat](https://urusanku.id/alatku/biaya-listrik-alat.html): Berapa biaya AC, kulkas, atau rice cooker sebulan.
 - [Kalkulator Biaya Bensin](https://urusanku.id/alatku/kalkulator-bensin.html): Biaya BBM perjalanan dan patungan per orang.
+- [Kalkulator Investasi & Bunga Majemuk](https://urusanku.id/alatku/kalkulator-investasi.html): Perkiraan nilai tabungan rutin dengan bunga berbunga.
+- [Kalkulator Bunga Deposito](https://urusanku.id/alatku/kalkulator-deposito.html): Bunga bersih deposito setelah pajak 20%.
 - [Hitung Kebutuhan Keramik](https://urusanku.id/alatku/kebutuhan-keramik.html): Berapa dus keramik untuk lantai atau dinding.
 - [Hitung Kebutuhan Cat Tembok](https://urusanku.id/alatku/kebutuhan-cat.html): Berapa liter dan kaleng cat untuk satu ruangan.
 - [Hitung Kebutuhan Bata](https://urusanku.id/alatku/kebutuhan-bata.html): Bata merah, batako, atau hebel untuk dinding.
@@ -91,17 +144,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Konversi PK ke Watt](https://urusanku.id/alatku/konversi-daya.html): PK, HP, kW, dan BTU per jam.
 - [Konversi Kalori ke Joule](https://urusanku.id/alatku/konversi-energi.html): Kkal, kalori, joule, kWh, dan BTU.
 - [Konversi Suhu](https://urusanku.id/alatku/konversi-suhu.html): Celsius, Fahrenheit, Reamur, dan Kelvin.
-- [Kalkulator BMI / IMT](https://urusanku.id/alatku/kalkulator-bmi.html): Cek indeks massa tubuh dewasa menurut Kemenkes.
 - [Berat Badan Ideal](https://urusanku.id/alatku/berat-badan-ideal.html): Dari tinggi badan pria dan wanita, cara Broca.
 - [Kalkulator Kebutuhan Kalori](https://urusanku.id/alatku/kebutuhan-kalori.html): Perkiraan energi harian orang dewasa.
-- [Kalkulator Kehamilan (HPL)](https://urusanku.id/alatku/hari-perkiraan-lahir.html): Usia kandungan dan hari perkiraan lahir.
-- [Kalkulator Masa Subur](https://urusanku.id/alatku/kalkulator-masa-subur.html): Perkiraan masa subur dan haid berikutnya.
 - [Umur Kucing & Anjing](https://urusanku.id/alatku/umur-kucing-anjing.html): Setara berapa tahun umur manusia.
-- [Kalkulator Weton Jawa](https://urusanku.id/alatku/kalkulator-weton.html): Weton, neptu, wuku, dan hitungan jodoh.
 - [Cek Zodiak & Shio](https://urusanku.id/alatku/cek-zodiak-shio.html): Zodiak, shio, unsur, dan weton dari tanggal lahir.
 - [Konversi Ukuran Sepatu](https://urusanku.id/alatku/ukuran-sepatu.html): Panjang kaki cm ke EU, US, dan UK.
-- [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
-- [Kurs Dolar Hari Ini](https://urusanku.id/alatku/kurs-dollar.html): 1 dolar berapa rupiah, juga riyal, ringgit, dan won.
 - [Kalkulator IPK](https://urusanku.id/alatku/kalkulator-ipk.html): Hitung IP semester, IPK, dan target kelulusan.
 - [Nilai Akhir & Target UAS](https://urusanku.id/alatku/nilai-akhir.html): Nilai akhir dari tugas, UTS, dan UAS.
 - [Kalkulator Pythagoras](https://urusanku.id/alatku/pythagoras.html): Sisi segitiga siku-siku dan langkahnya.
@@ -115,7 +162,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Bagi Gaji 50/30/20](https://urusanku.id/alatku/anggaran-gaji.html): Bagi gaji untuk kebutuhan, tabungan, dan keinginan.
 - [Kalkulator Dana Darurat](https://urusanku.id/alatku/dana-darurat.html): Berapa yang ideal dan kapan terkumpul.
 - [Kalkulator Target Menabung](https://urusanku.id/alatku/target-menabung.html): Setoran per hari dan per bulan untuk targetmu.
-- [Kalkulator Emas](https://urusanku.id/alatku/kalkulator-emas.html): Nilai emas dari berat, kadar, dan harga hari ini.
 - [Kebutuhan Air Minum](https://urusanku.id/alatku/kebutuhan-air-minum.html): Berapa liter air per hari untuk tubuhmu.
 - [Zona Detak Jantung](https://urusanku.id/alatku/detak-jantung-olahraga.html): Denyut yang pas untuk lari dan olahraga.
 - [Prediksi Tinggi Badan Anak](https://urusanku.id/alatku/prediksi-tinggi-anak.html): Potensi tinggi dewasa dari tinggi orang tua.
