@@ -1,0 +1,32 @@
+{
+  "id": "/alatku/desainku.html",
+  "name": "Desainku",
+  "short_name": "Desainku",
+  "description": "Studio desain grafis: presentasi, poster, undangan, feed, dokumen, dan papan tulis.",
+  "lang": "id",
+  "start_url": "desainku.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ff8152",
+  "theme_color": "#ff6a3d",
+  "icons": [
+    {
+      "src": "assets/ikon-desainku-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-desainku-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-desainku-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -38,7 +38,7 @@ const AKSI = [['image-up', 'Edit foto', 'image/*,.heic,.heif,.svg'], ['file-up',
 const PANEL_DK = `${JENIS_HTML}
 <div class="dk-aksi">${AKSI.map(([i, n, a]) => `<button type="button" data-berkas="${a}">${LU(i)}<span>${n}</span></button>`).join('')}<a href="hapus-background.html">${LU('user-round-x')}<span>Hapus latar foto</span></a><a href="edit-video.html">${LU('clapperboard')}<span>Editor video</span></a></div>
 ${SIMPAN}
-<div data-galeri-atas><h2 class="dk-j">Mulai dari template</h2>
+<div data-galeri-atas id="template"><h2 class="dk-j">Mulai dari template</h2>
 <div class="dt-saring" data-saring role="group" aria-label="Kelompok template"></div></div><div class="dt-kisi" data-galeri></div>
 <button type="button" class="btn btn-ghost" data-lebih hidden>Tampilkan semua</button>
 ${DROP('desainku', { judul: 'Buka foto, PDF, atau berkas proyek', ket: 'Seret ke sini, atau ketuk untuk memilih', accept: 'image/*,.heic,.heif,.svg,.pdf,.alatku', kelas: 'kecil' })}${P}`;

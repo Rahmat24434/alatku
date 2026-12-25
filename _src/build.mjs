@@ -110,7 +110,15 @@ const FOOT = `<footer class="foot">
   <p class="copy">© 2026 Alatku, bagian dari <a href="https://urusanku.id/">Urusanku</a>. <span style="white-space:nowrap">Created by Rahmat Ridhatullah</span></p>
 </footer>`;
 
+// Desainku dan Editor Video tampil sebagai aplikasi sendiri: ikon tab, pemasangan di HP, dan gambar pratinjau tautan.
+const APL = {
+  desainku: { ikon: 'ikon-desainku', manifes: 'desainku.webmanifest', nama: 'Desainku', warna: '#ff6a3d', latar: '#ff8152', isi: 'Studio desain grafis: presentasi, poster, undangan, feed, dokumen, dan papan tulis.' },
+  'edit-video': { ikon: 'ikon-video', manifes: 'editor-video.webmanifest', nama: 'Editor Video', warna: '#12152b', latar: '#12152b', isi: 'Potong, gabung, beri teks, musik, dan efek pada video langsung di browser.' },
+};
+const gambarBagikan = (t) => (t && (t.js || []).includes('desain.js') ? 'og-desain.jpg' : t && t.cat === 'kon' && /video|jedag/.test(t.id || '') ? 'og-video.jpg' : 'og.png');
+
 function halaman({ judul, desc, kanonik, isi, js = [], malas = [], aktif, ld = [], kepala = '', robots = '' }) {
+  const apl = APL[aktif && aktif.id];
   const V = v('core.js');
   return `<!DOCTYPE html>
 <html lang="id">
@@ -126,18 +134,18 @@ ${robots}${kanonik ? `<link rel="canonical" href="${kanonik}">
 <meta property="og:title" content="${e(judul)}">
 <meta property="og:description" content="${e(desc)}">
 <meta property="og:url" content="${kanonik}">
-<meta property="og:image" content="${DASAR}assets/og.png">
+<meta property="og:image" content="${DASAR}assets/${gambarBagikan(aktif)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ` : ''}${ld.map((x) => `<script type="application/ld+json">${typeof x === 'string' ? x : JSON.stringify(x)}</script>\n`).join('')}<meta name="author" content="Rahmat Ridhatullah">
 <meta name="theme-color" content="#2f6fe0">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/${apl ? apl.ikon : 'favicon'}.svg" type="image/svg+xml">
 <link rel="preload" href="assets/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=${v('style.css')}">
-${kepala}<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="assets/icon-180.png">
-<meta name="apple-mobile-web-app-title" content="Alatku">
+${kepala}<link rel="manifest" href="${apl ? apl.manifes : 'manifest.webmanifest'}">
+<link rel="apple-touch-icon" href="assets/${apl ? apl.ikon + '-180' : 'icon-180'}.png">
+<meta name="apple-mobile-web-app-title" content="${apl ? apl.nama : 'Alatku'}">
 </head>
 <body class="mode-site">
 <a class="skip" href="#main">Langsung ke isi</a>
@@ -218,6 +226,11 @@ const adaHal = (f) => ALAT.some((t) => url(t) === f) || ['tentang.html', 'kebija
 const tulis = (f, s) => fs.writeFileSync(path.join(ROOT, f), !f.endsWith('.html') ? s : s.replace(/<a href="([a-z0-9-]+\.html)">([^<]*)<\/a>/g, (m, u, t) => (adaHal(u) ? m : (belum.add(u), t))));
 const jsAlat = (t) => [...new Set([...(t.kalk ? ['kalk.js', berkasKalk[t.kalk]] : []), ...(t.js || [])])];
 for (const t of ALAT) tulis(url(t), halaman({ judul: /\| Alatku$/.test(t.title) ? t.title : `${t.title} | Alatku`, desc: t.desc, kanonik: DASAR + url(t), isi: isiAlat(t), js: jsAlat(t), malas: t.malas || [], aktif: t, ld: ldAlat(t) }));
+
+for (const [id, a] of Object.entries(APL)) {
+  const g = (f, s, purpose) => ({ src: `assets/${a.ikon}-${f}.png`, sizes: s, type: 'image/png', purpose });
+  tulis(a.manifes, JSON.stringify({ id: `/alatku/${id}.html`, name: a.nama, short_name: a.nama, description: a.isi, lang: 'id', start_url: `${id}.html`, scope: './', display: 'standalone', background_color: a.latar, theme_color: a.warna, icons: [g('192', '192x192', 'any'), g('512', '512x512', 'any'), g('maskable-512', '512x512', 'maskable')] }, null, 2) + '\n');
+}
 
 // ---------- beranda ----------
 const tampak = ALAT.filter((t) => !t.sembunyi);

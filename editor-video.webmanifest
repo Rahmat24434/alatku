@@ -1,0 +1,32 @@
+{
+  "id": "/alatku/edit-video.html",
+  "name": "Editor Video",
+  "short_name": "Editor Video",
+  "description": "Potong, gabung, beri teks, musik, dan efek pada video langsung di browser.",
+  "lang": "id",
+  "start_url": "edit-video.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12152b",
+  "theme_color": "#12152b",
+  "icons": [
+    {
+      "src": "assets/ikon-video-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-video-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-video-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
