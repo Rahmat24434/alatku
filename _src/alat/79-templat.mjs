@@ -1,0 +1,101 @@
+// Halaman template video. Daftar templatenya dibaca langsung dari assets/template-video.js, gambar contohnya dari contoh/tv/ (dibuat _src/contoh-template.cjs).
+import fs from 'node:fs';
+import vm from 'node:vm';
+import { DROP, F, fPilih, fSeg, LARI, LU, e, MESIN_VIDEO, STUDIO_VIDEO } from '../bantu.mjs';
+const A = (f) => new URL('../../' + f, import.meta.url), kotak = { window: { Alatku: { video: { alat: {} } } }, console, Math, Float32Array, setTimeout }; vm.createContext(kotak);
+for (const f of ['bunyi.js', 'musik.js', 'template-video.js']) vm.runInContext(fs.readFileSync(A('assets/' + f), 'utf8'), kotak, { filename: f });
+const V = kotak.window.Alatku.video, T = V.TEMPLAT, KAT = V.KAT_TEMPLAT, MUSIK = kotak.window.Alatku.musik.daftar, LAMA = JSON.parse(fs.readFileSync(new URL('../templat.json', import.meta.url), 'utf8')), punya = Object.fromEntries(T.map((t) => [t.id, t]));
+export const JUMLAH_TEMPLAT = T.length;
+for (const t of T) if (!fs.existsSync(A(`contoh/tv/${t.id}.webp`)) || !LAMA[t.id]) throw new Error('contoh template belum dibuat: ' + t.id);
+const P = '{{PESAN}}', VID = 'video/*,image/*,.mkv,.heic,.heif', SUARA = 'audio/*,.m4a,.opus,.ogg,.oga,.flac,.aac,.amr,video/*', JS = ['media.js', 't-videomudah.js', 't-templatevideo.js'], MALAS = [...new Set([...STUDIO_VIDEO, ...MESIN_VIDEO])];
+const DEPAN = 'tahunbaru kilasbalik jj-klasik polaroid pestaultah undangannikah diskonbesar jj-tiga kutipanmalam produkunggulan perjalanansinema majalah jj-neon albumkeluarga ceritachat tutorial introglitch handycam rolfilm jj-putar kalimatbergerak dokumentasi catatanperjalanan daftarmenu tahukahkamu selamatwisuda jj-kata umurke intrologo kuis'.split(' ');
+const urut = (l) => [...DEPAN.filter((x) => l.includes(x)), ...l.filter((x) => !DEPAN.includes(x))], semua = urut(T.map((t) => t.id)), kategori = (k) => urut(T.filter((t) => t.k.split(' ').includes(k)).map((t) => t.id));
+const fotoTeks = (f) => (f[1] === 0 ? 'Tanpa foto' : f[0] === 0 ? 'Foto boleh kosong' : f[0] === f[1] ? f[0] + ' foto' : `${f[0]}–${f[1]} foto`), namaKat = Object.fromEntries(KAT);
+const kartu = (id, i) => { const t = punya[id], cari = [t.n, t.ket, id.replace(/-/g, ' '), ...t.k.split(' ').map((k) => namaKat[k] || ''), t.k.includes('jj') ? 'jedag jedug jj dj beat' : ''].join(' ').toLowerCase(); return `<li><a class="tv" href="#${id}" data-t="${id}" data-k="${t.k}" data-n="${e(t.n)}" data-ket="${e(t.ket)}" data-cari="${e(cari)}" data-v="contoh/tv/${id}.mp4"><span class="tv-g"><img src="contoh/tv/${id}.webp" width="288" height="512" alt="Contoh template ${e(t.n)}"${i > 5 ? ' loading="lazy"' : ''} decoding="async"></span><b>${e(t.n)}</b><small>${fotoTeks(t.foto)}, ${LAMA[id]} dtk</small></a></li>`; };
+const panel = (id, daftar, { kat = false } = {}) => `<div data-galeri>${kat ? `<div class="tv-cari"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" data-cari placeholder="Cari template: ulang tahun, promo, nikah" aria-label="Cari template" autocomplete="off"></div>
+<div class="dt-saring" data-kat role="group" aria-label="Jenis template"><button type="button" data-v="semua" aria-pressed="true">Semua</button>${KAT.map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="false">${e(n)}</button>`).join('')}</div>` : '<input type="search" data-cari hidden aria-hidden="true" tabindex="-1"><div data-kat hidden></div>'}
+<ul class="tv-kisi">${daftar.map(kartu).join('')}</ul><p class="hint" data-kosong hidden>Belum ada template yang cocok. Coba kata lain, atau pilih salah satu jenis di atas.</p>${kat ? '' : `<p class="tv-lain"><a class="btn btn-ghost" href="template-video.html">Lihat semua ${T.length} template</a></p>`}</div>
+<div class="tv-kerja" data-kerja hidden><button type="button" class="btn btn-ghost btn-sm tv-balik" data-balik><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Pilih template lain</button>
+<div class="tv-dua"><div class="tv-kiri"><div class="tv-poster" data-poster><img alt=""><span class="tv-muat" aria-hidden="true"></span></div><div data-layar></div><p class="hint" data-status role="status"></p></div>
+<div class="tv-kanan"><div><h2 data-nama></h2><p class="tv-ket" data-tket></p></div>
+<section data-bagian="media"><h3>Foto dan video</h3><ol class="tv-strip" data-strip hidden></ol><div class="tv-atur" data-atur-media hidden></div>${DROP(id, { judul: 'Tambah foto atau video', ket: 'Bisa beberapa sekaligus. Urutannya mengikuti yang kamu pilih', accept: VID, banyak: true, kelas: 'kecil' })}<p class="hint" data-jumlah></p></section>
+<section data-bagian="tulisan"><h3>Tulisan</h3><div class="opts" data-isian></div></section>
+<section><h3>Musik dan ukuran</h3><div class="opts">${fPilih(id, 'musik', 'Musik', [['', 'Bawaan template'], ['lagu', 'Lagu dari perangkatku'], ['tanpa', 'Tanpa suara'], ...MUSIK.map((g) => [g.id, 'Ganti: ' + g.nama])], '')}${fPilih(id, 'sisi', 'Kualitas', [[720, '720p, lebih cepat'], [1080, '1080p, tajam'], [2160, '4K']], 1080)}</div>
+${DROP(id, { judul: 'Pilih lagu', ket: 'MP3, M4A, atau video yang diambil suaranya. Ketukannya dicari otomatis', accept: SUARA, attr: 'data-lagu', k: 'lagu', kelas: 'kecil' })}
+<div data-lagu-atur hidden>${F('Lagunya dipakai mulai dari', `<div class="slider"><input type="range" id="${id}--mulai" min="0" max="100" step="0.1" value="0"><output data-mulai-teks>0:00</output></div>`, { untuk: `${id}--mulai` })}<p class="hint" data-tempo></p><div class="tbtns" data-tempo-ubah><button type="button" class="btn btn-ghost btn-sm" data-v="2">Potongannya dua kali lebih cepat</button><button type="button" class="btn btn-ghost btn-sm" data-v="0.5">Dua kali lebih lambat</button></div></div>
+<button type="button" class="btn btn-ghost btn-sm" data-acak>Gubah irama lain</button>
+${fSeg('rasio', 'Ukuran video', [['9:16', '9:16 TikTok, Reels'], ['4:5', '4:5 Feed'], ['1:1', '1:1 Kotak'], ['16:9', '16:9 YouTube']], '9:16')}</section>
+${LARI('Simpan video', { lain: '<button type="button" class="btn btn-ghost" data-editor>Sunting lagi di editor</button>' })}${P}</div></div></div>`;
+const HAK = ['Musiknya aman dari klaim hak cipta?', 'Musik bawaan digubah langsung oleh browsermu, bukan rekaman orang lain, jadi aman dipakai di TikTok, Reels, dan YouTube. Kalau memakai lagu sendiri, aturan hak ciptanya mengikuti lagu itu.'];
+const PRIV = ['Fotoku diunggah ke server?', 'Tidak. Videonya disusun di HP atau laptopmu sendiri. Fotonya tidak dikirim ke mana pun.'];
+const BROWSER = ['Bisa di HP?', 'Bisa, di Chrome atau Edge terbaru untuk Android, dan Safari di iOS 26 ke atas. HP lama butuh waktu lebih lama saat menyimpan. Pilih 720p kalau terasa berat.'];
+const ISI = ['Isinya bisa diubah lagi?', 'Bisa. Klik <strong>Sunting lagi di editor</strong>. Semua foto, tulisan, transisi, dan musiknya terbuka sebagai proyek biasa yang bisa digeser, dipotong, dan ditambah.'];
+const CARA = ['Pilih template. Di laptop, arahkan tetikus ke gambarnya untuk melihat geraknya.', 'Masukkan foto atau video, lalu ganti tulisannya. Pratinjaunya langsung berubah.', 'Kalau ada wajah yang terpotong, ketuk fotonya dan tandai bagian yang penting.', 'Klik <strong>Simpan video</strong>. Hasilnya MP4 tanpa watermark.'];
+const hal = (o) => ({ cat: 'kon', js: JS, malas: MALAS, how: CARA, ...o });
+
+export default [
+  hal({
+    id: 'template-video', ikon: 'layout-template', name: 'Template Video', short: `${T.length} template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.`, kata: 'template video capcut gratis template edit video otomatis template tiktok reels preset jj template foto jadi video tinggal ganti foto template promosi template ulang tahun template tahun baru 2027',
+    title: `${T.length} Template Video Gratis, Tinggal Ganti Foto`, desc: `${T.length} template video siap isi: jedag jedug, ulang tahun, undangan nikah, promo jualan, tahun baru 2027, sampai intro. Ganti foto dan tulisannya, simpan MP4 tanpa watermark.`,
+    panel: panel('template-video', semua, { kat: true }),
+    isi: `<h2>Template menurut keperluan</h2><ul>${KAT.filter(([k]) => k !== 'populer').map(([k, n]) => `<li><strong>${e(n)}</strong>: ${kategori(k).slice(0, 5).map((x) => e(punya[x].n)).join(', ')}${kategori(k).length > 5 ? ', dan ' + (kategori(k).length - 5) + ' lainnya' : ''}.</li>`).join('')}</ul><h2>Memakai lagu sendiri</h2><p>Pilih <strong>Lagu dari perangkatku</strong>, lalu masukkan lagunya. Alat ini mencari tempo dan bagian yang paling ramai, kemudian menggeser pergantian foto supaya jatuh tepat di ketukannya. Kalau terasa terlalu cepat atau lambat, ada tombol untuk menggandakan dan membagi dua temponya.</p>`,
+    faq: [['Apa bedanya dengan template CapCut?', 'Caranya sama: pilih template, ganti fotonya, selesai. Bedanya, di sini tidak perlu memasang aplikasi atau masuk akun, dan videonya tidak diberi logo. Template dari aplikasi lain tidak bisa dibuka di sini.'], ['Fotoku kurang dari yang disarankan, bagaimana?', 'Tetap jadi. Foto yang ada dipakai bergantian. Kalau lebih, panjang videonya ikut bertambah pada sebagian besar template.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['edit-video', 'jedag-jedug', 'video-tahun-baru', 'foto-jadi-video', 'desain-gambar', 'efek-suara'],
+  }),
+  hal({
+    id: 'jedag-jedug', ikon: 'activity', name: 'Jedag Jedug (JJ) Foto', short: 'Foto berganti pas di ketukan musik, 10 gaya.', kata: 'jedag jedug online buat jj foto template jj terbaru preset jj video jedag jedug tanpa aplikasi edit jj tiktok dj foto beat drop velocity',
+    title: 'Buat Video Jedag Jedug (JJ) Online: Ganti Foto Saja', desc: 'Buat JJ dari fotomu tanpa aplikasi: potongannya otomatis pas di ketukan dan beat drop. 10 gaya, dari JJ klasik sampai kubus 3D. Bisa pakai lagu sendiri.',
+    panel: panel('jedag-jedug', kategori('jj')),
+    isi: '<h2>Supaya JJ-nya enak dilihat</h2><ul><li>Pakai 5 sampai 8 foto dengan objek di tengah. Foto berganti sangat cepat, jadi gambar yang terlalu ramai sulit dinikmati.</li><li>Campur foto dekat dan foto jauh supaya terasa bergerak.</li><li>Untuk lagu DJ, geser titik mulainya beberapa detik sebelum bagian yang paling meledak. Dua hitungan pertama sengaja dibuat pelan.</li></ul><p>Musik bawaannya digubah dengan tempo 130-an. Klik <strong>Gubah irama lain</strong> sampai ketemu yang pas.</p>',
+    faq: [['Bagaimana memakai lagu DJ sendiri?', 'Pilih <strong>Lagu dari perangkatku</strong> di bagian Musik. Tempo dan beat drop-nya dicari otomatis, lalu potongan fotonya menyesuaikan.'], ['Video bisa dipakai, atau hanya foto?', 'Bisa dua-duanya. Dari video diambil potongan pendek yang berbeda-beda supaya tidak berulang.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['template-video', 'edit-video', 'foto-jadi-video', 'musik-latar', 'kecepatan-video'],
+  }),
+  hal({
+    id: 'video-tahun-baru', ikon: 'party-popper', name: 'Video Tahun Baru 2027', short: 'Ucapan tahun baru, hitung mundur, dan kilas balik 2026.', kata: 'video ucapan selamat tahun baru 2027 kilas balik 2026 recap 2026 template tahun baru capcut video akhir tahun story tahun baru kembang api hitung mundur status wa tahun baru 2027',
+    title: 'Video Tahun Baru 2027 dan Kilas Balik 2026, Gratis', desc: 'Buat video ucapan tahun baru 2027 dengan hitung mundur dan kembang api, atau kilas balik 2026 dari 12 fotomu. Tinggal isi foto, tanpa watermark.',
+    panel: panel('video-tahun-baru', ['tahunbaru', 'kilasbalik', 'jj-klasik', 'albumkeluarga', 'kenangankelas', 'perjalanansinema', 'jj-tiga', 'polaroid', 'kutipanmalam', 'kalimatbergerak', 'rolfilm', 'kartuucapan']),
+    isi: '<h2>Membuat kilas balik 2026</h2><p>Siapkan 12 foto, satu untuk tiap bulan dari Januari sampai Desember, lalu masukkan sesuai urutannya. Nama bulannya muncul otomatis. Kalau fotonya kurang dari 12, sebagian dipakai lebih dari sekali.</p><h2>Ide kalimat</h2><ul><li>Terima kasih 2026, sudah mengajarkan banyak hal.</li><li>Semoga 2027 lebih ringan langkahnya.</li><li>Tahun boleh ganti, yang sayang jangan.</li><li>Sehat, rukun, dan cukup. Itu saja dulu.</li></ul>',
+    faq: [['Kapan sebaiknya diunggah?', 'Kilas balik biasanya ramai sejak minggu terakhir Desember. Video hitung mundur paling pas diunggah menjelang tengah malam 31 Desember.'], ['Tulisan tahunnya bisa diganti?', 'Bisa. Semua tulisan di template bisa diubah, termasuk angka tahunnya.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['template-video', 'kartu-ucapan', 'video-ucapan', 'jedag-jedug', 'buat-caption'],
+  }),
+  hal({
+    id: 'video-ulang-tahun', ikon: 'cake', name: 'Video Ulang Tahun', short: 'Ucapan ulang tahun dengan foto, balon, dan musik.', kata: 'video ucapan ulang tahun buat video ultah dari foto template video ulang tahun anak pacar sahabat suami istri happy birthday video selamat ulang tahun status wa',
+    title: 'Video Ucapan Ulang Tahun: Isi Foto, Langsung Jadi', desc: 'Buat video ulang tahun dari foto: balon, konfeti, nama, dan umurnya. Cocok untuk anak, pasangan, sahabat, dan orang tua. Tanpa watermark, tanpa aplikasi.',
+    panel: panel('video-ulang-tahun', ['pestaultah', 'umurke', 'jj-klasik', 'polaroid', 'albumkeluarga', 'tumbuhkembang', 'kartuucapan', 'ceritacinta', 'bukuharian', 'handycam', 'kalimatbergerak', 'cahayajendela']),
+    isi: '<h2>Ide ucapannya</h2><ul><li><strong>Untuk anak</strong>: Selamat ulang tahun, Nak. Tumbuh sehat, jadi anak baik.</li><li><strong>Untuk pasangan</strong>: Terima kasih sudah lahir, dan sudah memilih di sini.</li><li><strong>Untuk sahabat</strong>: Umur nambah, gila jangan berkurang.</li><li><strong>Untuk orang tua</strong>: Semoga sehat terus. Kami masih mau dimarahi lama-lama.</li></ul><p>Lebih suka gambar daripada video? Pakai <a href="kartu-ucapan.html">Kartu Ucapan</a>.</p>',
+    faq: [['Berapa foto yang dibutuhkan?', 'Satu foto sudah bisa. Paling pas 4 sampai 6 foto dari waktu yang berbeda.'], ['Bisa pakai lagu selamat ulang tahun?', 'Bisa, masukkan lagunya lewat <strong>Lagu dari perangkatku</strong>.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['template-video', 'kartu-ucapan', 'foto-jadi-video', 'video-tahun-baru', 'hitung-umur'],
+  }),
+  hal({
+    id: 'undangan-video', ikon: 'gem', name: 'Undangan Video Nikah', short: 'Undangan pernikahan bergerak untuk WhatsApp dan status.', kata: 'undangan video pernikahan gratis undangan digital video undangan nikah whatsapp template undangan pernikahan video save the date undangan online foto prewedding',
+    title: 'Undangan Video Pernikahan Gratis untuk WhatsApp', desc: 'Buat undangan nikah berupa video: nama mempelai, tanggal, tempat, dan foto prewedding. Isi datanya, simpan MP4, lalu kirim lewat WhatsApp. Tanpa watermark.',
+    panel: panel('undangan-video', ['undangannikah', 'lamaran', 'ceritacinta', 'hitungbersama', 'cahayajendela', 'bingkaiputih', 'perjalanansinema', 'polaroid', 'kartuucapan', 'kutipanmalam']),
+    isi: '<h2>Yang sebaiknya ada di undangan video</h2><ul><li>Nama kedua mempelai, ditulis seperti di undangan cetak.</li><li>Hari dan tanggal lengkap dengan jamnya.</li><li>Nama gedung atau rumah, disertai desa atau kecamatannya.</li><li>Satu kalimat undangan. Selebihnya tulis di pesan WhatsApp, termasuk tautan petanya.</li></ul><p>Butuh versi gambar atau cetak? Pakai <a href="buat-undangan.html">Buat Undangan</a>.</p>',
+    faq: [['Berapa ukuran file yang aman untuk WhatsApp?', 'Hasil 20 detik di 720p biasanya di bawah 10 MB, jadi bisa langsung dikirim sebagai video.'], ['Fotonya wajib foto prewedding?', 'Tidak. Foto berdua biasa pun cukup, asalkan terang dan tidak buram.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['buat-undangan', 'template-video', 'kartu-ucapan', 'foto-jadi-video', 'video-ucapan'],
+  }),
+  hal({
+    id: 'video-promosi', ikon: 'megaphone', name: 'Video Promosi Jualan', short: 'Diskon, daftar menu, testimoni, dan lowongan.', kata: 'video promosi produk gratis buat iklan video jualan online template video promosi makanan umkm tiktok shop shopee video diskon katalog produk testimoni lowongan kerja video',
+    title: 'Video Promosi Produk Gratis: Template untuk Jualan', desc: 'Buat video promosi dari foto produk: diskon, harga, daftar menu, testimoni, sampai lowongan kerja. Isi nomor WhatsApp-mu, simpan MP4 tanpa watermark.',
+    panel: panel('video-promosi', kategori('jualan')),
+    isi: '<h2>Supaya video jualannya jelas</h2><ul><li>Tampilkan produknya di detik pertama, bukan logonya.</li><li>Tulis satu tawaran saja: harga, diskon, atau gratis ongkir.</li><li>Beri batas waktu yang sungguhan. Tulisan "hari ini saja" yang dipasang setiap hari membuat pembeli tidak percaya.</li><li>Tutup dengan satu cara memesan, misalnya nomor WhatsApp.</li></ul><p>Testimoni harus dari pembeli asli. Pakai kalimat yang benar-benar mereka kirim, dan minta izinnya dulu.</p>',
+    faq: [['Fotoku latarnya berantakan, bagaimana?', 'Hapus latarnya dulu di <a href="hapus-background.html">Hapus Background</a>, simpan sebagai PNG, baru masukkan ke template <strong>Produk unggulan</strong>.'], ['Ukuran apa untuk TikTok Shop dan Shopee?', 'Pilih 9:16 untuk TikTok dan Shopee Video, 1:1 untuk foto produk di halaman toko.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['template-video', 'buat-poster', 'daftar-menu', 'hapus-background', 'kalkulator-harga-jual', 'buat-caption'],
+  }),
+  hal({
+    id: 'video-ucapan', ikon: 'moon-star', name: 'Video Ucapan Hari Besar', short: 'Ramadan, Idulfitri, Natal, Imlek, HUT RI, dan wisuda.', kata: 'video ucapan ramadan 1448 h idul fitri 2027 natal imlek 17 agustus hari ibu hari guru template video ucapan lebaran marhaban ya ramadan selamat hari raya instansi',
+    title: 'Video Ucapan Ramadan, Idulfitri, Natal, dan Imlek', desc: 'Buat video ucapan hari besar dengan nama keluarga, sekolah, atau kantormu: Ramadan 1448 H, Idulfitri, Natal, Imlek, HUT RI, wisuda. Tinggal isi tulisannya.',
+    panel: panel('video-ucapan', kategori('ucapan')),
+    isi: '<h2>Hari besar 2027</h2><ul><li>Imlek: Sabtu, 6 Februari 2027</li><li>Awal Ramadan 1448 H: sekitar Senin, 8 Februari 2027, menunggu sidang isbat</li><li>Idulfitri: Rabu dan Kamis, 10 dan 11 Maret 2027</li><li>Iduladha: Senin, 17 Mei 2027</li><li>HUT RI ke-82: Selasa, 17 Agustus 2027</li><li>Natal: Sabtu, 25 Desember 2027</li></ul><p>Untuk instansi, isi kolom <strong>Dari siapa</strong> dengan nama kantor lengkap, dan masukkan foto pimpinan atau foto gedungnya.</p>',
+    faq: [['Bisa tanpa foto?', 'Bisa. Sebagian besar template ucapan tetap tampil lengkap walau fotonya dikosongkan.'], ['Ukuran apa untuk status WhatsApp?', 'Pilih 9:16. Untuk grup atau feed Instagram, pilih 4:5 atau 1:1.'], ISI, HAK, PRIV, BROWSER],
+    terkait: ['kartu-ucapan', 'template-video', 'video-tahun-baru', 'buat-poster', 'template-story'],
+  }),
+  hal({
+    id: 'intro-video', ikon: 'tv', name: 'Intro dan Outro Video', short: 'Pembuka logo, gaming, film, dan penutup channel.', kata: 'buat intro video youtube gratis intro logo opening video intro gaming outro youtube end screen pembuka film hitungan mundur bumper channel intro maker tanpa watermark',
+    title: 'Buat Intro dan Outro Video YouTube Gratis', desc: 'Buat intro channel dari logo atau huruf namamu: gaya logo, glitch gaming, pembuka film, dan penutup dengan tempat video berikutnya. MP4 tanpa watermark.',
+    panel: panel('intro-video', [...kategori('intro'), 'liputan', 'dokumentasi', 'kalimatbergerak', 'profilsingkat']),
+    isi: '<h2>Berapa lama intro yang pas?</h2><p>Tiga sampai enam detik. Penonton memutuskan lanjut atau tidak dalam hitungan detik, jadi taruh cuplikan paling menarik lebih dulu, baru intronya.</p><h2>Memakai penutup channel</h2><p>Template <strong>Penutup channel</strong> menyediakan dua kotak kosong. Setelah videonya diunggah, buka Layar akhir di YouTube Studio, lalu letakkan video pilihanmu tepat di atas kotak itu.</p>',
+    faq: [['Logonya bisa dipakai?', 'Bisa. Pilih template <strong>Intro logo</strong>, lalu masukkan gambar logomu. Kalau belum punya, isi huruf awalnya saja, atau buat dulu di <a href="buat-logo.html">Buat Logo</a>.'], ['Bagaimana menyambungnya ke video utama?', 'Simpan intronya, lalu satukan lewat <a href="gabung-video.html">Gabung Video</a>. Atau klik <strong>Sunting lagi di editor</strong> dan tambahkan video utamanya di sana.'], HAK, PRIV, BROWSER],
+    terkait: ['template-video', 'buat-logo', 'gabung-video', 'thumbnail-youtube', 'edit-video'],
+  }),
+];

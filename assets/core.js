@@ -274,23 +274,21 @@
     return p;
   };
 
-  // skrip besar yang baru diunduh saat dibutuhkan, berurutan. Sidiknya ditulis build di ALATKU_S supaya versi lama tidak terpakai
+  // skrip besar yang baru diunduh saat dibutuhkan: diunduh serentak, dijalankan berurutan. Sidiknya ditulis build di ALATKU_S supaya versi lama tidak terpakai
   var muatS = {};
   A.sidik = function (f) { return A.url(f) + '?v=' + ((window.ALATKU_S || {})[f] || A.v); };
   A.skrip = function (daftar) {
-    return daftar.reduce(function (p, f) {
-      return p.then(function () {
-        if (muatS[f]) return muatS[f];
-        if (A.$('script[src*="/' + f + '"], script[src^="' + ASSETS + f + '"]')) return (muatS[f] = Promise.resolve());
-        return (muatS[f] = new Promise(function (res, rej) {
-          var s = document.createElement('script');
-          s.src = A.sidik(f);
-          s.onload = res;
-          s.onerror = function () { delete muatS[f]; s.remove(); rej(A.userError('Gagal memuat komponen alat. Periksa koneksi internet, lalu coba lagi.')); };
-          document.head.appendChild(s);
-        }));
-      });
-    }, Promise.resolve());
+    return Promise.all(daftar.map(function (f) {
+      if (muatS[f]) return muatS[f];
+      if (A.$('script[src*="/' + f + '"], script[src^="' + ASSETS + f + '"]')) return (muatS[f] = Promise.resolve());
+      return (muatS[f] = new Promise(function (res, rej) {
+        var s = document.createElement('script');
+        s.async = false; s.src = A.sidik(f);
+        s.onload = function () { res(); };
+        s.onerror = function () { delete muatS[f]; s.remove(); rej(A.userError('Gagal memuat komponen alat. Periksa koneksi internet, lalu coba lagi.')); };
+        document.head.appendChild(s);
+      }));
+    })).then(function () { });
   };
 
   // ---------- PDF ----------

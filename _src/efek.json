@@ -1,0 +1,1008 @@
+{
+ "efek": {
+  "n": 189,
+  "kat": [
+   [
+    "Populer",
+    [
+     "Zoom beat",
+     "Glitch",
+     "RGB geser",
+     "VHS",
+     "Layar lebar",
+     "Layar tiga",
+     "Cahaya bocor",
+     "Salju",
+     "Konfeti",
+     "Hati melayang",
+     "RGB beat",
+     "Zoom kabur beat",
+     "Guncang beat",
+     "Pecah layar beat",
+     "Glitch warna",
+     "TV tabung",
+     "Game 8-bit",
+     "Handycam",
+     "Pita film",
+     "Sinar matahari",
+     "Suar lensa",
+     "Prisma",
+     "Berpendar",
+     "Tepi neon",
+     "Lampu disko",
+     "Cahaya jendela",
+     "Mata ikan",
+     "Kaca basah",
+     "Bergelombang",
+     "Di bawah air",
+     "Kaleidoskop",
+     "Terowongan",
+     "Komik",
+     "Sketsa pensil",
+     "Kartun",
+     "Dua warna",
+     "Pop art",
+     "Debu emas",
+     "Percikan api",
+     "Balon terbang",
+     "Hujan uang",
+     "Hujan emoji",
+     "Api",
+     "Lentera Ramadan",
+     "Merah putih",
+     "Suasana Natal",
+     "Tahun baru",
+     "Pesta ulang tahun",
+     "Dua layar",
+     "Tiga layar bergerak",
+     "Kotak di tengah",
+     "Foto instan",
+     "Bingkai neon",
+     "Layar kamera",
+     "Tirai terbuka",
+     "Membuka mata",
+     "Warna muncul",
+     "Ke hitam",
+     "Hitung mundur 3-2-1"
+    ]
+   ],
+   [
+    "Ketukan musik",
+    [
+     "Getar",
+     "Zoom beat",
+     "Kilat",
+     "RGB beat",
+     "Zoom kabur beat",
+     "Lensa beat",
+     "Warna beat",
+     "Negatif beat",
+     "Guncang beat",
+     "Putar beat",
+     "Geser beat",
+     "Detak jantung",
+     "Pecah layar beat",
+     "Bayangan zoom",
+     "Cermin beat"
+    ]
+   ],
+   [
+    "Glitch",
+    [
+     "Glitch",
+     "RGB geser",
+     "Glitch kotak",
+     "Sinyal hilang",
+     "Glitch warna",
+     "RGB berputar",
+     "Diretas",
+     "Pecahan digital",
+     "Piksel tertarik",
+     "Hologram",
+     "Hujan kode"
+    ]
+   ],
+   [
+    "Retro",
+    [
+     "VHS",
+     "Film tua",
+     "Sinyal hilang",
+     "TV tabung",
+     "Game 8-bit",
+     "Konsol hijau",
+     "Cetak koran",
+     "Kaset aus",
+     "Handycam",
+     "Tanggal kamera",
+     "Pita film",
+     "Film 8 mm",
+     "TV jadul",
+     "Perangko",
+     "TV mati",
+     "Hitung mundur 3-2-1"
+    ]
+   ],
+   [
+    "Cahaya",
+    [
+     "Cahaya bocor",
+     "Pelangi",
+     "Kilau",
+     "Bokeh",
+     "Sinar matahari",
+     "Suar lensa",
+     "Prisma",
+     "Kilau kristal",
+     "Berpendar",
+     "Tepi neon",
+     "Lampu disko",
+     "Laser",
+     "Lampu sorot",
+     "Aurora",
+     "Cahaya jendela",
+     "Bayangan daun",
+     "Pantulan air",
+     "Kilatan kamera",
+     "Pelangi lensa",
+     "Lampu hias",
+     "Penuh cinta",
+     "Bingkai neon"
+    ]
+   ],
+   [
+    "Lensa",
+    [
+     "Pinggir gelap",
+     "Mozaik",
+     "Kabur",
+     "Prisma",
+     "Mata ikan",
+     "Kabur gerak",
+     "Kabur zoom",
+     "Miniatur",
+     "Kaca basah",
+     "Kaca buram",
+     "Teropong",
+     "Bola kaca"
+    ]
+   ],
+   [
+    "Distorsi",
+    [
+     "Lensa beat",
+     "Piksel tertarik",
+     "Bola kaca",
+     "Bergelombang",
+     "Pusaran",
+     "Riak air",
+     "Di bawah air",
+     "Hawa panas",
+     "Kaleidoskop",
+     "Terowongan",
+     "Jeli",
+     "Marmer cair",
+     "Planet kecil",
+     "Tarik ulur",
+     "Potongan bergeser"
+    ]
+   ],
+   [
+    "Seni",
+    [
+     "Garis komik",
+     "Negatif beat",
+     "Cetak koran",
+     "Tepi neon",
+     "Kaleidoskop",
+     "Marmer cair",
+     "Komik",
+     "Sketsa pensil",
+     "Kartun",
+     "Lukisan minyak",
+     "Dua warna",
+     "Dua warna segar",
+     "Pop art",
+     "Titik warna",
+     "Ukiran garis",
+     "Kamera panas",
+     "Negatif",
+     "Rontgen",
+     "Kamera malam",
+     "Hologram",
+     "Patung emas",
+     "Cetak biru",
+     "Kaca patri",
+     "Kristal segitiga",
+     "Balok susun",
+     "Sulaman",
+     "Layar LED",
+     "Poster",
+     "Solarisasi",
+     "Cermin empat"
+    ]
+   ],
+   [
+    "Partikel",
+    [
+     "Konfeti",
+     "Hati melayang",
+     "Kilau",
+     "Gelembung",
+     "Kelopak bunga",
+     "Kembang api",
+     "Kunang-kunang",
+     "Debu emas",
+     "Bintang jatuh",
+     "Percikan api",
+     "Bulu putih",
+     "Balon terbang",
+     "Hujan bintang",
+     "Nada musik",
+     "Kupu-kupu",
+     "Hujan uang",
+     "Hujan kode",
+     "Pita pesta",
+     "Hujan emoji",
+     "Daun gugur",
+     "Tabur melati"
+    ]
+   ],
+   [
+    "Alam",
+    [
+     "Salju",
+     "Hujan",
+     "Kelopak bunga",
+     "Aurora",
+     "Bayangan daun",
+     "Pantulan air",
+     "Kaca basah",
+     "Riak air",
+     "Di bawah air",
+     "Kunang-kunang",
+     "Bintang jatuh",
+     "Kupu-kupu",
+     "Badai salju",
+     "Kabut",
+     "Asap",
+     "Api",
+     "Petir",
+     "Daun gugur",
+     "Langit berbintang",
+     "Awan lewat"
+    ]
+   ],
+   [
+    "Perayaan",
+    [
+     "Konfeti",
+     "Kembang api",
+     "Lampu disko",
+     "Laser",
+     "Kilatan kamera",
+     "Debu emas",
+     "Balon terbang",
+     "Hujan bintang",
+     "Pita pesta",
+     "Lentera Ramadan",
+     "Ketupat Lebaran",
+     "Lampion Imlek",
+     "Merah putih",
+     "Lampu hias",
+     "Suasana Natal",
+     "Tahun baru",
+     "Pesta ulang tahun",
+     "Penuh cinta",
+     "Tabur melati",
+     "Lempar toga"
+    ]
+   ],
+   [
+    "Bagi layar",
+    [
+     "Cermin",
+     "Layar tiga",
+     "Layar empat",
+     "Pecah layar beat",
+     "Cermin beat",
+     "Potongan bergeser",
+     "Pop art",
+     "Layar sembilan",
+     "Dua layar",
+     "Tiga layar bergerak",
+     "Cermin air",
+     "Cermin empat",
+     "Kotak di tengah",
+     "Layar bersarang",
+     "Belah miring",
+     "Potongan acak",
+     "Di layar ponsel"
+    ]
+   ],
+   [
+    "Bingkai",
+    [
+     "Layar lebar",
+     "Redup bawah",
+     "Redup atas",
+     "Redup tengah",
+     "Handycam",
+     "Pita film",
+     "Kotak di tengah",
+     "Di layar ponsel",
+     "Bingkai putih",
+     "Bingkai hitam",
+     "Foto instan",
+     "Bingkai neon",
+     "Bingkai emas",
+     "Tepi kertas sobek",
+     "TV jadul",
+     "Fokus bulat",
+     "Bingkai hati",
+     "Layar kamera",
+     "Bingkai postingan",
+     "Perangko",
+     "Sapuan kuas"
+    ]
+   ],
+   [
+    "Buka & tutup",
+    [
+     "Tirai terbuka",
+     "Tirai menutup",
+     "Membuka mata",
+     "Menutup mata",
+     "Lingkaran membuka",
+     "Lingkaran menutup",
+     "Layar membuka",
+     "Layar menutup",
+     "Warna muncul",
+     "Fokus perlahan",
+     "Kabur di akhir",
+     "Piksel ke jelas",
+     "Zoom pembuka",
+     "Kilat pembuka",
+     "Dari hitam",
+     "Ke hitam",
+     "Ke putih",
+     "TV mati",
+     "Hitung mundur 3-2-1"
+    ]
+   ]
+  ]
+ },
+ "transisi": {
+  "n": 82,
+  "kat": [
+   [
+    "Populer",
+    [
+     "Pudar",
+     "Kamera cepat",
+     "Zoom masuk",
+     "Hati",
+     "Kabur",
+     "Glitch",
+     "Tinta",
+     "Terbakar",
+     "Kamera cepat naik",
+     "Zoom kilat",
+     "Putar kilat",
+     "Kubus",
+     "Cahaya bocor",
+     "RGB pecah",
+     "TV dimatikan",
+     "Riak air",
+     "Pusaran",
+     "Titik-titik",
+     "Cipratan cat",
+     "Kertas sobek",
+     "Jalur silang",
+     "Balik halaman"
+    ]
+   ],
+   [
+    "Dasar",
+    [
+     "Pudar",
+     "Lewat hitam",
+     "Kilat putih",
+     "Usap kanan",
+     "Usap turun",
+     "Kabur",
+     "Butir pasir",
+     "Larut terang",
+     "Tinta",
+     "Terbakar",
+     "Usap lembut",
+     "Usap bergaris"
+    ]
+   ],
+   [
+    "Kamera",
+    [
+     "Kamera cepat",
+     "Zoom masuk",
+     "Zoom keluar",
+     "Berputar",
+     "Kamera cepat naik",
+     "Kamera cepat kiri",
+     "Zoom kilat",
+     "Zoom mundur kilat",
+     "Putar kilat",
+     "Gulungan film",
+     "Guncangan",
+     "Lompat zoom",
+     "Kubus",
+     "Jepretan kamera"
+    ]
+   ],
+   [
+    "Cahaya",
+    [
+     "Kilat putih",
+     "Terbakar",
+     "Cahaya bocor",
+     "Sapuan cahaya",
+     "Kilat warna",
+     "Bokeh",
+     "Prisma",
+     "Silau"
+    ]
+   ],
+   [
+    "Glitch",
+    [
+     "Mozaik",
+     "Glitch",
+     "RGB pecah",
+     "Irisan rusak",
+     "Piksel acak",
+     "TV dimatikan",
+     "Semut TV",
+     "Pindai digital"
+    ]
+   ],
+   [
+    "Distorsi",
+    [
+     "Prisma",
+     "Riak air",
+     "Gelombang",
+     "Pusaran",
+     "Cairan",
+     "Meleleh",
+     "Meregang",
+     "Lensa",
+     "Kaca pecah"
+    ]
+   ],
+   [
+    "Bentuk",
+    [
+     "Diagonal",
+     "Lingkaran",
+     "Hati",
+     "Bintang",
+     "Kotak-kotak",
+     "Sarang lebah",
+     "Berlian",
+     "Titik-titik",
+     "Putaran jam",
+     "Kelopak",
+     "Zigzag",
+     "Cipratan cat",
+     "Banyak hati",
+     "Silang",
+     "Kertas sobek",
+     "Jepretan kamera",
+     "Kedipan mata"
+    ]
+   ],
+   [
+    "Geser",
+    [
+     "Dorong kiri",
+     "Dorong kanan",
+     "Dorong naik",
+     "Dorong turun",
+     "Tumpuk",
+     "Tirai",
+     "Gerbang",
+     "Balik kartu",
+     "Kubus",
+     "Kerai jendela",
+     "Gerbang atas bawah",
+     "Jalur silang",
+     "Ubin geser",
+     "Balik halaman",
+     "Kartu dilempar",
+     "Jatuh memantul",
+     "Empat jendela",
+     "Mengecil ke sudut",
+     "Tumpuk dari bawah"
+    ]
+   ]
+  ]
+ },
+ "filter": {
+  "n": 75,
+  "kat": [
+   [
+    "Populer",
+    [
+     "Asli",
+     "Cerah",
+     "Segar",
+     "Hangat",
+     "Senja",
+     "Film",
+     "Sinema",
+     "Vintage",
+     "Kulit cerah",
+     "Makanan",
+     "Neon",
+     "Dramatis",
+     "Hitam putih",
+     "Merona",
+     "Langit biru",
+     "Jam emas",
+     "Drama Korea",
+     "Tahun 80-an",
+     "Kota malam",
+     "Lavender"
+    ]
+   ],
+   [
+    "Potret",
+    [
+     "Asli",
+     "Cerah",
+     "Hangat",
+     "Kulit cerah",
+     "Porselen",
+     "Persik",
+     "Merona",
+     "Madu",
+     "Studio",
+     "Sawo matang",
+     "Bening",
+     "Lembut",
+     "Krem"
+    ]
+   ],
+   [
+    "Makanan",
+    [
+     "Asli",
+     "Segar",
+     "Hangat",
+     "Makanan",
+     "Gurih",
+     "Manis",
+     "Kopi",
+     "Kafe",
+     "Segar kebun"
+    ]
+   ],
+   [
+    "Pemandangan",
+    [
+     "Asli",
+     "Segar",
+     "Senja",
+     "Dingin",
+     "Laut",
+     "Alam",
+     "Segar kebun",
+     "Hutan",
+     "Zamrud",
+     "Langit biru",
+     "Gurun",
+     "Musim gugur",
+     "Embun pagi",
+     "Jam emas",
+     "Berkabut"
+    ]
+   ],
+   [
+    "Film",
+    [
+     "Asli",
+     "Film",
+     "Sinema",
+     "Dramatis",
+     "Noir",
+     "Gurun",
+     "Layar lebar",
+     "Bioskop gelap",
+     "Drama Korea",
+     "Film perang",
+     "Fiksi ilmiah",
+     "Mencekam",
+     "Penuh warna",
+     "Rol film hangat",
+     "Rol film hijau"
+    ]
+   ],
+   [
+    "Retro",
+    [
+     "Asli",
+     "Vintage",
+     "Retro 90-an",
+     "Sepia",
+     "Rol film hangat",
+     "Rol film hijau",
+     "Tahun 70-an",
+     "Tahun 80-an",
+     "Analog",
+     "Foto instan",
+     "Usang",
+     "Hijau pudar"
+    ]
+   ],
+   [
+    "Malam",
+    [
+     "Asli",
+     "Malam",
+     "Neon",
+     "Gelap",
+     "Bioskop gelap",
+     "Mencekam",
+     "Kota malam",
+     "Malam ungu",
+     "Lampu jalan",
+     "Biru elektrik",
+     "Terangi gelap"
+    ]
+   ],
+   [
+    "Estetik",
+    [
+     "Asli",
+     "Pudar",
+     "Pastel",
+     "Persik",
+     "Bening",
+     "Lembut",
+     "Kopi",
+     "Embun pagi",
+     "Drama Korea",
+     "Analog",
+     "Foto instan",
+     "Malam ungu",
+     "Lavender",
+     "Matcha",
+     "Permen",
+     "Krem",
+     "Minimalis",
+     "Awan",
+     "Berkabut"
+    ]
+   ],
+   [
+    "Hitam putih",
+    [
+     "Asli",
+     "Hitam putih",
+     "Noir",
+     "Perak",
+     "Sepia",
+     "Arang",
+     "Tinta",
+     "Biru nila",
+     "Hijau pudar",
+     "Merah tua"
+    ]
+   ]
+  ]
+ },
+ "animasi": {
+  "n": 51,
+  "kat": [
+   [
+    "Populer",
+    [
+     "Pudar",
+     "Naik",
+     "Mengecil",
+     "Pop",
+     "Terbuka",
+     "Dari kabur",
+     "Mengetik",
+     "Kata per kata",
+     "Karet",
+     "Jatuh keras",
+     "Melesat",
+     "Mendekat kabur",
+     "Spiral",
+     "Putar koin",
+     "Dari tengah",
+     "Dari bawah",
+     "Huruf naik",
+     "Huruf jatuh",
+     "Huruf pop",
+     "Memecahkan sandi"
+    ]
+   ],
+   [
+    "Dasar",
+    [
+     "Pudar",
+     "Naik",
+     "Turun",
+     "Dari kiri",
+     "Dari kanan",
+     "Membesar",
+     "Mengecil",
+     "Dari kabur",
+     "Melesat",
+     "Melesat kanan",
+     "Mendekat kabur",
+     "Melayang naik",
+     "Kedip lampu"
+    ]
+   ],
+   [
+    "Lentur",
+    [
+     "Pop",
+     "Memantul",
+     "Bergetar",
+     "Karet",
+     "Gepeng",
+     "Jatuh keras",
+     "Berayun",
+     "Dilempar"
+    ]
+   ],
+   [
+    "Berputar",
+    [
+     "Berputar",
+     "Membalik",
+     "Spiral",
+     "Menggelinding",
+     "Baling-baling",
+     "Membalik tegak",
+     "Putar koin"
+    ]
+   ],
+   [
+    "Tersingkap",
+    [
+     "Terbuka",
+     "Dari tengah",
+     "Dari atas",
+     "Dari bawah",
+     "Celah",
+     "Miring",
+     "Lingkaran",
+     "Dari kanan"
+    ]
+   ],
+   [
+    "Per huruf",
+    [
+     "Mengetik",
+     "Kata per kata",
+     "Huruf naik",
+     "Huruf jatuh",
+     "Huruf pop",
+     "Huruf berputar",
+     "Huruf membalik",
+     "Huruf mengecil",
+     "Huruf memudar",
+     "Merapat",
+     "Huruf ombak",
+     "Huruf karet",
+     "Huruf berkumpul",
+     "Muncul acak",
+     "Memecahkan sandi"
+    ]
+   ]
+  ]
+ },
+ "gerak": {
+  "n": 29,
+  "kat": [
+   [
+    "Populer",
+    [
+     "Zoom masuk",
+     "Zoom keluar",
+     "Geser kiri",
+     "Berdenyut",
+     "Kamera tangan",
+     "Zoom kejut",
+     "Geser kejut",
+     "Melayang"
+    ]
+   ],
+   [
+    "Geser",
+    [
+     "Geser kiri",
+     "Geser kanan",
+     "Geser naik",
+     "Geser turun",
+     "Serong naik",
+     "Serong turun",
+     "Geser kejut",
+     "Sapuan lebar"
+    ]
+   ],
+   [
+    "Zoom",
+    [
+     "Zoom masuk",
+     "Zoom keluar",
+     "Zoom ke kiri",
+     "Zoom ke kanan",
+     "Zoom ke atas",
+     "Zoom kejut",
+     "Zoom dramatis",
+     "Maju mundur",
+     "Mundur kejut"
+    ]
+   ],
+   [
+    "Goyang",
+    [
+     "Berayun",
+     "Kamera tangan",
+     "Putar pelan",
+     "Putar masuk",
+     "Melayang",
+     "Guncangan",
+     "Di atas perahu"
+    ]
+   ],
+   [
+    "Ketukan",
+    [
+     "Berdenyut",
+     "Zoom per ketukan",
+     "Putar per ketukan",
+     "Geser per ketukan",
+     "Zoom bertingkat"
+    ]
+   ]
+  ]
+ },
+ "judul": {
+  "n": 52,
+  "kat": [
+   [
+    "Populer",
+    [
+     "Garis membuka",
+     "Kotak geser",
+     "Gema huruf",
+     "Besar dan tulisan tangan",
+     "Blok per kata",
+     "Garis tegak",
+     "Tombol subscribe",
+     "Ikuti akun",
+     "Suka, komen, bagikan",
+     "Gelembung obrolan",
+     "Notifikasi HP",
+     "Kolom pencarian",
+     "Harga coret",
+     "Ledakan diskon",
+     "Pesan sekarang",
+     "Lokasi",
+     "Nomor langkah",
+     "Berita terkini",
+     "Angka berjalan",
+     "Daftar centang",
+     "Hitung mundur",
+     "Selamat ulang tahun",
+     "Selamat Idulfitri",
+     "Selamat tahun baru",
+     "Nama pengantin",
+     "Kutipan",
+     "Papan neon",
+     "Potongan koran",
+     "Teks stiker"
+    ]
+   ],
+   [
+    "Judul",
+    [
+     "Garis membuka",
+     "Kotak geser",
+     "Bingkai tumbuh",
+     "Gema huruf",
+     "Judul film",
+     "Besar dan tulisan tangan",
+     "Gradasi berkilap",
+     "Blok per kata",
+     "Garis stabilo",
+     "Episode",
+     "Buka logo",
+     "Kutipan"
+    ]
+   ],
+   [
+    "Nama & jabatan",
+    [
+     "Garis tegak",
+     "Dua blok",
+     "Pil bulat",
+     "Garis bawah"
+    ]
+   ],
+   [
+    "Media sosial",
+    [
+     "Tombol subscribe",
+     "Ikuti akun",
+     "Suka, komen, bagikan",
+     "Gelembung obrolan",
+     "Notifikasi HP",
+     "Kolom pencarian",
+     "Reaksi emoji"
+    ]
+   ],
+   [
+    "Promo",
+    [
+     "Harga coret",
+     "Ledakan diskon",
+     "Promo kilat",
+     "Stok terbatas",
+     "Pesan sekarang",
+     "Label miring"
+    ]
+   ],
+   [
+    "Info",
+    [
+     "Episode",
+     "Lokasi",
+     "Tanggal",
+     "Nomor langkah",
+     "Berita terkini",
+     "Angka berjalan",
+     "Lingkaran persen",
+     "Daftar centang",
+     "Hitung mundur",
+     "Kredit bergulir"
+    ]
+   ],
+   [
+    "Ucapan",
+    [
+     "Selamat ulang tahun",
+     "Selamat Idulfitri",
+     "Marhaban ya Ramadan",
+     "Selamat tahun baru",
+     "Dirgahayu Indonesia",
+     "Nama pengantin",
+     "Selamat wisuda",
+     "Hari jadi"
+    ]
+   ],
+   [
+    "Unik",
+    [
+     "Gema huruf",
+     "Blok per kata",
+     "Hitung mundur",
+     "Kutipan",
+     "Papan neon",
+     "Kertas tempel",
+     "Potongan koran",
+     "Teks stiker",
+     "Ledakan komik",
+     "A lawan B",
+     "Reaksi emoji"
+    ]
+   ]
+  ]
+ }
+}

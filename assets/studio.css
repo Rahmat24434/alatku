@@ -132,6 +132,12 @@ body.studio-buka{overflow:hidden}
 .stp-l .st-bi{height:32px;padding:0 11px!important}
 .stp-l li.putar{box-shadow:inset 0 0 0 1px var(--sa)}
 .stp-aksi{display:flex;flex-wrap:wrap;gap:8px}.stp-aksi>*{flex:1 1 auto}
+.stp-h{display:grid;gap:10px;align-content:start;min-width:0}.stp-h input[type=search]{width:100%}
+.stp-kt{flex:none;display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;margin:0 -2px;padding:0 2px;position:sticky;top:0;z-index:2;background:var(--s1)}.stp-kt::-webkit-scrollbar{display:none}
+.stp-kt button{flex:none;padding:6px 11px!important;border-radius:99px;font-weight:600!important;font-size:12.5px!important;color:var(--sm)!important;background:var(--s2)!important;white-space:nowrap}.stp-kt button[aria-pressed=true]{background:var(--sa)!important;color:#fff!important}
+.stp-k.lebar{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.stp-k.lebar button .kt{aspect-ratio:16/10}
+.stp-k.tegak{grid-template-columns:repeat(auto-fill,minmax(86px,1fr))}.stp-k.tegak button .kt{aspect-ratio:9/16;position:relative}.stp-k.tegak .kt img,.stp-k.tegak .kt video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.stp-isian{display:grid;gap:9px}.stp-isian label{display:grid;gap:4px;font-size:12.5px;font-weight:600;color:var(--sm)}
 .stp-k2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .studio .ket{color:var(--sm);font-size:12.5px;line-height:1.5;margin:0}
 .studio .ket a{color:var(--sa)}

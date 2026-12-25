@@ -145,7 +145,10 @@
       if (o.grad && !warna) { var gr = c.createLinearGradient(0, y - o.u * 0.42, 0, y + o.u * 0.42); gr.addColorStop(0, o.grad[0]); gr.addColorStop(1, o.grad[1]); c.fillStyle = gr; } else c.fillStyle = warna || o.warna;
       c.fillText(b, x, y); c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetY = 0;
     }
-    if (o.bs) { o.bs.forEach(function (q) { c.save(); c.translate(q[1], q[2]); c.rotate(q[3]); tulis(q[0], -q[4] / 2, 0, null); c.restore(); }); return; }
+    var nHuruf = 0, iHuruf = 0; if (o.huruf) nHuruf = o.br.join('').replace(/ /g, '').length; // animasi per huruf
+    function satu(k, x, y, cw) { var z = o.huruf(iHuruf++, nHuruf) || {}; if (z.a != null && z.a <= 0.004) return; var a0 = c.globalAlpha; c.save(); c.translate(x + (z.x || 0) * o.u, y + (z.y || 0) * o.u); if (z.r) c.rotate(z.r); c.scale((z.s == null ? 1 : z.s) * (z.sx == null ? 1 : z.sx), z.s == null ? 1 : z.s); if (z.a != null) c.globalAlpha = a0 * z.a; tulis(z.t || k, -cw / 2, 0, z.w || null); c.restore(); }
+    if (o.bs) { o.bs.forEach(function (q) { c.save(); c.translate(q[1], q[2]); c.rotate(q[3]); if (o.huruf) satu(q[0], 0, 0, q[4]); else tulis(q[0], -q[4] / 2, 0, null); c.restore(); }); return; }
+    if (o.huruf) { o.br.forEach(function (b, i) { var z = Array.from(b), y = y0 + i * lh, sb = 0; z.forEach(function (k, n) { var kn = c.measureText(z.slice(0, n + 1).join('')).width, cw = kn - sb; if (k !== ' ') satu(k, awal[i] + sb + cw / 2, y, cw); sb = kn; }); }); return; }
     o.br.forEach(function (b, i) {
       var y = y0 + i * lh, x = awal[i], utuh = b;
       if (sisa <= 0) return;
@@ -154,6 +157,7 @@
       else tulis(b, x, y, null);
       if (o.garis) { c.fillStyle = o.warna; c.fillRect(x, y + o.u * 0.44, c.measureText(b).width, Math.max(1, o.u * 0.06)); }
     });
+    if (o.kilap > 0 && o.kilap < 1) { var kx = -w * 0.8 + w * 1.6 * o.kilap, kg = c.createLinearGradient(kx - o.u * 0.9, -o.u * 0.3, kx + o.u * 0.9, o.u * 0.3); kg.addColorStop(0, 'rgba(255,255,255,0)'); kg.addColorStop(0.5, 'rgba(255,255,255,.95)'); kg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = kg; o.br.forEach(function (b, i) { c.fillText(b, awal[i], y0 + i * lh); }); }
   }
   A.gambarTeks = gambarTeks;
   // jalur bentuk topeng, berpusat di (0,0)

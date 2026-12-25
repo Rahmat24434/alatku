@@ -1,10 +1,10 @@
 // Halaman studio desain gambar: satu studio, beberapa pintu masuk (thumbnail, quotes, ucapan, poster, undangan, sertifikat, menu, story, logo, kartu nama, spanduk).
 import fs from 'node:fs';
 import vm from 'node:vm';
-import { DROP, LU, e } from '../bantu.mjs';
+import { DROP, LU, e, STUDIO_VIDEO } from '../bantu.mjs';
 import { tbl } from './10-uang.mjs';
 const P = '{{PESAN}}', JS = ['lapis.js', 'foto.js', 'ikon-studio.js', 'studio-ui.js', 'hias.js', 'ikon-desain.js', 'desain.js', 'template-desain.js', 't-desain.js'];
-const MALAS = ['studio.css', 'media.js', 'suara.js', 'bunyi.js', 'musik.js', 'mesin-video.js', 'ucapan.js', 'studio.js', 't-latar.js'];
+const MALAS = [...STUDIO_VIDEO, 't-latar.js'];
 // jumlah templat dan ikon dihitung dari skripnya supaya angkanya selalu benar
 const kotak = { window: { Alatku: {} }, console, Math }; vm.createContext(kotak); for (const f of ['hias.js', 'ikon-desain.js', 'template-desain.js']) vm.runInContext(fs.readFileSync(new URL('../../assets/' + f, import.meta.url), 'utf8'), kotak, { filename: f });
 const NT = kotak.window.Alatku.desain.TEMPLAT.length, NI = Math.floor(Object.values(kotak.window.Alatku.IKON).flat().length / 10) * 10;

@@ -3,6 +3,9 @@ import fs from 'node:fs';
 const LUCIDE = process.env.LUCIDE || '/home/claude/alat-libs/node_modules/lucide-static';
 export const LU = (n) => '<svg viewBox="0 0 24 24" aria-hidden="true">' + fs.readFileSync(`${LUCIDE}/icons/${n}.svg`, 'utf8').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, '').replace(/\s*\n\s*/g, '').trim() + '</svg>';
 export const e = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// berkas skrip mesin video dan editor lengkap, sama dengan A.SKRIP_VIDEO dan A.SKRIP_STUDIO di media.js
+export const MESIN_VIDEO = ['lapis.js', 'suara.js', 'bunyi.js', 'musik.js', 'foto.js', 'mesin-video.js', 'hias.js', 'efek.js', 'judul.js'];
+export const STUDIO_VIDEO = ['media.js', ...MESIN_VIDEO, 'template-video.js', 'ucapan.js', 'ikon-studio.js', 'studio-ui.js', 'studio.js', 'studio.css'];
 const NAIK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4l4 4"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>';
 export const DROP = (id, { judul = 'Pilih foto', ket = 'JPG, PNG, WebP, atau HEIC. Bisa juga ditempel dengan Ctrl+V', accept = 'image/*,.heic,.heif', banyak = false, attr = 'data-drop', k = 'file', kelas = '' } = {}) => `<label class="drop${kelas ? ' ' + kelas : ''}" for="${id}--${k}" ${attr}>${NAIK}<b>${e(judul)}</b><span>${e(ket)}</span><input type="file" id="${id}--${k}" class="sr-only" accept="${accept}"${banyak ? ' multiple' : ''}></label>`;
 export const F = (label, isi, { untuk = '', lebar = false, when = '', ket = '', attr = '' } = {}) => `<div class="field${lebar ? ' wide' : ''}"${when ? ` data-when="${when}" hidden` : ''}${attr ? ' ' + attr : ''}>${untuk ? `<label class="label" for="${untuk}">${e(label)}</label>` : label ? `<span class="label">${e(label)}</span>` : ''}${isi}${ket ? `<span class="hint">${ket}</span>` : ''}</div>`;

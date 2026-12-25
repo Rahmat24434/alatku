@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var A = window.Alatku, M = A.media, V = null; function q(r, s) { return r.querySelector(s); }
-  var SV = ['lapis.js', 'suara.js', 'bunyi.js', 'musik.js', 'foto.js', 'mesin-video.js'], SS = SV.concat(['ucapan.js', 'ikon-studio.js', 'studio-ui.js', 'studio.js']); async function mesin() { await A.skrip(SV); V = A.video; }
+  var SV = A.SKRIP_VIDEO, SS = A.SKRIP_STUDIO; async function mesin() { await A.skrip(SV); V = A.video; }
   var RAS = { '9:16': [1080, 1920], '4:5': [1080, 1350], '1:1': [1080, 1080], '16:9': [1920, 1080] }; function ukur(P, s) { var r = P.w / P.h; return r >= 1 ? [Math.round(s * r / 2) * 2, s] : [s, Math.round(s / r / 2) * 2]; }
   function dasar(root, p) { return { by: function (k) { return document.getElementById(p + k); }, msg: q(root, '[data-msg]'), out: q(root, '[data-out]'), run: q(root, '[data-run]'), ker: q(root, '[data-kerja]'), prog: A.progress(q(root, '[data-progress]')) }; }
 

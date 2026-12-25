@@ -66,4 +66,6 @@
     else { c.fillStyle = l.w || '#ffffff'; c.fillRect(0, 0, W, H); }
     if (l.pola && A.POLA[l.pola.id]) { c.save(); c.globalAlpha = l.pola.a == null ? 0.15 : l.pola.a; A.POLA[l.pola.id].f(c, W, H, l.pola.w || '#ffffff', Math.min(W, H) * 0.1 * (l.pola.u || 1), l.pola); c.restore(); }
   };
+  // kelompok hiasan, dipakai studio desain dan editor video
+  A.KEL_HIAS = { 'Hari besar': ['sabit', 'lentera', 'masjid', 'ketupat', 'islami', 'umbul', 'bendera', 'natal', 'salju', 'letup'], 'Pesta': ['balon', 'kado', 'kue', 'konfeti', 'toga', 'hatitabur', 'pita', 'kilau'], 'Bunga dan alam': ['bunga', 'ranting', 'sudutbunga', 'gunung', 'awan', 'sinar', 'ombak'], 'Tanda': ['ledak', 'tag', 'stempel', 'kutip', 'panahlengkung', 'lingkarcoret', 'sapuan'], 'Bingkai dan dasar': ['bingkai', 'siku', 'titik', 'zigzag', 'gumpal', 'lingkaran', 'cincin', 'setengah'] };
 })();

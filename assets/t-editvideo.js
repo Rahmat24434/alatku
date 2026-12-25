@@ -2,7 +2,6 @@
 (function () {
   'use strict';
   var A = window.Alatku;
-  A.SKRIP_VIDEO = ['media.js', 'lapis.js', 'suara.js', 'bunyi.js', 'musik.js', 'mesin-video.js']; A.SKRIP_STUDIO = A.SKRIP_VIDEO.concat(['ucapan.js', 'foto.js', 'ikon-studio.js', 'studio-ui.js', 'studio.js']);
   var RASIO = { '9:16': [1080, 1920], '1:1': [1080, 1080], '4:5': [1080, 1350], '16:9': [1920, 1080] };
   function terakhir() { return new Promise(function (s) { try { var r = indexedDB.open('alatku-studio', 1); r.onupgradeneeded = function () { r.result.createObjectStore('proyek'); r.result.createObjectStore('media'); }; r.onerror = function () { s(null); }; r.onsuccess = function () { try { var q = r.result.transaction('proyek').objectStore('proyek').get('terakhir'); q.onsuccess = function () { s(q.result || null); r.result.close(); }; q.onerror = function () { s(null); }; } catch (e) { s(null); } }; } catch (e) { s(null); } }); }
 

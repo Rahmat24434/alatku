@@ -1,13 +1,13 @@
 /* Alatku: halaman studio desain dan halaman turunannya (thumbnail, quotes, ucapan, poster, dan lainnya): galeri templat, ukuran kosong, desain tersimpan. */
 (function () {
   'use strict';
-  var A = window.Alatku, h = A.h, DS = A.desain, SV = ['media.js', 'suara.js', 'bunyi.js', 'musik.js', 'mesin-video.js', 'ucapan.js', 'studio.js'], sibuk = false;
+  var A = window.Alatku, h = A.h, DS = A.desain, sibuk = false;
   function ik(i) { return A.ui.ik(i); }
   function lamanya(t) { var u = (Date.now() - t) / 60000; return u < 2 ? 'baru saja' : u < 60 ? Math.round(u) + ' menit lalu' : u < 1440 ? Math.round(u / 60) + ' jam lalu' : Math.round(u / 1440) + ' hari lalu'; }
 
   function pasang(root) {
     var msg = A.$('[data-msg]', root), prog = A.progress(A.$('[data-progress]', root)), at = {}, sim = A.$('[data-simpan]', root), gal = A.$('[data-galeri]', root), sar = A.$('[data-saring]', root), cari = A.$('[data-cari]', root), lebih = A.$('[data-lebih]', root), kat = '', semua = false; try { at = JSON.parse(root.dataset.atur || '{}'); } catch (e) { /* bawaan */ } kat = at.kat || '';
-    async function keVideo(fs, w, t) { prog.set(0.3, 'Membuka editor video…'); try { await A.skrip(SV); var x = w / t, r = x > 1.2 ? [1920, 1080] : x > 0.9 ? [1080, 1080] : x > 0.7 ? [1080, 1350] : [1080, 1920]; await A.studio.buka({ berkas: fs, awal: { w: r[0], h: r[1] }, rasio: true, tutup: function () {} }); } catch (e) { A.msg(msg, e.user ? e.message : 'Editor video tidak bisa dibuka: ' + e.message, 'crit'); } prog.hide(); }
+    async function keVideo(fs, w, t) { prog.set(0.3, 'Membuka editor video…'); try { await A.skrip(['media.js']); await A.skrip(A.SKRIP_STUDIO); var x = w / t, r = x > 1.2 ? [1920, 1080] : x > 0.9 ? [1080, 1080] : x > 0.7 ? [1080, 1350] : [1080, 1920]; await A.studio.buka({ berkas: fs, awal: { w: r[0], h: r[1] }, rasio: true, tutup: function () {} }); } catch (e) { A.msg(msg, e.user ? e.message : 'Editor video tidak bisa dibuka: ' + e.message, 'crit'); } prog.hide(); }
     async function buka(op) { if (sibuk) return; sibuk = true; A.msg(msg, ''); try { root._st = await DS.buka(Object.assign({ tutup: tersimpan, keVideo: window.VideoEncoder ? keVideo : null, panel: at.panel, tab: at.kat || '' }, op)); } catch (e) { A.msg(msg, e.user ? e.message : 'Studio tidak bisa dibuka: ' + e.message, 'crit'); if (!e.user && window.console) console.error(e); } sibuk = false; }
 
     // ---------- desain tersimpan ----------

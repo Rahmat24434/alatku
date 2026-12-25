@@ -1,11 +1,11 @@
 // Alat video sekali jalan bagian dua, hapus objek, dan pembuat stiker.
 import fs from 'node:fs';
 import vm from 'node:vm';
-import { DROP, F, fPilih, fGeser, fIsi, fSeg, fWarna, CEK, LARI, LU, STAGE, FMT, e } from '../bantu.mjs';
+import { DROP, F, fPilih, fGeser, fIsi, fSeg, fWarna, CEK, LARI, LU, STAGE, FMT, e, MESIN_VIDEO as MESIN, STUDIO_VIDEO as STUDIO } from '../bantu.mjs';
 import { tbl } from './10-uang.mjs';
 const P = '{{PESAN}}', KARTU = '<div class="filecard" data-info hidden></div>', DAFTAR = '<ol class="flist" data-list hidden></ol>', LAYAR = '<div data-layar></div>', KET = '<p class="hint" data-ket></p>', GARIS = '<div data-garis></div>', PEMUTAR = '<div data-pemutar></div>';
 const V = 'video/*,image/*,.mkv,.heic,.heif', VS = 'video/*,.mkv,.avi,.3gp,.ts,.m4v', FT = 'image/*,.heic,.heif', S = 'audio/*,video/*,.m4a,.opus,.ogg,.oga,.flac,.aac,.amr';
-const MESIN = ['lapis.js', 'suara.js', 'bunyi.js', 'musik.js', 'foto.js', 'mesin-video.js'], STUDIO = [...MESIN, 'ucapan.js', 'ikon-studio.js', 'studio-ui.js', 'studio.js', 'studio.css'], JSV = ['foto.js', 'lapis.js', 'media.js', 't-videomudah.js', 't-videolain.js'];
+const JSV = ['foto.js', 'lapis.js', 'media.js', 't-videomudah.js', 't-videolain.js'];
 const kotak = { window: { Alatku: {} }, console, Math, Float32Array, setTimeout }; vm.createContext(kotak); for (const f of ['bunyi.js', 'musik.js']) vm.runInContext(fs.readFileSync(new URL('../../assets/' + f, import.meta.url), 'utf8'), kotak, { filename: f }); const OPM = kotak.window.Alatku.musik.daftar.map((g) => [g.id, g.nama]);
 const EDITOR = '<button type="button" class="btn btn-ghost" data-editor>Sunting di editor lengkap</button>';
 const SISI = (id, awal = 1080) => fPilih(id, 'sisi', 'Resolusi hasil', [[720, '720p (lebih cepat)'], [1080, '1080p (tajam)'], [2160, '4K']], awal);

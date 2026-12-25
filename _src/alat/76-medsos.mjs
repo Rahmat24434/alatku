@@ -1,11 +1,10 @@
 // Halaman alat media sosial: potong feed, rencana feed, ukuran, hashtag, caption, bio, ide konten, teleprompter, dan kalkulator kreator.
 import fs from 'node:fs';
 import vm from 'node:vm';
-import { DROP, F, fPilih, fGeser, fIsi, fSeg, fWarna, CEK, LARI, LU, STAGE, FMT, e } from '../bantu.mjs';
+import { DROP, F, fPilih, fGeser, fIsi, fSeg, fWarna, CEK, LARI, LU, STAGE, FMT, e, STUDIO_VIDEO as STUDIO } from '../bantu.mjs';
 import { tbl } from './10-uang.mjs';
 const P = '{{PESAN}}', kotak = { window: { Alatku: { register() {} } }, console, Math }; vm.createContext(kotak); for (const f of ['t-medsos.js', 't-caption.js']) vm.runInContext(fs.readFileSync(new URL('../../assets/' + f, import.meta.url), 'utf8'), kotak, { filename: f });
 const M = kotak.window.Alatku, n = (v) => String(v).replace(/\B(?=(\d{3})+$)/g, '.');
-const STUDIO = ['lapis.js', 'suara.js', 'bunyi.js', 'musik.js', 'mesin-video.js', 'ucapan.js', 'foto.js', 'ikon-studio.js', 'studio-ui.js', 'studio.js', 'studio.css'];
 const PRIV = ['Fotonya diunggah?', 'Tidak. Fotonya diolah di browsermu sendiri dan tidak dikirim ke mana pun.'];
 const awalUkuran = 'ig45 igst ytt fbc xp'.split(' ');
 

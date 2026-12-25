@@ -1,6 +1,6 @@
 # Alatku
 
-284 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+294 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -92,9 +92,19 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Konten & Medsos**
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
+- [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
 - [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 91 templat.
+- [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
+- [Jedag Jedug (JJ) Foto](https://urusanku.id/alatku/jedag-jedug.html): Foto berganti pas di ketukan musik, 10 gaya.
 - [Gabung Video](https://urusanku.id/alatku/gabung-video.html): Satukan beberapa video dan foto jadi satu file.
 - [Foto Jadi Video](https://urusanku.id/alatku/foto-jadi-video.html): Kumpulan foto jadi video dengan musik, termasuk gaya jedag jedug.
+- [Video Ulang Tahun](https://urusanku.id/alatku/video-ulang-tahun.html): Ucapan ulang tahun dengan foto, balon, dan musik.
+- [Undangan Video Nikah](https://urusanku.id/alatku/undangan-video.html): Undangan pernikahan bergerak untuk WhatsApp dan status.
+- [Video Promosi Jualan](https://urusanku.id/alatku/video-promosi.html): Diskon, daftar menu, testimoni, dan lowongan.
+- [Video Ucapan Hari Besar](https://urusanku.id/alatku/video-ucapan.html): Ramadan, Idulfitri, Natal, Imlek, HUT RI, dan wisuda.
+- [Intro dan Outro Video](https://urusanku.id/alatku/intro-video.html): Pembuka logo, gaming, film, dan penutup channel.
+- [Efek Video](https://urusanku.id/alatku/efek-video.html): 189 efek dan 75 filter: glitch, VHS, zoom beat, salju.
+- [Efek Foto](https://urusanku.id/alatku/efek-foto.html): Glitch, film lama, neon, lukisan, salju, dan bingkai.
 - [Tambah Musik ke Video](https://urusanku.id/alatku/tambah-musik-video.html): Pasang lagu atau ganti suara video tanpa menurunkan kualitas.
 - [Ubah Ukuran Video](https://urusanku.id/alatku/ubah-ukuran-video.html): Jadikan 9:16, 1:1, 4:5, atau 16:9 untuk tiap media sosial.
 - [Percepat & Perlambat Video](https://urusanku.id/alatku/kecepatan-video.html): Slow motion atau timelapse, nada suaranya tetap wajar.
