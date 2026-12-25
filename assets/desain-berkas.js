@@ -34,7 +34,7 @@
   DS.bacaProyek = async function (file) {
     var J = await A.lib('jszip'), Z, b, G = {}; try { Z = await J.loadAsync(file); b = JSON.parse(await Z.file('desain.json').async('string')); } catch (e) { throw A.userError('Ini bukan berkas proyek dari studio desain ini.'); } if (!b || !Array.isArray(b.hal) || !(b.w > 0) || !(b.h > 0)) throw A.userError('Berkas proyeknya rusak.');
     for (var f of b.huruf || []) { var hz = Z.file('huruf/' + f.id); if (hz && !A.HURUF[f.id]) try { await DS.tambahHuruf(String(f.nama).slice(0, 60), await hz.async('arraybuffer'), f.id); } catch (e) { /* memakai huruf pengganti */ } }
-    for (var m of b.media || []) { var z = Z.file('media/' + m.id); if (!z) continue; try { var bl = new Blob([await z.async('arraybuffer')], { type: m.tipe || 'image/png' }); G[m.id] = { id: m.id, nama: m.nama, blob: bl, im: await A.bukaFoto(bl, 9e6), asal: m.asal }; } catch (e) { /* foto ini dilewati */ } }
+    for (var m of b.media || []) { var z = Z.file('media/' + m.id); if (!z) continue; try { var bl = new Blob([await z.async('arraybuffer')], { type: m.tipe || 'image/png' }); G[m.id] = { id: m.id, nama: m.nama, blob: bl, im: await DS.bukaMedia(bl, m.asal), asal: m.asal }; } catch (e) { /* foto ini dilewati */ } }
     return { D: { id: DS.idBaru(), nama: b.nama || bersih(file.name.replace(/\.[a-z0-9]+$/i, '')), w: b.w, h: b.h, hal: b.hal, data: b.data, lain: b.lain }, G: G };
   };
 

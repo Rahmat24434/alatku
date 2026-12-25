@@ -372,7 +372,7 @@
     }
     return viaImg(blob);
   };
-  A.dims = function (im) { return { w: im.naturalWidth || im.width, h: im.naturalHeight || im.height }; };
+  A.dims = function (im) { return { w: im.naturalWidth || im.videoWidth || im.width, h: im.naturalHeight || im.videoHeight || im.height }; };
   // lebar bagian dalam sebuah elemen, tanpa padding
   A.lebarIsi = function (el) { var c = getComputedStyle(el); return Math.max(0, el.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight)); };
   A.canvas = function (w, h) {

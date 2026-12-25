@@ -1,6 +1,6 @@
 # Alatku
 
-303 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+305 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -53,6 +53,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Hapus Background Foto](https://urusanku.id/alatku/hapus-background.html): Latar foto jadi transparan, putih, atau diganti gambar lain.
 - [Hapus Objek di Foto](https://urusanku.id/alatku/hapus-objek.html): Coret benda atau orang yang mengganggu, langsung hilang.
+- [Gambar ke Vektor (SVG)](https://urusanku.id/alatku/gambar-ke-svg.html): Logo JPG atau PNG yang pecah jadi vektor yang tajam dibesarkan.
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
 - [Kompres Foto 200 KB](https://urusanku.id/alatku/kompres-foto-200kb.html): Untuk syarat unggah CPNS, beasiswa, dan lamaran.
 - [Perjelas Foto (HD)](https://urusanku.id/alatku/perjelas-foto.html): Foto buram atau pecah jadi lebih tajam dan besar.
@@ -69,6 +70,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [PNG ke JPG](https://urusanku.id/alatku/png-ke-jpg.html): Ukuran file jadi jauh lebih kecil.
 - [JPG ke WebP](https://urusanku.id/alatku/jpg-ke-webp.html): Gambar situs web jadi lebih ringan.
 - [Konversi Gambar](https://urusanku.id/alatku/konversi-gambar.html): Ubah format gambar antara PNG, JPG, dan WebP.
+- [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
+- [SVG ke PDF, EPS, DXF](https://urusanku.id/alatku/svg-ke-pdf.html): Berkas vektor untuk percetakan, bordir, dan mesin laser.
 - [Foto Kotak Tanpa Crop](https://urusanku.id/alatku/foto-tanpa-crop.html): Pas untuk foto profil WA, feed, dan story tanpa terpotong.
 - [Buat & Pasang Twibbon](https://urusanku.id/alatku/twibbon.html): Pasang fotomu di bingkai acara, tanpa aplikasi.
 - [Sensor Foto & Blur Wajah](https://urusanku.id/alatku/sensor-foto.html): Tutup wajah, plat nomor, atau nomor di tangkapan layar.
@@ -84,7 +87,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Foto Polaroid Siap Cetak](https://urusanku.id/alatku/foto-polaroid.html): Susun foto polaroid di kertas A4 dengan tulisan.
 - [Susun Foto untuk Dicetak](https://urusanku.id/alatku/cetak-foto.html): Isi satu lembar A4 dengan foto 2R, 3R, 4R, atau 3×4.
 - [Kode Warna & Palet](https://urusanku.id/alatku/kode-warna.html): Ambil warna dari foto, dapatkan HEX, RGB, HSL, dan CMYK.
-- [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
 - [Favicon & ICO](https://urusanku.id/alatku/gambar-ke-ico.html): Ubah logo jadi ikon situs dan ikon Windows.
 - [Ukuran Foto 2R, 3R, 4R](https://urusanku.id/alatku/ukuran-foto.html): Tabel ukuran cetak foto dalam cm, inci, dan piksel.
 - [Cek & Hapus Metadata Foto](https://urusanku.id/alatku/info-foto.html): Lihat lokasi, tanggal, dan kamera di foto, lalu hapus.

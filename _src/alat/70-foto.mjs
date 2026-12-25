@@ -313,7 +313,7 @@ ${LARI('Ubah ke PNG')}
 <details class="kartu-panel"><summary>Tempel kode SVG</summary><textarea id="svg-ke-png--kode" rows="5" class="mono" placeholder="&lt;svg ...&gt;" aria-label="Kode SVG"></textarea><div class="actions"><button type="button" class="btn btn-ghost btn-sm" data-kode>Ubah kode ini</button></div></details>${P}`,
     how: ['Pilih file SVG, atau tempel kodenya.', 'Isi lebar hasil. Tingginya mengikuti otomatis.', 'Klik <strong>Ubah ke PNG</strong>.'],
     faq: [['Kenapa hurufnya berubah?', 'SVG itu memakai huruf yang tidak terpasang di perangkatmu. Di aplikasi desainnya, ubah teks menjadi path (convert to outlines) lalu simpan ulang.'], PRIV],
-    terkait: ['gambar-ke-ico', 'png-ke-jpg', 'qr-code'],
+    terkait: ['gambar-ke-svg', 'svg-ke-pdf', 'gambar-ke-ico', 'png-ke-jpg', 'qr-code'],
   },
   {
     id: 'gambar-ke-ico', cat: 'img', ikon: 'app-window', name: 'Favicon & ICO', short: 'Ubah logo jadi ikon situs dan ikon Windows.', kata: 'png to ico favicon generator ikon website folder windows',

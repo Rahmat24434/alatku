@@ -17,7 +17,7 @@
       bS = tb('st-ut', 'cek', 'Pakai hasilnya', async function () { if (!berubah) { T.t.remove(); return; } bS.disabled = true; st.textContent = 'Menyimpan…'; var png = m && /png|webp|gif/.test(m.blob.type), b = await A.toBlob(foto, png ? 'image/png' : 'image/jpeg', 0.94), n = S.catatMedia(b, foto, (m && m.nama || 'foto').replace(/\.\w+$/, '') + ' bersih.' + (png ? 'png' : 'jpg')); S.ubah(function () { o.m = n.id; delete o.mAsli; delete o._k; S.hidupkan(o); }); S.L.gambar(); T.t.remove(); S.roti('Bendanya sudah dihapus dari foto'); }, true);
       T = S.tirai('Hapus benda di foto', [ket('Coret benda, orang, atau tulisan yang mengganggu. Boleh juga dilingkari.'), h('div', { class: 'ho-bk' }, [kv]), h('label', { class: 'ho-ks' }, [h('span', { text: 'Besar kuas' }), gs]), h('div', { class: 'stp-aksi' }, [bH, bU]), st], [bS]); T.kb.classList.add('ho-lebar'); ukur();
     };
-    S.alatSemua.push(function (a, ap, o) { if (o.j === 'gambar' && !o.kosong) a('penghapus', 'Hapus objek', S.hapusObjek); });
+    S.alatSemua.push(function (a, ap, o) { if (o.j === 'gambar' && !o.kosong && !o.vid) a('penghapus', 'Hapus objek', S.hapusObjek); });
 
     // ---------- foto yang pernah dipakai, dari semua desain di perangkat ini ----------
     var lama = S.PANEL.tambahfoto.f; S.PANEL.tambahfoto.f = function (s, tab) {
