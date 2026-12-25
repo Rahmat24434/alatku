@@ -1,4 +1,4 @@
-/* Statistik kunjungan anonim untuk semua situs di rahmat24434.github.io
+/* Statistik kunjungan anonim untuk semua situs di urusanku.id
    (Alatku, Hitungku, SiapCPNS, CVku, PasFotoku, Suratku, Psikotesku, Tanahku, Pangkatku, Bendaharaku).
 
    Dicatat di GoatCounter tanpa cookie: alamat halaman, judul, situs perujuk, lebar layar,
@@ -7,7 +7,7 @@
    hitungan TIDAK PERNAH dikirim. Dasbor: https://<KODE>.goatcounter.com
 
    Pemilik situs: buka halaman mana pun dengan akhiran #toggle-goatcounter (contoh:
-   https://rahmat24434.github.io/alatku/#toggle-goatcounter) agar kunjungan dari browser itu
+   https://urusanku.id/alatku/#toggle-goatcounter) agar kunjungan dari browser itu
    tidak ikut dihitung. Buka lagi alamat yang sama untuk menghitungnya kembali. */
 (function () {
   'use strict';
@@ -15,7 +15,7 @@
   var w = window, d = document;
   if (w.__rStatJalan) return;
   w.__rStatJalan = true;
-  if (!KODE || location.hostname !== 'rahmat24434.github.io') return;
+  if (!KODE || location.hostname !== 'urusanku.id') return;
   var TUJUAN = 'https://' + KODE + '.goatcounter.com/count';
 
   function lewati() { try { return localStorage.getItem('skipgc') === 't'; } catch (e) { return false; } }
