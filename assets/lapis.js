@@ -246,7 +246,7 @@
     } else if (o.j === 'hias') {
       if (A.HIAS && A.HIAS[o.id2]) { c.lineJoin = c.lineCap = 'round'; A.HIAS[o.id2].f(c, w, h, o.warna, o.warna2, o.warna3); }
     } else if (o.j === 'ikon') {
-      c.scale(w / 24, h / 24); c.translate(-12, -12); c.strokeStyle = o.warna; c.lineWidth = o.tebal || 2; c.lineJoin = c.lineCap = 'round'; var jl = o._p || (o._p = new Path2D(o.d)); if (o.isi) { c.fillStyle = o.isi; c.fill(jl); } c.stroke(jl);
+      c.scale(w / 24, h / 24); c.translate(-12, -12); c.strokeStyle = o.warna; c.lineWidth = o.tebal || 2; c.lineJoin = c.lineCap = 'round'; var jl = o._p || (o._p = new Path2D(o.d)); jl._d = o.d; if (o.isi) { c.fillStyle = o.isi; c.fill(jl); } c.stroke(jl);
     } else if (o.j === 'teks') {
       gambarTeks(c, o, w, h);
     } else if (o.j === 'coret') {
