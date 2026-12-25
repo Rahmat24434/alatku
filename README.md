@@ -1,6 +1,6 @@
 # Alatku
 
-275 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+284 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -40,6 +40,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
 - [Foto Tabel ke Excel](https://urusanku.id/alatku/foto-ke-excel.html): Tabel di foto atau scan jadi file XLSX yang bisa dihitung.
+- [Gabung File Excel](https://urusanku.id/alatku/gabung-excel.html): Satukan banyak file Excel jadi satu tabel.
+- [Excel ke Kontak HP (VCF)](https://urusanku.id/alatku/excel-ke-vcf.html): Simpan ratusan nomor ke kontak HP sekaligus.
+- [Kontak HP ke Excel (VCF)](https://urusanku.id/alatku/vcf-ke-excel.html): Daftar kontak HP jadi tabel Excel yang rapi.
 - [Kompres Word, Excel & PowerPoint](https://urusanku.id/alatku/kompres-dokumen.html): Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.
 - [Buat & Buka ZIP](https://urusanku.id/alatku/arsip-zip.html): Satukan banyak file jadi ZIP, atau lihat dan ambil isi ZIP.
 - [Buat & Ekstrak 7z / RAR](https://urusanku.id/alatku/arsip-7z.html): Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.
@@ -84,6 +87,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
 - [Favicon & ICO](https://urusanku.id/alatku/gambar-ke-ico.html): Ubah logo jadi ikon situs dan ikon Windows.
 - [Ukuran Foto 2R, 3R, 4R](https://urusanku.id/alatku/ukuran-foto.html): Tabel ukuran cetak foto dalam cm, inci, dan piksel.
+- [Cek & Hapus Metadata Foto](https://urusanku.id/alatku/info-foto.html): Lihat lokasi, tanggal, dan kamera di foto, lalu hapus.
 
 **Konten & Medsos**
 
@@ -144,6 +148,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Video ke GIF](https://urusanku.id/alatku/video-ke-gif.html): Potongan video jadi GIF bergerak.
 - [Hapus Suara Video](https://urusanku.id/alatku/hapus-suara-video.html): Bisukan video tanpa mengubah gambarnya.
 - [Hapus Vokal Lagu](https://urusanku.id/alatku/hapus-vokal.html): Lagu jadi karaoke, atau ambil vokalnya saja.
+- [Audio ke Teks (Transkrip)](https://urusanku.id/alatku/transkrip-audio.html): Rekaman rapat, wawancara, atau video jadi tulisan.
+- [Kompres MP3](https://urusanku.id/alatku/kompres-mp3.html): Perkecil ukuran lagu atau rekaman, bisa sampai target MB.
 - [Rekam Suara](https://urusanku.id/alatku/rekam-suara.html): Perekam suara online, simpan MP3 atau WAV.
 - [Rekam Layar](https://urusanku.id/alatku/rekam-layar.html): Rekam layar laptop dengan suara, hasilnya MP4.
 - [Suara ke Teks](https://urusanku.id/alatku/suara-ke-teks.html): Ketik pakai suara dalam bahasa Indonesia.
@@ -181,7 +187,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
 - [Hitung Umur & Tanggal](https://urusanku.id/alatku/hitung-umur.html): Umur per tanggal tertentu, selisih hari, dan hari kerja.
 - [Kalkulator Persen & Diskon](https://urusanku.id/alatku/kalkulator-persen.html): Hitung persen, diskon, dan kenaikan harga.
+- [Kalkulator Diskon](https://urusanku.id/alatku/kalkulator-diskon.html): Harga sesudah diskon ganda, voucher, dan cashback.
 - [Kurs Dolar Hari Ini](https://urusanku.id/alatku/kurs-dollar.html): 1 dolar berapa rupiah, juga riyal, ringgit, dan won.
+- [Hitung Selisih Tanggal](https://urusanku.id/alatku/selisih-tanggal.html): Jarak dua tanggal, atau tanggal berapa 40 hari lagi.
+- [Hitung Patungan (Split Bill)](https://urusanku.id/alatku/split-bill.html): Bagi tagihan makan sesuai pesanan, lengkap dengan pajak.
 - [Kalkulator BMI / IMT](https://urusanku.id/alatku/kalkulator-bmi.html): Cek indeks massa tubuh dewasa menurut Kemenkes.
 - [Kalkulator Cicilan & Pinjaman](https://urusanku.id/alatku/kalkulator-cicilan.html): Cicilan per bulan dengan bunga flat, anuitas, atau efektif.
 - [Simulasi KUR 2026](https://urusanku.id/alatku/simulasi-kur.html): Tabel angsuran KUR 5 juta sampai 500 juta per bulan.

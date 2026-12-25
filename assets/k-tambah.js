@@ -239,4 +239,33 @@
       return { label: 'Ukuran cincin Indonesia', utama: 'Nomor ' + id(k), ket: 'Setara ukuran US ' + fmt(Math.round(us * 2) / 2, 1) + ' dan EU ' + fmt(Math.round(k), 0) + '.', rinci: [['Diameter dalam', fmt(k / Math.PI, 1) + ' mm'], ['Keliling dalam', fmt(k, 1) + ' mm']], tabel: { judul: 'Tabel ukuran cincin', kepala: ['Indonesia', 'Diameter', 'Keliling', 'US'], baris: B }, catatan: 'Nomor di tiap toko bisa berbeda satu angka. Ukur di sore hari saat jari sedikit membesar, dan coba langsung kalau bisa.' };
     }
   });
+
+  // ---------- diskon ----------
+  A.kalk('kalkulator-diskon', {
+    isian: [
+      { n: 'h', t: 'rp', l: 'Harga sebelum diskon', v: 250000 }, { n: 'j', l: 'Jumlah barang', v: 1 },
+      { n: 'a', l: 'Diskon', v: 50, s: '%', cip: [10, 20, 25, 30, 50, 70] }, { n: 'b', l: 'Diskon tambahan', v: 20, s: '%', b: 'Untuk promo seperti 50% + 20%. Isi 0 kalau tidak ada.' },
+      { n: 'p', t: 'rp', l: 'Potongan voucher', v: 0 }, { n: 'c', l: 'Cashback', v: 0, s: '%' }, { n: 'm', t: 'rp', l: 'Cashback paling banyak', v: 0, b: 'Isi 0 kalau tidak dibatasi.' }
+    ],
+    hitung: function (v) {
+      if (!(v.h > 0)) return { galat: 'Isi harganya dulu.' }; var a = v.a || 0, b = v.b || 0; if (a < 0 || b < 0 || a > 100 || b > 100) return { galat: 'Diskonnya diisi 0 sampai 100 persen.' };
+      var n = Math.max(1, v.j || 1), t = v.h * n, s1 = t * (1 - a / 100), s2 = s1 * (1 - b / 100), by = Math.max(0, s2 - (v.p || 0)), cb = by * (v.c || 0) / 100; if (v.m > 0) cb = Math.min(cb, v.m); var akhir = by - cb, hemat = t - akhir, r = [['Harga awal', rp(t)], ['Diskon ' + fmt(a) + '%', '-' + rp(t - s1)]]; if (b) r.push(['Diskon tambahan ' + fmt(b) + '%', '-' + rp(s1 - s2)]); if (v.p > 0) r.push(['Voucher', '-' + rp(Math.min(v.p, s2))]); r.push(['Dibayar di kasir', rp(by), 'tebal']); if (cb > 0) r.push(['Cashback diterima', rp(cb)]); if (n > 1) r.push(['Harga per barang', rp(akhir / n)]);
+      return { label: cb > 0 ? 'Harga sesudah cashback' : 'Yang dibayar', utama: rp(akhir), ket: 'Hemat ' + rp(hemat) + ', setara diskon ' + A.pct(hemat / t * 100, 1) + '.', rinci: r, langkah: [rp(t) + ' × (100% - ' + fmt(a) + '%) = ' + rp(s1)].concat(b ? [rp(s1) + ' × (100% - ' + fmt(b) + '%) = ' + rp(s2)] : []).concat(v.p > 0 ? [rp(s2) + ' - voucher ' + rp(v.p) + ' = ' + rp(by)] : []), catatan: b ? 'Diskon ' + fmt(a) + '% + ' + fmt(b) + '% tidak sama dengan ' + fmt(a + b) + '%. Hasil sebenarnya ' + A.pct((1 - (1 - a / 100) * (1 - b / 100)) * 100, 1) + '.' : '' };
+    }
+  });
+
+  // ---------- selisih tanggal ----------
+  A.kalk('selisih-tanggal', {
+    isian: [
+      { n: 'c', t: 'seg', l: 'Mau menghitung', v: 'beda', o: [['beda', 'Jarak dua tanggal'], ['tambah', 'Tanggal sesudah atau sebelum']] },
+      { n: 'a', t: 'tanggal', l: 'Tanggal mulai', v: function () { return A.iso(A.hariIni()); } }, { n: 'b', t: 'tanggal', l: 'Tanggal selesai', v: function () { return A.iso(A.tambahHari(A.hariIni(), 100)); }, jika: 'c=beda' }, { n: 'i', t: 'centang', l: 'Hari pertama ikut dihitung', v: false, jika: 'c=beda' },
+      { n: 'n', l: 'Berapa', v: 40, jika: 'c=tambah' }, { n: 's', t: 'pilih', l: 'Satuan', v: 'hari', o: [['hari', 'hari'], ['minggu', 'minggu'], ['bulan', 'bulan'], ['tahun', 'tahun']], jika: 'c=tambah' }, { n: 'r', t: 'seg', l: 'Arah', v: '1', o: [['1', 'Sesudahnya'], ['-1', 'Sebelumnya']], jika: 'c=tambah' }
+    ],
+    hitung: function (v) {
+      var a = v.a, H = 86400000; if (!a) return { galat: 'Isi tanggal mulainya dulu.' }; function tambahBulan(d, n) { var y = d.getUTCFullYear(), m = d.getUTCMonth() + n, x = new Date(Date.UTC(y, m + 1, 0)).getUTCDate(); return new Date(Date.UTC(y, m, Math.min(d.getUTCDate(), x))); }
+      if (v.c === 'tambah') { var n = Math.round((v.n || 0) * +v.r); if (Math.abs(n) > 200000) return { galat: 'Angkanya terlalu besar.' }; var h = v.s === 'hari' ? A.tambahHari(a, n) : v.s === 'minggu' ? A.tambahHari(a, n * 7) : tambahBulan(a, v.s === 'tahun' ? n * 12 : n); return { label: fmt(Math.abs(n)) + ' ' + v.s + (n < 0 ? ' sebelum ' : ' sesudah ') + A.tglPanjang(a), utama: A.tglPanjang(h, true), ket: 'Berjarak ' + fmt(Math.abs(A.bedaHari(a, h))) + ' hari.', rinci: [['Tanggal awal', A.tglPanjang(a, true)], ['Dari hari ini', (function (d) { return d === 0 ? 'hari ini' : fmt(Math.abs(d)) + ' hari ' + (d > 0 ? 'lagi' : 'yang lalu'); })(A.bedaHari(A.hariIni(), h))]], catatan: v.s === 'hari' && [40, 100, 1000].indexOf(n) >= 0 ? 'Untuk peringatan 40, 100, atau 1.000 hari, hari wafat biasanya dihitung sebagai hari pertama, jadi tanggalnya satu hari lebih awal dari hasil ini.' : '' }; }
+      var b = v.b; if (!b) return { galat: 'Isi tanggal selesainya dulu.' }; var tk = b < a, x = tk ? b : a, y = tk ? a : b, d = A.bedaHari(x, y), t = d + (v.i ? 1 : 0), bl = 0; while (tambahBulan(x, bl + 1) <= y) bl++; var ss = A.bedaHari(tambahBulan(x, bl), y), kr = 0; for (var i = v.i ? 0 : 1; i <= d; i++) { var w = new Date(x.getTime() + i * H).getUTCDay(); if (w && w < 6) kr++; if (i > 80000) break; }
+      return { label: 'Jaraknya', utama: fmt(t) + ' hari', ket: [Math.floor(bl / 12) ? Math.floor(bl / 12) + ' tahun' : '', bl % 12 ? bl % 12 + ' bulan' : '', ss ? ss + ' hari' : ''].filter(Boolean).join(' ') || 'Tanggalnya sama.', rinci: [['Mulai', A.tglPanjang(x, true)], ['Selesai', A.tglPanjang(y, true)], ['Dalam minggu', fmt(Math.floor(t / 7)) + ' minggu' + (t % 7 ? ' ' + t % 7 + ' hari' : '')], ['Senin sampai Jumat', fmt(kr) + ' hari'], ['Sabtu dan Minggu', fmt(t - kr) + ' hari'], ['Dalam jam', fmt(t * 24) + ' jam']], catatan: 'Hari Senin sampai Jumat di sini belum dikurangi libur nasional.' };
+    }
+  });
 })(typeof window !== 'undefined' ? window : globalThis);
