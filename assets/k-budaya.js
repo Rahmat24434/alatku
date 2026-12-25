@@ -40,4 +40,41 @@
       return { label: 'Zodiak dan shio', utama: z + ', shio ' + s, ket: 'Lahir ' + A.tglPanjang(v.d, true) + '.', rinci: [['Rentang ' + z, RENT[z]], ['Unsur shio', u + ' (' + u + ' ' + s + ')'], ['Tahun Imlek saat lahir', String(y) + ', mulai ' + (function () { var q = y === t ? im : IMLEK[y - 1930]; return q ? (q % 100) + ' ' + A.BULAN[Math.floor(q / 100) - 1] + ' ' + y : String(y); })()], ['Weton', A.weton(v.d).nama], ['Umur sekarang', umur >= 0 ? umur + ' tahun' : 'belum lahir'], ['Ulang tahun berikutnya', A.tglPanjang(ul, true)]], catatan: md < im ? 'Kamu lahir sebelum Imlek ' + t + ', jadi shionya masih mengikuti tahun ' + y + '.' : null };
     }
   });
+  // tanggal Hijriah cara hitungan tabel, bisa berbeda satu hari dari ketetapan pemerintah
+  A.hijriah = function (d) { var l = A.jdn(d) - 1948440 + 10632, n = Math.floor((l - 1) / 10631); l = l - 10631 * n + 354; var j = Math.floor((10985 - l) / 5316) * Math.floor(50 * l / 17719) + Math.floor(l / 5670) * Math.floor(43 * l / 15238); l = l - Math.floor((30 - j) / 15) * Math.floor(17719 * j / 50) - Math.floor(j / 16) * Math.floor(15238 * j / 43) + 29; var m = Math.floor(24 * l / 709); return { t: l - Math.floor(709 * m / 24), b: m, h: 30 * n + j - 30 }; };
+  A.dariHijriah = function (h, b, t) { var j = Math.floor((11 * h + 3) / 30) + 354 * h + 30 * b - Math.floor((b - 1) / 2) + t + 1948440 - 385; return new Date((j - 2440588) * 86400000); };
+  var BLH = ['Muharam', 'Safar', 'Rabiulawal', 'Rabiulakhir', 'Jumadilawal', 'Jumadilakhir', 'Rajab', 'Syakban', 'Ramadan', 'Syawal', 'Zulkaidah', 'Zulhijah'];
+  A.hijriahPanjang = function (d) { var x = A.hijriah(d); return x.t + ' ' + BLH[x.b - 1] + ' ' + x.h + ' H'; };
+
+  // Tambahan harinya sesuai rumus hari dan pasaran yang dipakai turun-temurun (nelusarlu, mitusaro, masarma, rosarma, patsarpat, jisarlu, nemsarma)
+  var ACARA = {
+    jawa: [[0, 'Geblag, hari wafat'], [2, 'Nelung dina, hari ke-3'], [6, 'Mitung dina, hari ke-7'], [39, 'Matang puluh, hari ke-40'], [99, 'Nyatus, hari ke-100'], [353, 'Mendhak pisan, setahun Jawa'], [707, 'Mendhak pindho, dua tahun Jawa'], [999, 'Nyewu, hari ke-1.000']],
+    banjar: [[0, 'Turun tanah, hari pemakaman'], [2, 'Maniga hari, hari ke-3'], [6, 'Mamitung hari, hari ke-7'], [24, 'Manyalawi, hari ke-25'], [39, 'Mamatang puluh, hari ke-40'], [99, 'Manyaratus, hari ke-100'], ['h1', 'Mahaul, setahun Hijriah']],
+    umum: [[0, 'Hari wafat'], [2, 'Hari ke-3'], [6, 'Hari ke-7'], [39, 'Hari ke-40'], [99, 'Hari ke-100'], ['h1', 'Haul pertama'], ['h2', 'Haul kedua'], [999, 'Hari ke-1.000']]
+  };
+  A.kalk('hitung-selamatan', {
+    isian: [
+      { n: 'd', t: 'tanggal', l: 'Tanggal wafat', v: function (A) { return A.iso(A.tambahHari(A.hariIni(), -30)); } },
+      { n: 'm', t: 'centang', l: 'Wafat setelah magrib', v: false, b: 'Hitungan Jawa dan Hijriah berganti hari saat magrib.' },
+      { n: 'a', t: 'seg', l: 'Tradisi', o: [['jawa', 'Jawa'], ['banjar', 'Banjar'], ['umum', 'Umum']], v: 'jawa' }
+    ],
+    hitung: function (v) {
+      if (!v.d) return { galat: 'Isi tanggal wafatnya dulu.' }; var d0 = v.m ? A.tambahHari(v.d, 1) : v.d, kini = A.hariIni(), h = A.hijriah(d0), depan = null, L = [];
+      ACARA[v.a].forEach(function (x) { var d; if (typeof x[0] === 'string') { var th = h.h + +x[0].slice(1); d = A.dariHijriah(th, h.b, Math.min(h.t, 29)); } else d = A.tambahHari(d0, x[0]); var s = A.bedaHari(kini, d), w = A.weton(d); if (s >= 0 && !depan && x[0] !== 0) depan = [x[1], d, s, w]; L.push({ sel: [x[1], A.tglPanjang(d, true), w.pasaran, s === 0 ? 'Hari ini' : s > 0 ? A.fmt(s, 0) + ' hari lagi' : 'Sudah lewat'], aktif: depan && depan[1] === d, d: d, n: x[1] }); });
+      var r = depan ? { label: depan[0], utama: A.tglPanjang(depan[1], true), chip: ['info', depan[3].nama], ket: depan[2] === 0 ? 'Jatuh hari ini.' : A.fmt(depan[2], 0) + ' hari lagi.' } : { label: 'Semua peringatan sudah lewat', utama: A.fmt(A.bedaHari(d0, kini) + 1, 0) + ' hari', ket: 'sejak hari wafat, dihitung mulai hari itu sebagai hari ke-1.' };
+      r.rinci = [['Hari wafat', A.weton(d0).nama + ', ' + A.tglPanjang(d0)], ['Tanggal Hijriah', A.hijriahPanjang(d0)]]; r.tabel = { kepala: ['Peringatan', 'Tanggal', 'Pasaran', 'Keterangan'], baris: L }; r.catatan = 'Hari wafat dihitung sebagai hari ke-1. Banyak keluarga mengadakan tahlilnya malam sebelum tanggal ini, setelah magrib.' + (v.a === 'jawa' ? '' : ' Tanggal haul memakai hitungan Hijriah dan bisa bergeser satu hari.'); r._acara = L; return r;
+    },
+    sesudah: function (out, r) { if (!r || !r._acara) return; var b = A.h('button', { type: 'button', class: 'btn btn-ghost btn-sm', text: 'Simpan semua tanggal ke kalender HP', onclick: function () { A.save(new Blob([A.ics(r._acara.filter(function (x) { return x.d >= A.hariIni(); }).map(function (x) { return [x.d, x.n]; }))], { type: 'text/calendar' }), 'tanggal-selamatan.ics'); } }); out.appendChild(A.h('div', { class: 'actions' }, [b])); }
+  });
+  A.ics = function (l) { function p(d) { return A.iso(d).replace(/-/g, ''); } return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Alatku//urusanku.id//ID', 'CALSCALE:GREGORIAN'].concat([].concat.apply([], l.map(function (x, i) { return ['BEGIN:VEVENT', 'UID:' + p(x[0]) + '-' + i + '@urusanku.id', 'DTSTAMP:' + p(A.hariIni()) + 'T000000Z', 'DTSTART;VALUE=DATE:' + p(x[0]), 'DTEND;VALUE=DATE:' + p(A.tambahHari(x[0], 1)), 'SUMMARY:' + String(x[1]).replace(/([,;\\])/g, '\\$1'), 'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:Besok', 'END:VALARM', 'END:VEVENT']; }))).concat(['END:VCALENDAR', '']).join('\r\n'); };
+
+  A.kalk('hari-jadian', {
+    isian: [{ n: 'd', t: 'tanggal', l: 'Tanggal mulai', v: function (A) { return A.iso(A.tambahHari(A.hariIni(), -430)); }, b: 'Tanggal jadian, menikah, mulai kerja, berhenti merokok, atau apa pun.' }, { n: 'n', t: 'teks', l: 'Nama momennya', v: 'Jadian' }],
+    hitung: function (v) {
+      if (!v.d) return { galat: 'Isi tanggal mulainya dulu.' }; var kini = A.hariIni(), h = A.bedaHari(v.d, kini), nm = (v.n || 'Momen ini').trim(); if (h < 0) return { label: nm + ' dimulai', utama: A.fmt(-h, 0) + ' hari lagi', ket: A.tglPanjang(v.d, true) + '.' };
+      var th = kini.getUTCFullYear() - v.d.getUTCFullYear(), bl = kini.getUTCMonth() - v.d.getUTCMonth(), hr = kini.getUTCDate() - v.d.getUTCDate(); if (hr < 0) { bl--; hr += new Date(Date.UTC(kini.getUTCFullYear(), kini.getUTCMonth(), 0)).getUTCDate(); } if (bl < 0) { th--; bl += 12; }
+      var L = []; [100, 200, 300, 500, 700, 1000, 1500, 2000, 3000, 5000, 10000].forEach(function (n) { var d = A.tambahHari(v.d, n), s = A.bedaHari(kini, d); if (s >= 0) L.push([s, 'Hari ke-' + A.fmt(n, 0), d]); }); for (var y = th + (bl || hr ? 1 : 0), q = 0; q < 3; q++, y++) if (y > 0) { var t = new Date(Date.UTC(v.d.getUTCFullYear() + y, v.d.getUTCMonth(), v.d.getUTCDate())); L.push([A.bedaHari(kini, t), y + ' tahun', t]); } L.sort(function (a, b) { return a[0] - b[0]; });
+      return { label: nm, utama: A.fmt(h, 0) + ' hari', ket: [th ? th + ' tahun' : '', bl ? bl + ' bulan' : '', hr ? hr + ' hari' : ''].filter(Boolean).join(' ') || 'Dimulai hari ini.', rinci: [['Dalam minggu', Math.floor(h / 7) + ' minggu ' + h % 7 + ' hari'], ['Dalam jam', A.fmt(h * 24, 0) + ' jam'], ['Hari mulainya', A.tglPanjang(v.d, true)]], tabel: { judul: 'Tanggal yang bisa dirayakan', kepala: ['Momen', 'Tanggal', 'Lagi'], baris: L.slice(0, 7).map(function (x) { return [x[1], A.tglPanjang(x[2], true), x[0] ? A.fmt(x[0], 0) + ' hari' : 'Hari ini']; }) } };
+    }
+  });
 })(typeof window !== 'undefined' ? window : globalThis);

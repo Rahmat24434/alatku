@@ -23,7 +23,7 @@ export default [
 <h2>Biaya yang sering lupa dimasukkan</h2>
 <ul><li>Kemasan, stiker, dan plastik</li><li>Gas, listrik, dan air</li><li>Upah sendiri dan orang yang membantu</li><li>Potongan marketplace, biaya layanan, dan ongkir yang ditanggung penjual</li><li>Bahan yang terbuang atau produk gagal</li></ul>`,
     faq: [['Margin berapa yang wajar?', 'Tergantung jenis usahanya. Makanan rumahan sering memakai 30% sampai 60%, sedangkan sembako jauh lebih tipis. Bandingkan juga dengan harga pesaing di daerahmu.'], ['Apakah modal alat ikut dihitung?', 'Alat seperti oven atau mesin jahit dipakai berkali-kali, jadi bagi harganya dengan perkiraan masa pakai, lalu masukkan bagian per produksinya ke biaya lain.']],
-    terkait: ['kalkulator-persen', 'kalkulator-ppn', 'kalkulator-cicilan'],
+    terkait: ['hpp-makanan', 'biaya-admin-marketplace', 'kalkulator-bep', 'kalkulator-persen', 'kalkulator-ppn', 'kalkulator-cicilan'],
   },
   {
     id: 'kalkulator-cicilan', cat: 'hit', kalk: 'kalkulator-cicilan', ikon: 'calendar-clock', name: 'Kalkulator Cicilan & Pinjaman',

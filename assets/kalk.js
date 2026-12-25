@@ -81,7 +81,7 @@
     if (!r) return '';
     if (r.galat) return '<p class="msg warn">' + e(r.galat) + '</p>';
     var h = '';
-    if (r.utama != null) h += '<div class="k-utama">' + (r.label ? '<span class="k-label">' + e(r.label) + '</span>' : '') + '<strong>' + e(r.utama) + '</strong>' + (r.chip ? '<span class="chip ' + r.chip[0] + '">' + e(r.chip[1]) + '</span>' : '') + (r.ket ? '<span class="k-ket">' + e(r.ket) + '</span>' : '') + '</div>';
+    if (r.utama != null) h += '<div class="k-utama">' + (r.label ? '<span class="k-label">' + e(r.label) + '</span>' : '') + '<strong>' + e(r.utama) + '</strong>' + (r.chip ? '<span class="chip ' + ({ ok: 'good', bad: 'crit' }[r.chip[0]] || r.chip[0]) + '">' + e(r.chip[1]) + '</span>' : '') + (r.ket ? '<span class="k-ket">' + e(r.ket) + '</span>' : '') + '</div>';
     if (r.html) h += r.html;
     if (r.rinci && r.rinci.length) h += '<dl class="k-rinci">' + r.rinci.map(function (x) { return '<div' + (x[2] ? ' class="' + x[2] + '"' : '') + '><dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd></div>'; }).join('') + '</dl>';
     if (r.langkah && r.langkah.length) h += '<div class="k-langkah"><h2>' + e(r.judulLangkah || 'Cara menghitungnya') + '</h2><ol>' + r.langkah.map(function (x) { return '<li>' + e(x) + '</li>'; }).join('') + '</ol></div>';
@@ -127,8 +127,8 @@
     }
     function jika() {
       A.$$('[data-jika]', form).forEach(function (n) {
-        var m = n.dataset.jika.split('='), f = spec.isian.filter(function (x) { return x.n === m[0]; })[0], v = String(ambil(f));
-        n.hidden = m[1].split('|').indexOf(v) < 0;
+        // 'a=1|2' cocok salah satu nilai; '&' semua syarat harus cocok; ';' cukup salah satu kelompok
+        n.hidden = !n.dataset.jika.split(';').some(function (g) { return g.split('&').every(function (c) { var m = c.split('='), f = spec.isian.filter(function (x) { return x.n === m[0]; })[0]; return m[1].split('|').indexOf(String(ambil(f))) >= 0; }); });
       });
       A.$$('[data-cip]', form).forEach(function (c) { var x = form.elements[c.dataset.cip].value; A.$$('button', c).forEach(function (b) { b.setAttribute('aria-pressed', String(A.angka(b.dataset.v) === A.angka(x) || b.dataset.v === x)); }); });
     }

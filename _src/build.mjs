@@ -58,7 +58,7 @@ const URUT = {
   img: 'hapus-background hapus-objek gambar-ke-svg kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar svg-ke-png svg-ke-pdf foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
   kon: 'edit-video desainku template-video desain-gambar buat-presentasi edit-ppt video-tahun-baru jedag-jedug gabung-video foto-jadi-video video-ulang-tahun undangan-video video-promosi video-ucapan intro-video efek-video efek-foto tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara teks-di-video crop-video pecah-video kolase-video watermark-video mp3-ke-mp4 green-screen-video buat-stiker buat-carousel buat-infografis papan-tulis mockup-desain template-dokumen buat-planner thumbnail-youtube buat-quotes buat-poster kartu-ucapan buat-undangan buat-sertifikat daftar-menu template-story buat-logo kartu-nama buat-spanduk potong-feed susun-feed ukuran-konten hashtag buat-caption buat-bio ide-konten teleprompter balik-video gif-ke-mp4 hapus-noise-suara monetisasi-youtube penghasilan-youtube engagement-rate',
   av: 'kompres-video potong-video video-ke-mp3 potong-mp3 gabung-mp3 konversi-mp3 konversi-video-mp4 video-ke-gif hapus-suara-video hapus-vokal transkrip-audio kompres-mp3 rekam-suara rekam-layar suara-ke-teks teks-ke-suara',
-  hit: 'kalkulator-ilmiah hitung-umur kalkulator-persen kalkulator-diskon kurs-dollar selisih-tanggal split-bill kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual kalkulator-emas biaya-listrik-alat kalkulator-bensin',
+  hit: 'kalkulator-ilmiah hitung-umur kalkulator-persen kalkulator-diskon kurs-dollar selisih-tanggal kalkulator-jam split-bill kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hitung-selamatan status-gizi-anak hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual hpp-makanan biaya-admin-marketplace kalkulator-emas tabel-periodik kalkulator-turunan kalkulator-integral grafik-fungsi rumus-slovin uji-validitas tabel-statistik kebutuhan-pk-ac biaya-listrik-alat kalkulator-bensin',
 };
 for (const [k, d] of Object.entries(URUT)) {
   const u = d.split(' '), n = (t) => { const i = u.indexOf(t.id); return i < 0 ? 999 : i; };
@@ -224,7 +224,8 @@ function ldAlat(t) {
 
 const adaHal = (f) => ALAT.some((t) => url(t) === f) || ['tentang.html', 'kebijakan-privasi.html', '404.html'].includes(f);
 const tulis = (f, s) => fs.writeFileSync(path.join(ROOT, f), !f.endsWith('.html') ? s : s.replace(/<a href="([a-z0-9-]+\.html)">([^<]*)<\/a>/g, (m, u, t) => (adaHal(u) ? m : (belum.add(u), t))));
-const jsAlat = (t) => [...new Set([...(t.kalk ? ['kalk.js', berkasKalk[t.kalk]] : []), ...(t.js || [])])];
+const SYARAT = { 'k-kalkulus.js': ['k-aljabar.js'] }; // berkas yang harus dimuat lebih dulu
+const jsAlat = (t) => [...new Set([...(t.kalk ? ['kalk.js', ...(SYARAT[berkasKalk[t.kalk]] || []), berkasKalk[t.kalk]] : []), ...(t.js || [])])];
 for (const t of ALAT) tulis(url(t), halaman({ judul: /\| Alatku$/.test(t.title) ? t.title : `${t.title} | Alatku`, desc: t.desc, kanonik: DASAR + url(t), isi: isiAlat(t), js: jsAlat(t), malas: t.malas || [], aktif: t, ld: ldAlat(t) }));
 
 for (const [id, a] of Object.entries(APL)) {

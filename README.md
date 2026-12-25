@@ -1,6 +1,6 @@
 # Alatku
 
-305 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+340 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -211,17 +211,30 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Diskon](https://urusanku.id/alatku/kalkulator-diskon.html): Harga sesudah diskon ganda, voucher, dan cashback.
 - [Kurs Dolar Hari Ini](https://urusanku.id/alatku/kurs-dollar.html): 1 dolar berapa rupiah, juga riyal, ringgit, dan won.
 - [Hitung Selisih Tanggal](https://urusanku.id/alatku/selisih-tanggal.html): Jarak dua tanggal, atau tanggal berapa 40 hari lagi.
+- [Kalkulator Jam & Menit](https://urusanku.id/alatku/kalkulator-jam.html): Selisih jam, jumlah durasi, jam lembur.
 - [Hitung Patungan (Split Bill)](https://urusanku.id/alatku/split-bill.html): Bagi tagihan makan sesuai pesanan, lengkap dengan pajak.
 - [Kalkulator BMI / IMT](https://urusanku.id/alatku/kalkulator-bmi.html): Cek indeks massa tubuh dewasa menurut Kemenkes.
 - [Kalkulator Cicilan & Pinjaman](https://urusanku.id/alatku/kalkulator-cicilan.html): Cicilan per bulan dengan bunga flat, anuitas, atau efektif.
 - [Simulasi KUR 2026](https://urusanku.id/alatku/simulasi-kur.html): Tabel angsuran KUR 5 juta sampai 500 juta per bulan.
 - [Kalkulator Token Listrik](https://urusanku.id/alatku/kalkulator-token-listrik.html): Token 50 ribu, 100 ribu, atau 200 ribu dapat berapa kWh.
 - [Kalkulator Weton Jawa](https://urusanku.id/alatku/kalkulator-weton.html): Weton, neptu, wuku, dan hitungan jodoh.
+- [Hitung Selamatan Orang Meninggal](https://urusanku.id/alatku/hitung-selamatan.html): Tanggal 3, 7, 40, 100, dan 1000 hari.
+- [Status Gizi Anak](https://urusanku.id/alatku/status-gizi-anak.html): Cek berat, tinggi, dan risiko stunting anak.
 - [Kalkulator Kehamilan (HPL)](https://urusanku.id/alatku/hari-perkiraan-lahir.html): Usia kandungan dan hari perkiraan lahir.
 - [Kalkulator Masa Subur](https://urusanku.id/alatku/kalkulator-masa-subur.html): Perkiraan masa subur dan haid berikutnya.
 - [Kalkulator PPN 12% & 11%](https://urusanku.id/alatku/kalkulator-ppn.html): Hitung PPN, DPP nilai lain 11/12, dan harga sebelum pajak.
 - [Kalkulator HPP & Harga Jual](https://urusanku.id/alatku/kalkulator-harga-jual.html): Tentukan harga jual, margin, dan balik modal usaha kecil.
+- [HPP Makanan & Minuman](https://urusanku.id/alatku/hpp-makanan.html): Hitung modal per porsi dari resepnya.
+- [Biaya Admin Shopee & TikTok Shop](https://urusanku.id/alatku/biaya-admin-marketplace.html): Uang bersih yang diterima penjual.
 - [Kalkulator Emas](https://urusanku.id/alatku/kalkulator-emas.html): Nilai emas dari berat, kadar, dan harga hari ini.
+- [Tabel Periodik](https://urusanku.id/alatku/tabel-periodik.html): 118 unsur dalam bahasa Indonesia, tinggal klik.
+- [Kalkulator Turunan](https://urusanku.id/alatku/kalkulator-turunan.html): Turunan fungsi lengkap dengan langkahnya.
+- [Kalkulator Integral](https://urusanku.id/alatku/kalkulator-integral.html): Integral tak tentu dan tentu dengan langkah.
+- [Grafik Fungsi](https://urusanku.id/alatku/grafik-fungsi.html): Gambar grafik kuadrat, sinus, dan pertidaksamaan.
+- [Rumus Slovin & Sampel](https://urusanku.id/alatku/rumus-slovin.html): Jumlah sampel skripsi, langsung dengan rumusnya.
+- [Uji Validitas & Reliabilitas](https://urusanku.id/alatku/uji-validitas.html): Tempel data kuesioner, hasilnya langsung keluar.
+- [Tabel t, r, F, Chi-Square](https://urusanku.id/alatku/tabel-statistik.html): Cari t tabel, r tabel, F tabel, atau z.
+- [Hitung PK AC](https://urusanku.id/alatku/kebutuhan-pk-ac.html): AC berapa PK untuk ruanganmu, dan listriknya.
 - [Biaya Listrik per Alat](https://urusanku.id/alatku/biaya-listrik-alat.html): Berapa biaya AC, kulkas, atau rice cooker sebulan.
 - [Kalkulator Biaya Bensin](https://urusanku.id/alatku/kalkulator-bensin.html): Biaya BBM perjalanan dan patungan per orang.
 - [Kalkulator Investasi & Bunga Majemuk](https://urusanku.id/alatku/kalkulator-investasi.html): Perkiraan nilai tabungan rutin dengan bunga berbunga.
@@ -274,6 +287,28 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Jam Tidur](https://urusanku.id/alatku/jam-tidur.html): Jam tidur dan bangun mengikuti siklus tidur.
 - [Ukuran Kertas](https://urusanku.id/alatku/ukuran-kertas.html): F4, A4, A3, B5 dalam cm, inci, dan piksel.
 - [Ukuran Cincin](https://urusanku.id/alatku/ukuran-cincin.html): Nomor cincin dari keliling jari atau diameter.
+- [Kalkulator Limit](https://urusanku.id/alatku/kalkulator-limit.html): Limit fungsi, tak hingga, dan bentuk 0/0.
+- [Kalkulator SPLDV & SPLTV](https://urusanku.id/alatku/kalkulator-spldv.html): Persamaan linear dua dan tiga variabel.
+- [Kalkulator Matriks](https://urusanku.id/alatku/kalkulator-matriks.html): Determinan, invers, perkalian, dan transpose.
+- [Akar & Pangkat](https://urusanku.id/alatku/akar-pangkat.html): √72 jadi 6√2, akar kubik, dan pangkat besar.
+- [Kalkulator Logaritma](https://urusanku.id/alatku/kalkulator-logaritma.html): Log basis berapa pun, ln, dan antilog.
+- [Kalkulator Trigonometri](https://urusanku.id/alatku/kalkulator-trigonometri.html): Sin cos tan, cari sudut, dan segitiga.
+- [Kalkulator Mr & Mol](https://urusanku.id/alatku/massa-molar.html): Massa molekul relatif, mol, dan molaritas.
+- [Penyetaraan Reaksi Kimia](https://urusanku.id/alatku/penyetaraan-reaksi.html): Setarakan reaksi, langsung jadi koefisiennya.
+- [Regresi Linear & Korelasi](https://urusanku.id/alatku/regresi-linear.html): Persamaan garis, R², dan uji t dari datamu.
+- [Nilai Akhir UT](https://urusanku.id/alatku/nilai-ut.html): Gabungan UAS, Tuton, dan Tuweb di UT.
+- [Persentase Lemak Tubuh](https://urusanku.id/alatku/lemak-tubuh.html): Dari lingkar pinggang dan leher, tanpa alat.
+- [Cek Bentuk Tubuh](https://urusanku.id/alatku/bentuk-tubuh.html): Jam pasir, pir, apel, atau persegi.
+- [Kalkulator eGFR Ginjal](https://urusanku.id/alatku/kalkulator-gfr.html): Baca hasil lab kreatinin jadi tahap fungsi ginjal.
+- [Kalkulator Pace Lari](https://urusanku.id/alatku/kalkulator-pace.html): Pace, waktu finis, dan target tiap kilometer.
+- [Hitung Hari Jadian](https://urusanku.id/alatku/hari-jadian.html): Sudah berapa hari bersama, dan kapan hari ke-1000.
+- [Kalkulator BEP (Titik Impas)](https://urusanku.id/alatku/kalkulator-bep.html): Harus laku berapa supaya balik modal.
+- [Kalkulator Average Saham](https://urusanku.id/alatku/average-saham.html): Harga rata-rata setelah beli lagi.
+- [Kode Warna Resistor](https://urusanku.id/alatku/kode-warna-resistor.html): Baca gelang warna 4, 5, dan 6.
+- [Kalkulator Subnet IP](https://urusanku.id/alatku/kalkulator-subnet.html): Prefix, mask, host, dan pembagian subnet.
+- [Berat Besi Beton](https://urusanku.id/alatku/berat-besi.html): Berat dan harga besi beton, plat, dan hollow.
+- [Kalkulator Kubikasi](https://urusanku.id/alatku/kalkulator-kubikasi.html): Kayu, log, pasir di truk, dan galian.
+- [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 
 **Undian & Kelas**
 

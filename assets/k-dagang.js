@@ -1,0 +1,49 @@
+/* Potongan marketplace, average saham, dan titik impas. Tarif marketplace: per 1 Januari 2026 (Shopee) dan 16 September 2026 (TikTok Shop dan Tokopedia). */
+(function (w) {
+  'use strict';
+  var A = w.Alatku, f = A.fmt, rp = A.rp;
+  var SHOPEE = [['10', 'A. Fashion, makanan, kebutuhan harian, hobi (10%)'], ['9.5', 'B. Elektronik, kecantikan tertentu (9,5%)'], ['9', 'B. Elektronik, kecantikan tertentu (9%)'], ['6.75', 'C. Susu formula, suplemen (6,75%)'], ['6.5', 'C. Susu formula, suplemen (6,5%)'], ['5.25', 'D. Elektronik kelas atas (5,25%)'], ['4.25', 'E. Logam mulia, perhiasan (4,25%)'], ['2.5', 'Pulsa, tiket, e-money (2,5%)'], ['x', 'Isi sendiri']];
+  var TTS = [['10', '10%, paling umum'], ['9.5', '9,5%'], ['9', '9%'], ['8', '8%'], ['7', '7%'], ['5', '5%'], ['2.5', '2,5%, paling rendah'], ['x', 'Isi sendiri']];
+  function hitungPotong(v, h) { // potongan satu pesanan kalau harga satuannya h
+    var t = h * v.q, L = [], kt = v.m === 'shopee' ? v.ks : v.kt, p = kt === 'x' ? (v.px >= 0 ? v.px : 0) : +kt; L.push([v.m === 'shopee' ? 'Biaya administrasi ' + f(p) + '%' : 'Komisi platform ' + f(p) + '%', t * p / 100]); if (v.m === 'tts' && v.dn > 0) L.push(['Komisi dinamis ' + f(v.dn) + '%', Math.min(h * v.dn / 100, 60000) * v.q]); if (v.pr > 0) L.push(['Program dan iklan ' + f(v.pr) + '%', t * v.pr / 100]); if (v.bt > 0) L.push(['Biaya tetap per pesanan', v.bt]); return L;
+  }
+  function untung(v, h) { var L = hitungPotong(v, h), j = L.reduce(function (a, x) { return a + x[1]; }, 0); return { L: L, potong: j, terima: h * v.q - j, untung: h * v.q - j - v.hm * v.q - (v.km > 0 ? v.km : 0) }; }
+  A.kalk('biaya-admin-marketplace', {
+    isian: [
+      { n: 'm', t: 'seg', l: 'Marketplace', o: [['shopee', 'Shopee'], ['tts', 'TikTok Shop dan Tokopedia']], v: 'shopee' },
+      { n: 'hj', t: 'rp', l: 'Harga jual satuan', v: 85000, b: 'Setelah dikurangi diskon dari tokomu.' }, { n: 'hm', t: 'rp', l: 'Modal satuan', v: 50000 }, { n: 'q', l: 'Jumlah dalam satu pesanan', v: 1, s: 'pcs' },
+      { n: 'ks', t: 'pilih', l: 'Kategori produk', o: SHOPEE, v: '10', jika: 'm=shopee' }, { n: 'kt', t: 'pilih', l: 'Komisi platform', o: TTS, v: '10', jika: 'm=tts' }, { n: 'px', l: 'Persentase komisi di Seller Center', v: 8, s: '%', jika: 'm=shopee&ks=x;m=tts&kt=x' },
+      { n: 'dn', l: 'Komisi dinamis', v: 6, s: '%', jika: 'm=tts', b: '3% sampai 8% menurut kategori, paling banyak Rp60.000 per barang.' }, { n: 'pr', l: 'Program gratis ongkir, promo, dan iklan', v: 4, s: '%', b: 'Jumlahkan persentase program yang tokomu ikuti. Isi 0 kalau tidak ada.' }, { n: 'bt', t: 'rp', l: 'Biaya proses pesanan', v: 1250 }, { n: 'km', t: 'rp', l: 'Kemasan dan biaya lain per pesanan', v: 1500 }, { n: 'tg', l: 'Target untung bersih', v: 15, s: '% dari harga jual' }
+    ],
+    hitung: function (v) {
+      if (!(v.hj > 0) || !(v.hm >= 0)) return { galat: 'Isi harga jual dan modalnya.' }; if (!(v.q >= 1)) v.q = 1; if (!(v.bt >= 0)) v.bt = 0; var u = untung(v, v.hj), t = v.hj * v.q, mg = u.untung / t * 100, tg = v.tg >= 0 ? v.tg : 0, lo = v.hm, hi = v.hm * 20 + 1e6, i, ada = untung(v, hi).untung / (hi * v.q) * 100 >= tg; for (i = 0; ada && i < 60; i++) { var c = (lo + hi) / 2; if (untung(v, c).untung / (c * v.q) * 100 >= tg) hi = c; else lo = c; } var saran = Math.ceil(hi / 500) * 500, bep = v.hm, a2 = v.hm, b2 = v.hm * 20 + 1e6; for (i = 0; i < 60; i++) { bep = (a2 + b2) / 2; if (untung(v, bep).untung >= 0) b2 = bep; else a2 = bep; }
+      var R = u.L.map(function (x) { return [x[0], '- ' + rp(x[1])]; }); R.unshift(['Harga jual' + (v.q > 1 ? ' × ' + f(v.q) : ''), rp(t)]); R.push(['Yang masuk ke saldo toko', rp(u.terima), 'tebal'], ['Modal' + (v.q > 1 ? ' × ' + f(v.q) : ''), '- ' + rp(v.hm * v.q)]); if (v.km > 0) R.push(['Kemasan dan lainnya', '- ' + rp(v.km)]); R.push(['Untung bersih', rp(u.untung), 'tebal'], ['Harga jual impas', rp(Math.ceil(b2 / 100) * 100)]); if (ada) R.push(['Harga supaya untung ' + f(tg) + '%', rp(saran), 'tebal']);
+      var hr = [0.8, 0.9, 1, 1.1, 1.2, 1.35, 1.5].map(function (k) { return Math.round(v.hj * k / 500) * 500; }).filter(function (x, i, a) { return x > 0 && a.indexOf(x) === i; });
+      return { label: u.untung >= 0 ? 'Untung bersih per pesanan' : 'Rugi per pesanan', utama: rp(Math.abs(u.untung)), chip: [mg >= 10 ? 'ok' : mg >= 0 ? 'warn' : 'bad', f(mg, 1) + '%'], ket: 'Potongan marketplace ' + rp(u.potong) + ', atau ' + f(u.potong / t * 100, 1) + '% dari harga jual.', rinci: R, tabel: { judul: 'Kalau harganya diubah', kepala: ['Harga jual', 'Potongan', 'Untung bersih', 'Persen'], baris: hr.map(function (h) { var y = untung(v, h); return { sel: [rp(h), rp(y.potong), rp(y.untung), f(y.untung / (h * v.q) * 100, 1) + '%'], aktif: h === v.hj }; }), kanan: [1, 2, 3] }, catatan: 'Tarif berubah beberapa kali setahun dan bisa berbeda untuk Mall. Cocokkan dulu dengan rincian penghasilan di Seller Center tokomu, lalu ubah angkanya di atas.' };
+    }
+  });
+
+  function fraksi(h) { return h < 200 ? 1 : h < 500 ? 2 : h < 2000 ? 5 : h < 5000 ? 10 : 25; }
+  A.kalk('average-saham', {
+    isian: [
+      { n: 'h1', t: 'rp', l: 'Harga rata-rata sekarang', v: 1250 }, { n: 'l1', l: 'Jumlah lot sekarang', v: 40, s: 'lot' }, { n: 'h2', t: 'rp', l: 'Harga beli lagi', v: 980 }, { n: 'l2', l: 'Jumlah lot dibeli', v: 30, s: 'lot' },
+      { n: 'tg', t: 'rp', l: 'Target harga rata-rata (boleh kosong)', v: 1100, b: 'Untuk menghitung berapa lot yang perlu dibeli.' }, { n: 'fb', l: 'Biaya beli', v: 0.15, s: '%' }, { n: 'fj', l: 'Biaya jual', v: 0.25, s: '%', b: 'Sesuaikan dengan sekuritasmu. Biaya jual sudah memuat PPh 0,1%.' }
+    ],
+    hitung: function (v) {
+      if (!(v.h1 > 0 && v.l1 > 0 && v.h2 > 0 && v.l2 >= 0)) return { galat: 'Isi harga dan jumlah lotnya.' }; var n = v.l1 + v.l2, r = (v.h1 * v.l1 + v.h2 * v.l2) / n, md = (v.h1 * v.l1 + v.h2 * v.l2) * 100, bp = r * (1 + (v.fb || 0) / 100) / (1 - (v.fj || 0) / 100), q = fraksi(bp), bq = Math.ceil(bp / q - 1e-9) * q, R = [['Jumlah lot', f(n) + ' lot, ' + f(n * 100) + ' lembar'], ['Dana untuk beli lagi', rp(v.h2 * v.l2 * 100)], ['Total modal', rp(md)], ['Harga jual impas setelah biaya', rp(bq)], [v.h2 <= r ? 'Naik yang dibutuhkan dari harga beli lagi' : 'Untung di harga beli lagi', f(Math.abs(bq / v.h2 - 1) * 100, 1) + '%']], C = '';
+      if (v.tg > 0) { var lo = Math.min(v.h1, v.h2), hi = Math.max(v.h1, v.h2); if (v.tg <= lo || v.tg >= hi) C = 'Target ' + rp(v.tg) + ' tidak bisa dicapai dengan membeli di ' + rp(v.h2) + '. Hasilnya selalu di antara ' + rp(lo) + ' dan ' + rp(hi) + '. '; else { var x = Math.ceil(v.l1 * (v.h1 - v.tg) / (v.tg - v.h2) - 1e-9); R.push(['Lot supaya rata-rata jadi ' + rp(v.tg), f(x) + ' lot, dana ' + rp(x * 100 * v.h2), 'tebal']); } }
+      return { label: 'Harga rata-rata baru', utama: rp(r, 2), chip: [r < v.h1 ? 'ok' : 'info', (r < v.h1 ? 'Turun ' : 'Naik ') + f(Math.abs(r / v.h1 - 1) * 100, 1) + '%'], ket: 'Dari ' + rp(v.h1) + ' menjadi ' + rp(r, 2) + '.', rinci: R, tabel: { judul: 'Kalau membeli jumlah lain di ' + rp(v.h2), kepala: ['Lot dibeli', 'Rata-rata', 'Dana'], baris: [0.25, 0.5, 1, 1.5, 2, 3].map(function (k) { return Math.max(1, Math.round(v.l1 * k)); }).filter(function (x, i, a) { return a.indexOf(x) === i; }).map(function (x) { return [f(x) + ' lot', rp((v.h1 * v.l1 + v.h2 * x) / (v.l1 + x), 2), rp(x * 100 * v.h2)]; }), kanan: [1, 2] }, catatan: C + 'Average down menambah uang di saham yang sedang turun. Kalkulator ini hanya menghitung, bukan saran membeli atau menjual.' };
+    }
+  });
+
+  A.kalk('kalkulator-bep', {
+    isian: [
+      { n: 't', t: 'rp', l: 'Biaya tetap per bulan', v: 4500000, b: 'Sewa, gaji, listrik, cicilan. Tetap keluar walau tidak ada pembeli.' }, { n: 'h', t: 'rp', l: 'Harga jual per porsi atau per barang', v: 18000 }, { n: 'b', t: 'rp', l: 'Biaya per porsi atau per barang', v: 9500, b: 'Bahan, kemasan, dan komisi penjualan.' }, { n: 'h2', l: 'Hari buka per bulan', v: 26, s: 'hari' }, { n: 'u', t: 'rp', l: 'Target untung per bulan (boleh kosong)', v: 5000000 }, { n: 'm', t: 'rp', l: 'Modal awal (boleh kosong)', v: 15000000, b: 'Untuk menghitung kapan modalnya kembali.' }
+    ],
+    hitung: function (v) {
+      if (!(v.t >= 0 && v.h > 0 && v.b >= 0)) return { galat: 'Isi biaya tetap, harga jual, dan biaya per barang.' }; var k = v.h - v.b; if (k <= 0) return { galat: 'Harga jual harus lebih tinggi daripada biaya per barang. Kalau tidak, makin banyak terjual makin rugi.' }; var n = Math.ceil(v.t / k - 1e-9), hr = v.h2 > 0 ? v.h2 : 26, R = [['Untung kotor per barang', rp(k) + ' (' + f(k / v.h * 100, 1) + '%)'], ['Omzet saat impas', rp(n * v.h)], ['Per hari', f(Math.ceil(n / hr)) + ' barang']], y = v.u > 0 ? Math.ceil((v.t + v.u) / k - 1e-9) : 0; if (y) R.push(['Supaya untung ' + rp(v.u), f(y) + ' barang per bulan, ' + f(Math.ceil(y / hr)) + ' per hari', 'tebal'], ['Omzet targetnya', rp(y * v.h)]); if (v.m > 0 && v.u > 0) R.push(['Modal awal kembali', f(Math.ceil(v.m / v.u)) + ' bulan kalau target tercapai']);
+      var q = [0.5, 0.75, 1, 1.25, 1.5, 2, 3].map(function (z) { return Math.max(1, Math.round(n * z)); }).filter(function (x, i, a) { return a.indexOf(x) === i; });
+      return { label: 'Titik impas (BEP)', utama: f(n) + ' barang per bulan', ket: 'Sampai jumlah itu, uang masuk pas menutup semua biaya.', rinci: R, langkah: ['Untung kotor per barang = ' + rp(v.h) + ' - ' + rp(v.b) + ' = ' + rp(k), 'BEP = biaya tetap ÷ untung kotor per barang = ' + rp(v.t) + ' ÷ ' + rp(k) + ' = ' + f(v.t / k, 1), 'Dibulatkan ke atas menjadi ' + f(n) + ' barang'], tabel: { judul: 'Untung atau rugi menurut penjualan', kepala: ['Terjual per bulan', 'Omzet', 'Untung atau rugi'], baris: q.map(function (x) { return { sel: [f(x), rp(x * v.h), rp(x * k - v.t)], aktif: x === n }; }), kanan: [1, 2] } };
+    }
+  });
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -19,6 +19,7 @@
       var v = attrs[k];
       if (v == null || v === false) return;
       if (k === 'text') el.textContent = v;
+      else if (k === 'html') el.innerHTML = v;
       else if (k === 'class') el.className = v;
       else if (k.slice(0, 2) === 'on' && typeof v === 'function') el.addEventListener(k.slice(2), v);
       else el.setAttribute(k, v === true ? '' : v);
@@ -65,13 +66,16 @@
 
   // ---------- umpan balik ----------
   var toastT;
-  A.toast = function (text) {
+  // o: { teks: 'Batalkan', aksi: fungsi } menambahkan tombol di dalam pesannya
+  A.toast = function (text, o) {
     var t = A.$('.toast');
     if (!t) return;
     t.textContent = text;
+    if (o && o.aksi) t.appendChild(A.h('button', { type: 'button', text: o.teks || 'Batalkan', onclick: function () { t.classList.remove('show', 'aksi'); o.aksi(); } }));
+    t.classList.toggle('aksi', !!(o && o.aksi));
     t.classList.add('show');
     clearTimeout(toastT);
-    toastT = setTimeout(function () { t.classList.remove('show'); }, 2400);
+    toastT = setTimeout(function () { t.classList.remove('show', 'aksi'); }, o && o.aksi ? 6500 : 2400);
   };
   A.msg = function (el, text, kind) {
     if (!el) return;
