@@ -6,6 +6,8 @@
    tautan bertanda data-stat (masing-masing sekali per kunjungan halaman). Isi file, isian formulir, dan hasil
    hitungan TIDAK PERNAH dikirim. Dasbor: https://<KODE>.goatcounter.com
 
+   Berkas ini juga memuat /aset/pantau.js: tombol suka, kolom komentar, dan catatan pesan error teknis.
+
    Pemilik situs: buka halaman mana pun dengan akhiran #toggle-goatcounter (contoh:
    https://urusanku.id/alatku/#toggle-goatcounter) agar kunjungan dari browser itu
    tidak ikut dihitung. Buka lagi alamat yang sama untuk menghitungnya kembali. */
@@ -17,6 +19,26 @@
   w.__rStatJalan = true;
   if (!KODE || location.hostname !== 'urusanku.id') return;
   var TUJUAN = 'https://' + KODE + '.goatcounter.com/count';
+
+  // ---- error teknis ditampung dulu, dikirim oleh pantau.js; tombol suka dan komentar dimuat setelah halaman siap ----
+  w.__rGalat = w.__rGalat || [];
+  w.addEventListener('error', function (e) {
+    if (!e.message || e.filename && e.filename.indexOf(location.origin) !== 0) return;
+    w.__rGalat.push({ m: e.message.replace(/^Uncaught (Error: )?/, ''), l: (e.filename || '').replace(location.origin, '').split('?')[0] + ':' + e.lineno + ':' + e.colno });
+  });
+  w.addEventListener('unhandledrejection', function (e) {
+    var r = e.reason;
+    if (!(r instanceof Error)) return;
+    var b = String(r.stack || '').split('\n').filter(function (x) { return x.indexOf(location.origin) >= 0; })[0] || '';
+    if (b) w.__rGalat.push({ m: r.name + ': ' + r.message, l: b.replace(/^\s*at\s+/, '').replace(location.origin, '').replace(/\?v=\w+/g, '') });
+  });
+  function muatPantau() {
+    var s = d.createElement('script');
+    s.src = '/aset/pantau.js?v=1'; s.async = true;
+    (d.head || d.documentElement).appendChild(s);
+  }
+  if (d.readyState === 'complete') setTimeout(muatPantau, 200);
+  else w.addEventListener('load', function () { setTimeout(muatPantau, 200); });
 
   function lewati() { try { return localStorage.getItem('skipgc') === 't'; } catch (e) { return false; } }
   function alih() {
