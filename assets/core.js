@@ -268,7 +268,7 @@
         var s = document.createElement('script');
         s.src = A.url(d[0]);
         s.async = true;
-        s.onload = function () { window[d[1]] ? res(window[d[1]]) : rej(new Error('Pustaka ' + name + ' tidak termuat.')); };
+        s.onload = function () { if (name === 'jszip' && window.JSZip && window.JSZip.defaults) window.JSZip.defaults.createFolders = false; window[d[1]] ? res(window[d[1]]) : rej(new Error('Pustaka ' + name + ' tidak termuat.')); };
         s.onerror = function () { rej(A.userError('Gagal memuat komponen alat. Periksa koneksi internet, lalu muat ulang halaman.')); };
         document.head.appendChild(s);
       });
@@ -514,7 +514,7 @@
     if (toggle) toggle.addEventListener('click', function () { setNav(!body.classList.contains('nav-open')); });
     A.$$('[data-close-nav]').forEach(function (el) { el.addEventListener('click', function () { setNav(false); }); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setNav(false); });
-    A.$$('.rail a').forEach(function (a) { a.addEventListener('click', function () { setNav(false); }); });
+    var relN = A.$('.rail'); if (relN) relN.addEventListener('click', function (e) { if (e.target.closest('a')) setNav(false); });
 
     // pencarian: mesinnya (cari.js) dimuat saat kotak cari pertama kali dipakai
     var mesinCari = null;
@@ -525,15 +525,23 @@
     }
     var rc = A.$('#rail-cari');
     if (rc) {
-      var grup = A.$$('.rail-grup'), semula = grup.map(function (g) { return g.open; }), kosongR = A.$('.rail-kosong'), tautR = A.$$('.rail-grup a'), cariR = null, atasR = null;
+      var grup = A.$$('.rail-grup'), semula = grup.map(function (g) { return g.open; }), kosongR = A.$('.rail-kosong'), tautR = [], cariR = null, atasR = null, isiNav = null, mencari = false;
+      // daftar lengkap (nav.js) baru diambil saat menunya dipakai, supaya halamannya ringan
+      var muatNav = function () {
+        if (!isiNav) isiNav = new Promise(function (res, rej) { var s = document.createElement('script'); s.src = relN.dataset.nav; s.onload = res; s.onerror = function () { isiNav = null; rej(new Error('nav')); }; document.head.appendChild(s); }).then(function () {
+          grup.forEach(function (g) { var kini = {}; A.$$('a', g).forEach(function (a) { if (a.hasAttribute('data-semua')) a.remove(); else kini[a.getAttribute('href')] = a; }); (window.AlatkuNav[g.dataset.kat] || []).forEach(function (t) { var u = t[0] + '.html', a = kini[u]; if (!a) { a = A.h('a', { href: u, text: t[1] }); g.appendChild(a); } a.dataset.k = t[2]; }); }); tautR = A.$$('.rail-grup a');
+        });
+        return isiNav;
+      };
+      grup.forEach(function (g, i) { g.addEventListener('toggle', function () { if (!mencari) semula[i] = g.open; if (g.open && !tautR.length) muatNav().catch(function () {}); }); }); ['pointerenter', 'focusin', 'touchstart'].forEach(function (n) { relN.addEventListener(n, function () { muatNav().catch(function () {}); }, { once: true, passive: true }); });
       var cariRel = function () {
-        denganMesin(function (buat) {
-          cariR = cariR || buat(tautR.map(function (a) { return { nama: a.textContent, kata: (a.dataset.k || '') + ' ' + a.getAttribute('href').replace(/\.html$/, '') }; }));
+        muatNav().catch(function () {}).then(function () { denganMesin(function (buat) {
+          mencari = true; cariR = cariR || buat(tautR.map(function (a) { return { nama: a.textContent, kata: (a.dataset.k || '') + ' ' + a.getAttribute('href').replace(/\.html$/, '') }; }));
           var isi = rc.value.trim(), h = isi ? cariR(isi) : null, kena = {}; atasR = h && h[0] ? tautR[h[0].i] : null; if (h) h.forEach(function (x) { kena[x.i] = 1; });
           tautR.forEach(function (a, i) { a.hidden = !!h && !kena[i]; });
           grup.forEach(function (g, i) { var ada = !h || A.$$('a', g).some(function (a) { return !a.hidden; }); g.hidden = !ada; g.open = h ? ada : semula[i]; });
-          if (kosongR) kosongR.hidden = !h || h.length > 0;
-        });
+          if (kosongR) kosongR.hidden = !h || h.length > 0; setTimeout(function () { mencari = false; }, 60);
+        }); });
       };
       rc.addEventListener('input', cariRel); rc.addEventListener('focus', function () { denganMesin(function () {}); }, { once: true });
       rc.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (atasR && rc.value.trim()) location.href = atasR.href; } });

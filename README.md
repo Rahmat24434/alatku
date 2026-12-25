@@ -1,6 +1,6 @@
 # Alatku
 
-340 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+365 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -25,6 +25,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [PDF ke PowerPoint](https://urusanku.id/alatku/pdf-ke-ppt.html): Setiap halaman jadi slide yang tulisannya bisa diedit.
 - [Kunci PDF dengan Sandi](https://urusanku.id/alatku/kunci-pdf.html): Pasang kata sandi supaya hanya penerima yang bisa membuka.
 - [Buka Kunci PDF](https://urusanku.id/alatku/buka-kunci-pdf.html): Hilangkan kata sandi PDF milikmu.
+- [OCR PDF](https://urusanku.id/alatku/ocr-pdf.html): PDF hasil scan jadi bisa dicari dan disalin.
 - [Hapus Halaman PDF](https://urusanku.id/alatku/hapus-halaman-pdf.html): Buang halaman kosong atau yang tidak perlu.
 - [Putar PDF](https://urusanku.id/alatku/putar-pdf.html): Luruskan halaman PDF yang miring atau terbalik.
 - [Putar & Hapus Halaman PDF](https://urusanku.id/alatku/atur-halaman-pdf.html): Putar, hapus, dan urutkan ulang halaman PDF.
@@ -32,6 +33,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Watermark PDF](https://urusanku.id/alatku/watermark-pdf.html): Beri tanda seperti RAHASIA atau SALINAN di setiap halaman.
 - [PDF ke Teks](https://urusanku.id/alatku/pdf-ke-teks.html): Ambil semua tulisan PDF, termasuk hasil scan.
 - [Potong Tepi PDF](https://urusanku.id/alatku/potong-pdf.html): Buang tepi putih atau ambil sebagian halaman.
+- [Ubah Ukuran Kertas PDF](https://urusanku.id/alatku/ubah-ukuran-pdf.html): A4 ke F4, Letter ke A4, dan lainnya.
+- [Ambil Gambar dari PDF](https://urusanku.id/alatku/ambil-gambar-pdf.html): Semua foto di dalam PDF, mutu aslinya.
+- [Sensor PDF](https://urusanku.id/alatku/sensor-pdf.html): Tutup NIK, nomor HP, dan nama secara permanen.
 - [Beberapa Halaman per Lembar](https://urusanku.id/alatku/halaman-per-lembar.html): Cetak 2, 4, 6, atau 9 halaman di satu kertas.
 - [PDF Jadi Buku Kecil](https://urusanku.id/alatku/buku-kecil-pdf.html): Atur urutan halaman untuk dicetak bolak-balik lalu dilipat.
 - [PDF Hitam Putih](https://urusanku.id/alatku/pdf-hitam-putih.html): Hemat tinta warna, scan jadi lebih bersih.
@@ -39,8 +43,21 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Dokumen & Arsip**
 
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
+- [JPG ke Word](https://urusanku.id/alatku/jpg-ke-word.html): Foto atau scan jadi Word, susunannya ikut.
+- [Word ke JPG](https://urusanku.id/alatku/word-ke-jpg.html): Tiap halaman Word jadi gambar JPG atau PNG.
+- [Nomor Halaman Word](https://urusanku.id/alatku/nomor-halaman-word.html): Romawi di depan, angka mulai BAB I, otomatis.
+- [Daftar Isi Otomatis](https://urusanku.id/alatku/daftar-isi-word.html): Daftar isi, gambar, dan tabel dari judul di Word.
+- [Gabung Word](https://urusanku.id/alatku/gabung-word.html): Beberapa DOCX jadi satu, susunannya tetap.
 - [Foto Tabel ke Excel](https://urusanku.id/alatku/foto-ke-excel.html): Tabel di foto atau scan jadi file XLSX yang bisa dihitung.
+- [Excel ke Word](https://urusanku.id/alatku/excel-ke-word.html): Tabel Excel pindah ke Word, tetap bisa diedit.
+- [Word ke Excel](https://urusanku.id/alatku/word-ke-excel.html): Tabel di Word jadi baris dan kolom Excel.
+- [Cetak KTP Ukuran Asli](https://urusanku.id/alatku/cetak-ktp.html): Foto KTP jadi fotokopi yang ukurannya pas.
+- [Label Undangan](https://urusanku.id/alatku/label-undangan.html): Nomor 103, 121, dan lainnya, pas di stikernya.
 - [Gabung File Excel](https://urusanku.id/alatku/gabung-excel.html): Satukan banyak file Excel jadi satu tabel.
+- [Word ke PPT](https://urusanku.id/alatku/word-ke-ppt.html): Judul jadi slide, isinya jadi poin.
+- [PPT ke Word](https://urusanku.id/alatku/ppt-ke-word.html): Slide jadi dokumen Word yang bisa diedit.
+- [Excel ke JPG](https://urusanku.id/alatku/excel-ke-jpg.html): Tabel Excel jadi gambar yang utuh.
+- [PPT ke JPG](https://urusanku.id/alatku/ppt-ke-jpg.html): Setiap slide PowerPoint jadi gambar.
 - [Excel ke Kontak HP (VCF)](https://urusanku.id/alatku/excel-ke-vcf.html): Simpan ratusan nomor ke kontak HP sekaligus.
 - [Kontak HP ke Excel (VCF)](https://urusanku.id/alatku/vcf-ke-excel.html): Daftar kontak HP jadi tabel Excel yang rapi.
 - [Kompres Word, Excel & PowerPoint](https://urusanku.id/alatku/kompres-dokumen.html): Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.
@@ -95,6 +112,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 223 template.
+- [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
 - [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 223 template.
 - [Buat Presentasi](https://urusanku.id/alatku/buat-presentasi.html): Slide untuk kantor, sekolah, sidang skripsi, dan proposal usaha.
@@ -183,18 +201,25 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Teks & Tulisan**
 
+- [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
+- [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
+- [Kumpulan Ucapan](https://urusanku.id/alatku/kumpulan-ucapan.html): Wisuda, kelahiran, terima kasih, maaf, dan semangat.
+- [Ucapan Ulang Tahun](https://urusanku.id/alatku/ucapan-ulang-tahun.html): Untuk teman, pacar, orang tua, anak, dan atasan.
+- [Nama FF & ML Keren](https://urusanku.id/alatku/nama-ff-keren.html): Buat nama game keren dengan simbol dan huruf unik.
+- [Simbol Copy Paste](https://urusanku.id/alatku/simbol-copy-paste.html): Centang, panah, bintang, hati, matematika, dan kaomoji.
+- [Link WA & Chat Tanpa Simpan Nomor](https://urusanku.id/alatku/link-wa.html): Buat link wa.me dengan pesan otomatis dan QR.
+- [Resolusi 2027](https://urusanku.id/alatku/resolusi-tahun-baru.html): Contoh resolusi, lalu jadikan gambar atau lembar centang.
+- [Ucapan Pernikahan](https://urusanku.id/alatku/ucapan-pernikahan.html): Selamat menikah untuk sahabat, rekan, dan atasan.
+- [Ucapan Duka Cita](https://urusanku.id/alatku/ucapan-duka-cita.html): Belasungkawa yang sopan untuk semua agama.
+- [Ucapan Idul Fitri 1448 H](https://urusanku.id/alatku/ucapan-idul-fitri.html): Selamat Lebaran 2027, resmi, akrab, dan lucu.
+- [Nulis Online](https://urusanku.id/alatku/nulis-online.html): Ubah ketikan jadi tulisan tangan di kertas bergaris.
+- [Pembuat Daftar Pustaka](https://urusanku.id/alatku/daftar-pustaka.html): Format APA, Harvard, MLA, Chicago, dan IEEE.
 - [Hitung Kata](https://urusanku.id/alatku/hitung-kata.html): Jumlah kata, karakter, kalimat, dan waktu baca.
 - [Ubah Huruf & Rapikan Teks](https://urusanku.id/alatku/alat-teks.html): Huruf besar/kecil, hapus spasi ganda, urutkan baris.
 - [Terbilang Rupiah](https://urusanku.id/alatku/terbilang.html): Ubah angka jadi kata untuk kuitansi dan surat.
-- [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
-- [Nama FF & ML Keren](https://urusanku.id/alatku/nama-ff-keren.html): Buat nama game keren dengan simbol dan huruf unik.
-- [Simbol Copy Paste](https://urusanku.id/alatku/simbol-copy-paste.html): Centang, panah, bintang, hati, matematika, dan kaomoji.
 - [Huruf Kosong](https://urusanku.id/alatku/huruf-kosong.html): Karakter tak terlihat untuk nama atau pesan kosong.
 - [Tulisan Terbalik](https://urusanku.id/alatku/tulisan-terbalik.html): Balik huruf, kata, atau tulisan atas bawah.
-- [Link WA & Chat Tanpa Simpan Nomor](https://urusanku.id/alatku/link-wa.html): Buat link wa.me dengan pesan otomatis dan QR.
 - [Ubah 08 Jadi 62](https://urusanku.id/alatku/ubah-08-jadi-62.html): Rapikan daftar nomor HP, buang yang ganda, simpan ke kontak.
-- [Nulis Online](https://urusanku.id/alatku/nulis-online.html): Ubah ketikan jadi tulisan tangan di kertas bergaris.
-- [Pembuat Daftar Pustaka](https://urusanku.id/alatku/daftar-pustaka.html): Format APA, Harvard, MLA, Chicago, dan IEEE.
 - [Bandingkan Dua Teks](https://urusanku.id/alatku/bandingkan-teks.html): Lihat kata yang berubah antara dua versi tulisan.
 - [Lorem Ipsum & Teks Contoh](https://urusanku.id/alatku/lorem-ipsum.html): Teks pengisi Latin atau bahasa Indonesia.
 - [Aksara Jawa](https://urusanku.id/alatku/aksara-jawa.html): Tulisan Latin ke aksara Jawa dan sebaliknya.

@@ -8,12 +8,14 @@ import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { LAMA } from './lama-alat.mjs';
+import { UCAPAN } from './ucapan.mjs';
 
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(SRC, '..');
 const DASAR = 'https://urusanku.id/alatku/';
 const LUCIDE = process.env.LUCIDE || '/home/claude/alat-libs/node_modules/lucide-static';
 const hariIni = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+fs.writeFileSync(path.join(ROOT, 'assets/ucapan-teks.js'), '/* Contoh ucapan untuk web ucapan, dibuat build.mjs dari _src/ucapan.mjs. */\nwindow.AlatkuUcapan=' + JSON.stringify(UCAPAN) + ';\n');
 const e = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const baca = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const v = (f) => crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets', f))).digest('hex').slice(0, 8);
@@ -53,10 +55,11 @@ for (const f of fs.readdirSync(path.join(SRC, 'alat')).filter((f) => f.endsWith(
 }
 // urutan di dalam kategori: yang paling sering dicari lebih dulu, sisanya mengikuti urutan berkas
 const URUT = {
-  pdf: 'kompres-pdf gabung-pdf pdf-ke-word word-ke-pdf jpg-ke-pdf pdf-ke-jpg edit-pdf tanda-tangan-pdf pisah-pdf pdf-ke-excel excel-ke-pdf kompres-pdf-200kb scan-ke-pdf ppt-ke-pdf pdf-ke-ppt kunci-pdf buka-kunci-pdf hapus-halaman-pdf putar-pdf atur-halaman-pdf nomor-halaman-pdf watermark-pdf pdf-ke-teks potong-pdf halaman-per-lembar',
-  doc: 'gambar-ke-teks foto-ke-excel gabung-excel excel-ke-vcf vcf-ke-excel kompres-dokumen',
+  pdf: 'kompres-pdf gabung-pdf pdf-ke-word word-ke-pdf jpg-ke-pdf pdf-ke-jpg edit-pdf tanda-tangan-pdf pisah-pdf pdf-ke-excel excel-ke-pdf kompres-pdf-200kb scan-ke-pdf ppt-ke-pdf pdf-ke-ppt kunci-pdf buka-kunci-pdf ocr-pdf hapus-halaman-pdf putar-pdf atur-halaman-pdf nomor-halaman-pdf watermark-pdf pdf-ke-teks potong-pdf ubah-ukuran-pdf ambil-gambar-pdf sensor-pdf halaman-per-lembar',
+  doc: 'gambar-ke-teks jpg-ke-word word-ke-jpg nomor-halaman-word daftar-isi-word gabung-word foto-ke-excel excel-ke-word word-ke-excel cetak-ktp label-undangan template-excel rumus-excel gabung-excel buat-soal word-ke-ppt ppt-ke-word excel-ke-jpg ppt-ke-jpg excel-ke-vcf vcf-ke-excel kompres-dokumen',
+  txt: 'huruf-aesthetic ucapan-tahun-baru kumpulan-ucapan ucapan-ulang-tahun nama-ff-keren simbol-copy-paste link-wa resolusi-tahun-baru nama-bayi ucapan-pernikahan ucapan-duka-cita ucapan-idul-fitri nulis-online daftar-pustaka',
   img: 'hapus-background hapus-objek gambar-ke-svg kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar svg-ke-png svg-ke-pdf foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
-  kon: 'edit-video desainku template-video desain-gambar buat-presentasi edit-ppt video-tahun-baru jedag-jedug gabung-video foto-jadi-video video-ulang-tahun undangan-video video-promosi video-ucapan intro-video efek-video efek-foto tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara teks-di-video crop-video pecah-video kolase-video watermark-video mp3-ke-mp4 green-screen-video buat-stiker buat-carousel buat-infografis papan-tulis mockup-desain template-dokumen buat-planner thumbnail-youtube buat-quotes buat-poster kartu-ucapan buat-undangan buat-sertifikat daftar-menu template-story buat-logo kartu-nama buat-spanduk potong-feed susun-feed ukuran-konten hashtag buat-caption buat-bio ide-konten teleprompter balik-video gif-ke-mp4 hapus-noise-suara monetisasi-youtube penghasilan-youtube engagement-rate',
+  kon: 'edit-video desainku kartu-ucapan-online template-video desain-gambar buat-presentasi edit-ppt video-tahun-baru jedag-jedug gabung-video foto-jadi-video video-ulang-tahun undangan-video video-promosi video-ucapan intro-video efek-video efek-foto tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara teks-di-video crop-video pecah-video kolase-video watermark-video mp3-ke-mp4 green-screen-video buat-stiker buat-carousel buat-infografis papan-tulis mockup-desain template-dokumen buat-planner thumbnail-youtube buat-quotes buat-poster kartu-ucapan buat-undangan buat-sertifikat daftar-menu template-story buat-logo kartu-nama buat-spanduk potong-feed susun-feed ukuran-konten hashtag buat-caption buat-bio ide-konten teleprompter balik-video gif-ke-mp4 hapus-noise-suara monetisasi-youtube penghasilan-youtube engagement-rate',
   av: 'kompres-video potong-video video-ke-mp3 potong-mp3 gabung-mp3 konversi-mp3 konversi-video-mp4 video-ke-gif hapus-suara-video hapus-vokal transkrip-audio kompres-mp3 rekam-suara rekam-layar suara-ke-teks teks-ke-suara',
   hit: 'kalkulator-ilmiah hitung-umur kalkulator-persen kalkulator-diskon kurs-dollar selisih-tanggal kalkulator-jam split-bill kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hitung-selamatan status-gizi-anak hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual hpp-makanan biaya-admin-marketplace kalkulator-emas tabel-periodik kalkulator-turunan kalkulator-integral grafik-fungsi rumus-slovin uji-validitas tabel-statistik kebutuhan-pk-ac biaya-listrik-alat kalkulator-bensin',
 };
@@ -87,18 +90,20 @@ function ikon(t) {
 const ubin = (t, kelas = '') => `<span class="ticon cat-${t.cat}${kelas}">${ikon(t)}</span>`;
 const url = (t) => t.id + '.html';
 
+fs.writeFileSync(path.join(ROOT, 'assets/nav.js'), '/* Daftar alat untuk menu samping, dibuat build.mjs. */\nwindow.AlatkuNav=' + JSON.stringify(Object.fromEntries(KATEGORI.map(([id]) => [id, ALAT.filter((t) => t.cat === id && !t.sembunyi).map((t) => [t.id, t.name, t.kata || ''])]))) + ';\n');
 // ---------- kerangka ----------
 const RUMAH = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg>';
 function rel(aktif) {
   const kat = aktif && aktif.cat;
-  return `<nav class="rail" id="rail" aria-label="Semua alat">
+  return `<nav class="rail" id="rail" aria-label="Semua alat" data-nav="assets/nav.js?v=${v('nav.js')}">
   <div class="rail-head"><b>Semua alat</b><button type="button" class="rail-close" data-close-nav aria-label="Tutup daftar alat">×</button></div>
   <div class="rail-cari"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="rail-cari" data-cari="assets/cari.js?v=${v('cari.js')}" placeholder="Cari alat" aria-label="Cari alat" autocomplete="off"></div>
   <a class="navlink navhome" href="./"${aktif ? '' : ' aria-current="page"'}><span class="ticon cat-home">${RUMAH}</span><span>Beranda</span></a>
 ${KATEGORI.map(([id, nama]) => {
     const ts = ALAT.filter((t) => t.cat === id && !t.sembunyi);
     if (!ts.length) return '';
-    return `  <details class="rail-grup cat-g-${id}"${id === kat ? ' open' : ''}><summary>${e(nama)}<small>${ts.length}</small></summary>${ts.map((t) => `<a href="${url(t)}"${aktif && t.id === aktif.id ? ' aria-current="page"' : ''}${t.kata ? ` data-k="${e(t.kata)}"` : ''}>${e(t.name)}</a>`).join('')}</details>`;
+    // hanya kelompok alat yang sedang dibuka ditulis lengkap; kelompok lain diisi core.js dari nav.js saat dibuka atau dicari
+    return `  <details class="rail-grup cat-g-${id}" data-kat="${id}"${id === kat ? ' open' : ''}><summary>${e(nama)}<small>${ts.length}</small></summary>${id === kat ? ts.map((t) => `<a href="${url(t)}"${t.id === aktif.id ? ' aria-current="page"' : ''}>${e(t.name)}</a>`).join('') : `<a href="./#${id}" data-semua>Semua alat ${e(nama)}</a>`}</details>`;
   }).filter(Boolean).join('\n')}
   <p class="rail-kosong" hidden>Tidak ada alat yang cocok.</p>
 </nav>`;
@@ -236,7 +241,7 @@ for (const [id, a] of Object.entries(APL)) {
 // ---------- beranda ----------
 const tampak = ALAT.filter((t) => !t.sembunyi);
 const adaAv = tampak.some((t) => t.cat === 'av'), adaWord = tampak.some((t) => t.id === 'word-ke-pdf');
-const POPULER = ['word-ke-pdf', 'kompres-pdf', 'edit-video', 'desainku', 'buat-presentasi', 'edit-ppt', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'hapus-objek', 'buat-stiker', 'buat-caption', 'kompres-video', 'pecah-video', 'roda-undian'].filter((id) => tampak.some((t) => t.id === id));
+const POPULER = ['word-ke-pdf', 'kompres-pdf', 'kartu-ucapan-online', 'edit-video', 'desainku', 'jpg-ke-word', 'buat-presentasi', 'edit-ppt', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'hapus-objek', 'buat-stiker', 'buat-caption', 'kompres-video', 'pecah-video', 'roda-undian'].filter((id) => tampak.some((t) => t.id === id));
 const kartu = (t) => `<a class="tool-card" href="${url(t)}" data-search="${e([t.name, t.short, t.kata || '', t.id.replace(/-/g, ' ')].join(' ').toLowerCase())}">
   ${ubin(t)}<span class="tc-text"><b>${e(t.name)}</b><span>${e(t.short)}</span></span>
 </a>`;
@@ -263,6 +268,32 @@ ${LUAR}
 </div>`;
 tulis('index.html', halaman({ judul: `Alatku: ${tampak.length} Alat Online Gratis untuk PDF, Foto, ${adaAv ? 'Video, ' : ''}dan Hitungan`, desc: `${tampak.length} alat online gratis berbahasa Indonesia: kompres PDF, ${adaWord ? 'Word ke PDF' : 'edit PDF'}, hapus background, ${adaAv ? 'edit video, desain gambar' : 'scan dokumen'}, kurs dolar, spin undian, dan banyak lagi. Tanpa daftar.`, kanonik: DASAR, isi: beranda, aktif: null,
   ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Alatku', url: DASAR, inLanguage: 'id', creator: { '@type': 'Person', name: 'Rahmat Ridhatullah' } }, { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: tampak.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: DASAR + url(t) })) }] }));
+
+// ---------- halaman yang dibuka penerima web ucapan (isinya di belakang tanda #) ----------
+tulis('untukmu.html', `<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ada ucapan untukmu</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Ada ucapan untukmu">
+<meta property="og:description" content="Ketuk untuk membukanya. Nyalakan suaranya, ya.">
+<meta property="og:image" content="${DASAR}assets/og-ucapan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#171048">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>html,body{margin:0;height:100%;background:#171048;overscroll-behavior:none}#p{position:fixed;inset:0}.kosong{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;color:#fff;font:18px/1.5 system-ui,sans-serif}.kosong a{background:#ffd166;color:#2b1636;font-weight:700;text-decoration:none;padding:.7em 1.5em;border-radius:99px}</style>
+</head>
+<body>
+<div id="p"><noscript><div class="kosong"><p>Nyalakan JavaScript di browsermu untuk membuka ucapan ini.</p></div></noscript></div>
+<script src="assets/kejutan.js?v=${v('kejutan.js')}"></script>
+<script>(function(){var p=document.getElementById('p'),d=Kejutan.baca(location.hash);if(d){if(d.untuk)document.title='Untuk '+d.untuk;document.querySelector('meta[name=theme-color]').content=Kejutan.TEMA[d.tema].w[0];Kejutan.buka(p,d,{})}else{p.innerHTML='<div class="kosong"><p>Tautan ucapan ini tidak lengkap. Minta pengirimnya menyalin ulang, atau buat ucapanmu sendiri.</p><a href="kartu-ucapan-online.html">Buat ucapan</a></div>'}addEventListener('hashchange',function(){location.reload()});try{if(d&&location.hostname==='urusanku.id'&&localStorage.getItem('skipgc')!=='t')new Image().src='https://rahmat24434.goatcounter.com/count?p=%2Falatku%2Funtukmu.html&t=Ucapan%20dibuka&rnd='+Math.random().toString(36).slice(2)}catch(e){}})()</script>
+</body>
+</html>
+`);
 
 // ---------- halaman teks ----------
 const teks = fs.existsSync(path.join(SRC, 'teks.mjs')) ? (await import('./teks.mjs')).default : {};

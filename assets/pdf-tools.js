@@ -665,7 +665,7 @@
         }
       } finally { A.closePdf(doc); }
       if (chars < 3) {
-        A.msg(u.msg, 'PDF ini tidak memiliki teks yang bisa diambil. Kemungkinan isinya hasil scan atau foto (berupa gambar). Pilih "Tata letak sama" untuk memasukkannya ke Word sebagai gambar; pembacaan teks dari gambar (OCR) belum tersedia di sini.', 'warn');
+        A.msg(u.msg, 'PDF ini tidak memiliki teks yang bisa diambil. Kemungkinan isinya hasil scan atau foto (berupa gambar). Pakai alat JPG ke Word supaya tulisannya dibaca dan bisa diedit.', 'warn');
         return;
       }
       u.prog.set(1, 'Menyusun file Word…');
@@ -705,7 +705,7 @@
         notes.push('Paragraf, perataan, inden, tab, tabel (termasuk sel gabung dan warna sel), garis, logo, dan gambar ditempatkan seperti di PDF. Teks tetap bisa diedit.');
         if (res.font) notes.push('Huruf utama: ' + res.font + '. Jika huruf ini belum terpasang di komputer, Word memakai huruf pengganti sehingga letak baris bisa sedikit bergeser.');
       }
-      if (s2.scan) notes.push((s2.scan === s2.pages ? 'Semua halaman' : s2.scan + ' halaman') + ' berupa hasil scan/foto tanpa teks, jadi dimasukkan sebagai gambar utuh agar tampilannya tetap sama. Pembacaan teks dari gambar (OCR) belum tersedia di sini.');
+      if (s2.scan) notes.push((s2.scan === s2.pages ? 'Semua halaman' : s2.scan + ' halaman') + ' berupa hasil scan/foto tanpa teks, jadi dimasukkan sebagai gambar utuh agar tampilannya tetap sama. Kalau tulisannya mau diedit, pakai alat JPG ke Word.');
       if (s2.ocr) notes.push(s2.ocr + ' halaman hasil scan sudah memiliki lapisan teks (OCR); teks itu dijadikan teks Word yang bisa diedit, tanpa gambar scannya.');
       if (s2.rotated) notes.push(s2.rotated + ' halaman yang teksnya miring diputar agar teks tegak.');
       if (s2.failed) notes.push(s2.failed + ' halaman terlalu rumit untuk dianalisis, jadi dimasukkan sebagai gambar utuh.');
