@@ -62,6 +62,7 @@
     calibri: 'Calibri', carlito: 'Calibri', cambria: 'Cambria', caladea: 'Cambria', cambriamath: 'Cambria Math',
     bookmanoldstyle: 'Bookman Old Style', bookman: 'Bookman Old Style', urwbookman: 'Bookman Old Style', urwbookmanl: 'Bookman Old Style',
     texgyrebonum: 'Bookman Old Style', bookantiqua: 'Book Antiqua', palatinolinotype: 'Palatino Linotype', palatino: 'Palatino Linotype',
+    gelasio: 'Georgia', texgyreadventor: 'Century Gothic', texgyreschola: 'Century Schoolbook', texgyrechorus: 'Monotype Corsiva', arialnarrowalatku: 'Arial Narrow', dejavusanscondensed: 'Tahoma',
     texgyrepagella: 'Palatino Linotype', urwpalladio: 'Palatino Linotype', urwpalladiol: 'Palatino Linotype',
     centuryschoolbook: 'Century Schoolbook', centurygothic: 'Century Gothic', century: 'Century', garamond: 'Garamond', georgia: 'Georgia',
     tahoma: 'Tahoma', verdana: 'Verdana', segoeui: 'Segoe UI', trebuchetms: 'Trebuchet MS', comicsansms: 'Comic Sans MS', impact: 'Impact',

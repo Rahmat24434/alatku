@@ -1,6 +1,6 @@
 # Alatku
 
-206 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+211 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -11,14 +11,17 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kompres PDF](https://urusanku.id/alatku/kompres-pdf.html): Perkecil ukuran PDF, bisa sampai target seperti di bawah 1 MB.
 - [Gabung PDF](https://urusanku.id/alatku/gabung-pdf.html): Satukan beberapa file PDF jadi satu, urutannya bisa diatur.
 - [PDF ke Word](https://urusanku.id/alatku/pdf-ke-word.html): Ubah PDF jadi Word (.docx) yang bisa diedit, tata letak tetap.
+- [Word ke PDF](https://urusanku.id/alatku/word-ke-pdf.html): DOCX jadi PDF, tata letaknya tetap sama.
 - [JPG ke PDF](https://urusanku.id/alatku/jpg-ke-pdf.html): Ubah foto atau gambar jadi PDF ukuran A4 atau F4.
 - [PDF ke JPG](https://urusanku.id/alatku/pdf-ke-jpg.html): Ubah setiap halaman PDF jadi gambar JPG atau PNG.
 - [Edit PDF](https://urusanku.id/alatku/edit-pdf.html): Ganti tulisan, tambah teks, gambar, stabilo, dan coretan.
 - [Tanda Tangan PDF](https://urusanku.id/alatku/tanda-tangan-pdf.html): Coret, unggah, atau ketik tanda tangan lalu tempel.
 - [Pisah PDF](https://urusanku.id/alatku/pisah-pdf.html): Ambil halaman tertentu atau pecah PDF per halaman.
 - [PDF ke Excel](https://urusanku.id/alatku/pdf-ke-excel.html): Tabel di PDF jadi file XLSX yang bisa dihitung.
+- [Excel ke PDF](https://urusanku.id/alatku/excel-ke-pdf.html): XLSX jadi PDF, semua kolom muat di satu halaman.
 - [Kompres PDF 200 KB](https://urusanku.id/alatku/kompres-pdf-200kb.html): Target 200 KB untuk syarat unggah SSCASN dan beasiswa.
 - [Scan Dokumen ke PDF](https://urusanku.id/alatku/scan-ke-pdf.html): Foto kertas jadi PDF lurus, putih, dan bersih.
+- [PPT ke PDF](https://urusanku.id/alatku/ppt-ke-pdf.html): Slide PowerPoint jadi PDF, bisa beberapa slide per halaman.
 - [PDF ke PowerPoint](https://urusanku.id/alatku/pdf-ke-ppt.html): Setiap halaman jadi slide yang tulisannya bisa diedit.
 - [Kunci PDF dengan Sandi](https://urusanku.id/alatku/kunci-pdf.html): Pasang kata sandi supaya hanya penerima yang bisa membuka.
 - [Buka Kunci PDF](https://urusanku.id/alatku/buka-kunci-pdf.html): Hilangkan kata sandi PDF milikmu.
@@ -40,6 +43,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kompres Word, Excel & PowerPoint](https://urusanku.id/alatku/kompres-dokumen.html): Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.
 - [Buat & Buka ZIP](https://urusanku.id/alatku/arsip-zip.html): Satukan banyak file jadi ZIP, atau lihat dan ambil isi ZIP.
 - [Buat & Ekstrak 7z / RAR](https://urusanku.id/alatku/arsip-7z.html): Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.
+- [CSV ke Excel](https://urusanku.id/alatku/csv-ke-excel.html): CSV jadi XLSX rapi, nol di depan dan NIK tidak rusak.
+- [Excel ke CSV](https://urusanku.id/alatku/excel-ke-csv.html): Lembar Excel jadi CSV siap diimpor ke aplikasi.
 
 **Foto & Gambar**
 

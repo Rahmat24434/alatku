@@ -703,3 +703,11 @@ p.big-out,p.pw-out{margin:0}
 .tabel.edit td:focus{outline:2px solid var(--accent);background:var(--accent-soft)}
 .actions .berkas svg,.tbtns .berkas svg{width:18px;height:18px}
 .daftar-kode{padding-left:1.5em;overflow-wrap:anywhere}
+.pilih-lembar{display:flex;flex-wrap:wrap;gap:8px 18px;max-height:190px;overflow:auto}
+.cek-baris{display:flex;flex-wrap:wrap;gap:8px 20px}
+.catatan{margin:0;padding:10px 14px 10px 30px;border-radius:10px;background:var(--surface-2);font-size:14px;line-height:1.5;color:var(--muted)}
+.catatan li+li{margin-top:4px}
+.pra-pdf{max-height:76vh;overflow:auto;padding:12px;display:flex;flex-direction:column;align-items:center;gap:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
+.pra-pdf .lembar{position:relative;width:100%;max-width:900px;flex:none;background:#fff;box-shadow:0 1px 5px rgba(10,20,50,.2)}
+.pra-pdf .lembar canvas{display:block;width:100%;height:auto}
+.pra-pdf .no{position:absolute;right:8px;bottom:8px;padding:2px 8px;border-radius:999px;background:rgba(15,23,42,.72);color:#fff;font-size:12px;font-variant-numeric:tabular-nums}
