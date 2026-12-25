@@ -1,6 +1,6 @@
 # Alatku
 
-230 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+254 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -83,6 +83,33 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
 - [Favicon & ICO](https://urusanku.id/alatku/gambar-ke-ico.html): Ubah logo jadi ikon situs dan ikon Windows.
 - [Ukuran Foto 2R, 3R, 4R](https://urusanku.id/alatku/ukuran-foto.html): Tabel ukuran cetak foto dalam cm, inci, dan piksel.
+
+**Konten & Medsos**
+
+- [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
+- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 91 templat.
+- [Gabung Video](https://urusanku.id/alatku/gabung-video.html): Satukan beberapa video dan foto jadi satu file.
+- [Foto Jadi Video](https://urusanku.id/alatku/foto-jadi-video.html): Kumpulan foto jadi video dengan musik, termasuk gaya jedag jedug.
+- [Tambah Musik ke Video](https://urusanku.id/alatku/tambah-musik-video.html): Pasang lagu atau ganti suara video tanpa menurunkan kualitas.
+- [Ubah Ukuran Video](https://urusanku.id/alatku/ubah-ukuran-video.html): Jadikan 9:16, 1:1, 4:5, atau 16:9 untuk tiap media sosial.
+- [Percepat & Perlambat Video](https://urusanku.id/alatku/kecepatan-video.html): Slow motion atau timelapse, nada suaranya tetap wajar.
+- [Subtitle Video](https://urusanku.id/alatku/subtitle-video.html): Buat teks berjalan otomatis, dari naskah, atau dari file SRT.
+- [Efek Suara Gratis](https://urusanku.id/alatku/efek-suara.html): 83 bunyi untuk video: whoosh, boom, ba dum tss, tepuk tangan.
+- [Pembuat Musik Latar](https://urusanku.id/alatku/musik-latar.html): Musik baru sekali klik, panjangnya bisa diatur, bebas klaim.
+- [Pengubah Suara](https://urusanku.id/alatku/pengubah-suara.html): Jadi robot, tupai, raksasa, radio lama, atau bergema.
+- [Video Mundur & Bolak-balik](https://urusanku.id/alatku/balik-video.html): Putar video terbalik atau jadikan boomerang.
+- [Hapus Noise Suara](https://urusanku.id/alatku/hapus-noise-suara.html): Buang desis, dengung kipas, dan suara latar rekaman.
+- [Thumbnail YouTube](https://urusanku.id/alatku/thumbnail-youtube.html): Templat sampul video yang tulisannya terbaca di HP.
+- [Buat Quotes Gambar](https://urusanku.id/alatku/buat-quotes.html): Kata-kata bijak jadi gambar yang siap diposting.
+- [Kartu Ucapan Digital](https://urusanku.id/alatku/kartu-ucapan.html): Lebaran, Ramadan, Natal, ulang tahun, wisuda, dan duka cita.
+- [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
+- [Undangan Digital](https://urusanku.id/alatku/buat-undangan.html): Pernikahan, aqiqah, syukuran, ulang tahun, buka bersama.
+- [Sertifikat Massal](https://urusanku.id/alatku/buat-sertifikat.html): Satu desain, ratusan nama dari Excel, jadi satu PDF.
+- [Daftar Menu & Harga](https://urusanku.id/alatku/daftar-menu.html): Menu warung, kafe, laundry, salon, siap cetak.
+- [Templat Story](https://urusanku.id/alatku/template-story.html): Story Instagram, WhatsApp, dan TikTok ukuran 9:16.
+- [Buat Logo](https://urusanku.id/alatku/buat-logo.html): Logo usaha dari ikon, tulisan, dan bentuk. PNG transparan.
+- [Kartu Nama & Kartu ID](https://urusanku.id/alatku/kartu-nama.html): Kartu nama, kartu panitia, dan kartu peserta siap cetak.
+- [Spanduk & Banner](https://urusanku.id/alatku/buat-spanduk.html): Spanduk warung, acara, X-banner, dan sampul media sosial.
 
 **Video & Audio**
 

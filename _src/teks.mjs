@@ -4,11 +4,11 @@ export default {
     title: 'Tentang Alatku',
     desc: 'Alatku adalah kumpulan alat online gratis berbahasa Indonesia yang berjalan di browser tanpa mengunggah file.',
     isi: `<article class="view prose" data-view="tentang"><h1>Tentang Alatku</h1>
-<p>Alatku adalah kumpulan alat online gratis berbahasa Indonesia untuk pekerjaan sehari-hari: mengompres, mengubah, dan mengedit PDF, memindai dokumen, menghapus latar dan memperjelas foto, menghitung listrik, cicilan, dan nilai sekolah, membuat tulisan unik, mengundi nama, sampai mengecek keyboard dan kamera.</p>
+<p>Alatku adalah kumpulan alat online gratis berbahasa Indonesia untuk pekerjaan sehari-hari: mengompres, mengubah, dan mengedit PDF, memindai dokumen, menghapus latar dan memperjelas foto, mengedit video dan musik, mendesain poster dan undangan, menghitung listrik, cicilan, dan nilai sekolah, membuat tulisan unik, mengundi nama, sampai mengecek keyboard dan kamera.</p>
 <p>Situs ini bagian dari <a href="https://urusanku.id/">Urusanku</a>, dibuat oleh Rahmat Ridhatullah.</p>
 <h2>Bagaimana Alatku bekerja</h2>
 <p>Alat berjalan langsung di browser perangkatmu. File yang kamu pilih dibaca dan diproses di komputer atau HP-mu sendiri, lalu hasilnya diunduh dari sana juga. Tidak ada file yang diunggah ke server, sehingga dokumen pribadi seperti KTP, ijazah, atau surat dinas tetap berada di tanganmu.</p>
-<p>Tiga alat memang harus menghubungi layanan lain supaya bisa bekerja: kurs mata uang, cek alamat IP, dan tes kecepatan internet. Rinciannya ada di <a href="kebijakan-privasi.html">Kebijakan Privasi</a>.</p>
+<p>Beberapa alat memang harus menghubungi layanan lain supaya bisa bekerja: kurs mata uang, cek alamat IP, tes kecepatan internet, serta suara ke teks dan subtitle otomatis yang memakai pengenal ucapan milik browser. Rinciannya ada di <a href="kebijakan-privasi.html">Kebijakan Privasi</a>.</p>
 <h2>Gratis dan tanpa daftar</h2>
 <p>Alatku bisa dipakai tanpa membuat akun dan tanpa batas jumlah file. Situs ini dihosting di GitHub Pages dan kode sumbernya terbuka di <a href="https://github.com/Rahmat24434/alatku" rel="noopener">GitHub</a>.</p>
 <h2>Angka dan aturan</h2>
@@ -26,8 +26,9 @@ export default {
 <li>Real-ESRGAN (lisensi BSD 3-Clause) untuk memperjelas foto.</li>
 <li>ZXing-C++ (lisensi Apache 2.0), JsBarcode, dan QR Code Generator oleh Kazuhiko Arase (lisensi MIT) untuk QR dan barcode.</li>
 <li>gifenc (lisensi MIT) untuk membuat GIF.</li>
+<li>Mediabunny (lisensi MPL 2.0) untuk membaca dan menulis video dan audio, dengan pengolah MP3 dari LAME dan AAC dari FFmpeg (lisensi GNU LGPL).</li>
 <li>Ikon Lucide (lisensi ISC).</li>
-<li>Huruf Hanken Grotesk, Bricolage Grotesque, Spline Sans Mono, Noto, dan beberapa huruf tulisan tangan (SIL Open Font License dan Apache 2.0).</li>
+<li>Huruf Hanken Grotesk, Bricolage Grotesque, Spline Sans Mono, Noto, serta huruf judul dan tulisan tangan di studio konten (SIL Open Font License dan Apache 2.0).</li>
 </ul>
 <p>Teks lisensi lengkapnya ada di <a href="assets/THIRD-PARTY-LICENSES.txt">daftar lisensi</a>.</p>
 <h2>Masukan dan laporan masalah</h2>
@@ -39,16 +40,18 @@ export default {
     isi: `<article class="view prose" data-view="kebijakan-privasi"><h1>Kebijakan Privasi</h1>
 <p class="lead">Berlaku sejak 25 Desember 2026.</p>
 <h2>File dan isian yang kamu proses</h2>
-<p>Pemrosesan file di Alatku (PDF, dokumen Office, gambar, suara, video, dan teks) dilakukan di dalam browser perangkatmu. File tidak dikirim ke server Alatku atau pihak lain, dan Alatku tidak menyimpan salinannya. Angka yang kamu isi di kalkulator juga dihitung di perangkatmu.</p>
+<p>Pemrosesan file di Alatku (PDF, dokumen Office, gambar, suara, video, dan teks) dilakukan di dalam browser perangkatmu. File tidak dikirim ke server Alatku, dan Alatku tidak menyimpan salinannya. Pengecualiannya hanya alat pengenal ucapan yang dijelaskan di bagian <b>Alat yang menghubungi layanan lain</b>. Angka yang kamu isi di kalkulator juga dihitung di perangkatmu.</p>
 <h2>Kamera, mikrofon, dan sensor</h2>
 <p>Alat seperti scan QR, tes kamera, tes mikrofon, dan waterpass meminta izin ke browser lebih dulu. Gambar dan suaranya hanya diolah di perangkatmu, tidak dikirim ke mana pun. Izinnya bisa dicabut kapan saja lewat setelan browser.</p>
 <h2>Yang tersimpan di perangkatmu</h2>
-<p>Beberapa alat menyimpan isian terakhirmu, seperti catatan, daftar nama undian, dan jumlah tasbih, di penyimpanan browser supaya tidak hilang saat halaman ditutup. Isinya hanya ada di perangkat itu dan terhapus bila kamu membersihkan data situs.</p>
+<p>Beberapa alat menyimpan isian terakhirmu, seperti catatan, daftar nama undian, dan jumlah tasbih, di penyimpanan browser supaya tidak hilang saat halaman ditutup. Editor video dan studio desain juga menyimpan proyek serta foto dan video yang kamu masukkan di sana, sampai kamu menghapusnya. Isinya hanya ada di perangkat itu dan terhapus bila kamu membersihkan data situs.</p>
 <h2>Alat yang menghubungi layanan lain</h2>
 <ul>
 <li><b>Kurs mata uang</b> mengambil daftar kurs harian dari ExchangeRate-API, dengan cadangan Frankfurter. Jumlah uang yang kamu ketik tidak dikirim.</li>
 <li><b>Cek alamat IP</b> meminta alamat IP dan perkiraan lokasimu dari Cloudflare, dengan cadangan ipify.</li>
 <li><b>Tes kecepatan internet</b> mengunduh dan mengunggah data acak ke server Cloudflare.</li>
+<li><b>Suara ke teks</b> dan <b>subtitle otomatis</b> memakai pengenal ucapan bawaan browser. Di Chrome suaranya dikirim ke layanan Google, di Edge ke layanan Microsoft, lalu tulisannya dikembalikan ke halaman ini.</li>
+<li><b>Teks ke suara</b> memakai suara yang disediakan perangkat atau browsermu. Suara yang namanya memuat kata Google atau Online dibuat di server penyedia browser, jadi teksnya dikirim ke sana.</li>
 </ul>
 <p>Alat seperti hapus background, perjelas foto, dan gambar ke teks mengunduh modelnya dari situs ini ke perangkatmu saat pertama dipakai. Yang bergerak hanya modelnya ke perangkatmu, fotomu tidak dikirim ke mana pun.</p>
 <p>Seperti kunjungan ke situs mana pun, layanan itu dapat melihat alamat IP-mu. Permintaannya baru dikirim saat kamu membuka alat tersebut.</p>

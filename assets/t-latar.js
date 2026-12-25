@@ -33,6 +33,12 @@
     for (var i = 0; i < d.length; i += 4) { var t = a[i + 3]; if (t > 4 && t < 250 && l[i + 3] > 200) { var al = t / 255, s = 1 - al, q0 = Math.max(al, 0.25); d[i] = (d[i] - s * l[i]) / q0; d[i + 1] = (d[i + 1] - s * l[i + 1]) / q0; d[i + 2] = (d[i + 2] - s * l[i + 2]) / q0; } d[i + 3] = t; }
     x.putImageData(im, 0, 0); return c;
   }
+  // Dipakai studio desain: kanvas foto -> kanvas yang sama dengan latar transparan.
+  A.potongLatar = async function (k, maju) {
+    var w = await A.pekerjaLatar(function (d) { if (!maju) return; if (d.unduh != null) maju(0.05 + d.unduh * 0.6, 'Mengunduh model pemisah, sekali saja (' + Math.round(d.unduh * 100) + '%)'); else if (d.tahap === 'pisah') maju(0.74, 'Memisahkan objek dari latarnya…'); }), h = await w.pisah(k, 'auto'), m = A.canvas(h.w, h.h), im = new ImageData(h.w, h.h), n = 0;
+    for (var i = 0; i < h.a.length; i++) { im.data[i * 4 + 3] = h.a[i]; if (h.a[i] > 128) n++; } if (n < h.a.length * 0.004) throw A.userError('Objeknya tidak terdeteksi dengan jelas. Coba foto lain yang objeknya lebih tegas.'); m.getContext('2d').putImageData(im, 0, 0);
+    var l = A.canvas(h.latar.w, h.latar.h); l.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(h.latar.px), h.latar.w, h.latar.h), 0, 0); return potongan(k, m, l, k.width, k.height);
+  };
   A.register('hapus-background', function (root, p) {
     var by = function (k) { return document.getElementById(p + k); }, kanvas = q(root, '[data-stage]'), ctx = kanvas.getContext('2d'), msg = q(root, '[data-msg]'), out = q(root, '[data-out]'), run = q(root, '[data-run]'), prog = A.progress(q(root, '[data-progress]')), foto = null, mask = null, maskAwal = null, latarLama = null, latarFoto = null, pratinjau = null, lalu = [], S = { w: 1, h: 1 }, kuas = 'pindah', giliran = 0;
     var jenis = A.seg(root, 'jenis', function () { if (foto) pisah(); }), isi = A.seg(root, 'latar', segar), warna = A.warna(q(root, '[data-warna=latar]'), '#ffffff', segar), kasar = by('kuas'), geser = by('tepi');
