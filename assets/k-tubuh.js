@@ -17,6 +17,17 @@
     }
   });
 
+  A.kalk('kalkulator-map', {
+    isian: [{ n: 's', l: 'Tekanan atas (sistolik)', v: 120, s: 'mmHg' }, { n: 'd', l: 'Tekanan bawah (diastolik)', v: 80, s: 'mmHg' }],
+    hitung: function (v) {
+      if (!(v.s >= 50 && v.s <= 300 && v.d >= 20 && v.d <= 200)) return { galat: 'Isi sistolik 50 sampai 300 dan diastolik 20 sampai 200 mmHg.' }; if (v.s <= v.d) return { galat: 'Angka atas harus lebih besar daripada angka bawah.' };
+      var m = v.d + (v.s - v.d) / 3, n = v.s - v.d, k = m < 65 ? ['crit', 'Di bawah 65'] : m < 70 ? ['warn', 'Sedikit rendah'] : m <= 100 ? ['good', 'Rentang umum dewasa'] : ['warn', 'Di atas rentang umum'];
+      return { label: 'Mean arterial pressure (MAP)', utama: f(m, 1) + ' mmHg', chip: k, ket: 'Tekanan nadi (selisih atas dan bawah) ' + f(n) + ' mmHg.', langkah: ['Selisih = ' + f(v.s) + ' - ' + f(v.d) + ' = ' + f(n), 'MAP = diastolik + selisih ÷ 3 = ' + f(v.d) + ' + ' + f(n) + ' ÷ 3 = ' + f(m, 1) + ' mmHg', 'Cara lain: (sistolik + 2 × diastolik) ÷ 3 = (' + f(v.s) + ' + ' + f(2 * v.d) + ') ÷ 3 = ' + f((v.s + 2 * v.d) / 3, 1)],
+        tabel: { judul: 'Membaca angka MAP orang dewasa', kepala: ['MAP', 'Arti umum'], baris: [['di bawah 65 mmHg', 'Perlu dinilai segera oleh tenaga kesehatan'], ['65 sampai 69 mmHg', 'Sedikit di bawah rentang umum'], ['70 sampai 100 mmHg', 'Rentang umum orang dewasa'], ['di atas 100 mmHg', 'Di atas rentang umum']].map(function (x, i) { return { sel: x, aktif: i === (m < 65 ? 0 : m < 70 ? 1 : m <= 100 ? 2 : 3) }; }) },
+        catatan: 'Hasil ini hitungan angka, bukan diagnosis. Target MAP tiap pasien ditentukan dokter menurut keadaannya. Pusing berat, pingsan, nyeri dada, atau sesak napas perlu pertolongan segera, berapa pun angkanya.' };
+    }
+  });
+
   var BENTUK = { jam: ['Jam pasir', 'Dada dan pinggul seimbang, pinggang jelas lebih kecil. Potongan yang mengikuti pinggang dan ikat pinggang paling menonjolkan bentuknya.'], pir: ['Buah pir', 'Pinggul lebih lebar daripada dada. Atasan berwarna terang atau berdetail di bahu dan bawahan polos berpotongan A membuatnya seimbang.'], apel: ['Buah apel', 'Pinggang hampir sama atau lebih besar daripada dada dan pinggul. Potongan lurus, bukaan leher V, dan kain yang jatuh terasa paling nyaman.'], balik: ['Segitiga terbalik', 'Dada atau bahu lebih lebar daripada pinggul. Rok mengembang atau celana lebar menyeimbangkan bagian atas.'], kotak: ['Persegi', 'Dada, pinggang, dan pinggul hampir sejajar. Ikat pinggang, lipit, atau rok bertingkat memberi kesan berlekuk.'] };
   A.kalk('bentuk-tubuh', {
     isian: [{ n: 'd', l: 'Lingkar dada', v: 88, s: 'cm' }, { n: 'p', l: 'Lingkar pinggang', v: 70, s: 'cm' }, { n: 'g', l: 'Lingkar pinggul', v: 97, s: 'cm' }],

@@ -15,7 +15,7 @@ export default [
 <p class="hint" hidden>Riwayat: <span data-riwayat></span></p></div></div>`,
     how: ['Ganti daftar di samping roda dengan nama atau hadiahmu.', 'Klik <strong>Putar</strong> atau klik rodanya.', 'Untuk undian berhadiah, centang <strong>Buang yang sudah terpilih</strong> supaya satu orang tidak menang dua kali.'],
     faq: [['Apakah hasilnya benar-benar acak?', 'Ya. Pemenang dipilih dulu memakai sumber acak bawaan perangkatmu, lalu roda berputar menuju pilihan itu. Kami tidak bisa mengatur siapa yang menang.'], ['Berapa nama yang bisa dimasukkan?', 'Sampai 300 nama. Di atas 60 nama tulisannya jadi kecil, tetapi peluangnya tetap sama.'], ['Apakah daftarnya tersimpan?', 'Tersimpan di browser perangkat ini supaya tidak perlu mengetik ulang. Tidak dikirim ke mana pun.']],
-    terkait: ['kocok-arisan', 'acak-nama', 'bagi-kelompok', 'angka-acak'],
+    terkait: ['undian-bebek', 'spin-angka', 'spin-huruf', 'spin-makanan', 'spin-hukuman', 'undian-doorprize', 'kocok-arisan', 'bagi-kelompok'],
   },
   {
     id: 'kocok-arisan', cat: 'acak', ikon: 'coins', name: 'Kocok Arisan Online', short: 'Undi pemenang arisan dan urutan bulannya.', kata: 'arisan kocokan undian ibu rt keluarga urutan pemenang',

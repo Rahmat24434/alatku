@@ -16,7 +16,7 @@
     for (i = 0; i < pk.length; i++) if (d[pk[i]] >= 0.9 * mx) { k = pk[i]; break; } function halus(z) { var p = d[z - 1], q = d[z], r = d[z + 1], c = p - 2 * q + r; return c ? z + (p - r) / (2 * c) : z; } var T = halus(k), L = 1; for (var j = 2; j <= 8 && T * j < b - 1; j++) { var z = Math.round(T * j), y = z; if (d[z - 1] > d[y]) y = z - 1; if (d[z + 1] > d[y]) y = z + 1; if (d[y] < 0.8 * mx || y < 2) break; var u = halus(y) / j; if (Math.abs(u - T) > 0.6 / j) break; T = u; L = j; } return [sr / T, d[k]];
   }
   if (typeof module !== 'undefined' && module.exports) { module.exports = { nada: nada, hz: hz }; return; }
-  var A = G.Alatku, h = A.h;
+  var A = G.Alatku, h = A.h; A.nadaMic = nada; A.namaNada = function (m) { return nama(m) + okt(m); };
   A.register('stem-gitar', function (root, p) {
     var q = function (s) { return root.querySelector(s); }, by = function (k) { return document.getElementById(p + k); }, msg = q('[data-msg]'), run = q('[data-run]'), sel = by('stem'), ac = null, al = null, an = null, raf = 0, kunci = -1, beres = {}, riwayat = [], halus = null, sepi = 0, bunyi = null, buf = null, wkt = 0;
     var jr = q('[data-jarum]'), nt = q('[data-nada]'), fr = q('[data-hz]'), kt = q('[data-kata]'), ks = q('[data-senar]'), lv = q('[data-level]'); try { var s0 = localStorage.getItem('alatku-stem'); if (ST[s0]) sel.value = s0; } catch (e) { /* bawaan */ }

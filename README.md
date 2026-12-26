@@ -1,6 +1,6 @@
 # Alatku
 
-543 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+569 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -20,6 +20,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [PDF ke Excel](https://urusanku.id/alatku/pdf-ke-excel.html): Tabel di PDF jadi file XLSX yang bisa dihitung.
 - [Excel ke PDF](https://urusanku.id/alatku/excel-ke-pdf.html): XLSX jadi PDF, semua kolom muat di satu halaman.
 - [Kompres PDF 200 KB](https://urusanku.id/alatku/kompres-pdf-200kb.html): Target 200 KB untuk syarat unggah SSCASN dan beasiswa.
+- [Kompres PDF 1 MB](https://urusanku.id/alatku/kompres-pdf-1mb.html): Untuk laporan dan dokumen puluhan halaman.
+- [Kompres PDF 500 KB](https://urusanku.id/alatku/kompres-pdf-500kb.html): Untuk berkas lamaran dan pendaftaran online.
+- [Kompres PDF 100 KB](https://urusanku.id/alatku/kompres-pdf-100kb.html): Untuk formulir dengan batas PDF yang sangat kecil.
+- [Perbesar Ukuran PDF](https://urusanku.id/alatku/perbesar-ukuran-pdf.html): Naikkan ukuran PDF sampai batas minimal unggahan.
 - [Scan Dokumen ke PDF](https://urusanku.id/alatku/scan-ke-pdf.html): Foto kertas jadi PDF lurus, putih, dan bersih.
 - [PPT ke PDF](https://urusanku.id/alatku/ppt-ke-pdf.html): Slide PowerPoint jadi PDF, bisa beberapa slide per halaman.
 - [PDF ke PowerPoint](https://urusanku.id/alatku/pdf-ke-ppt.html): Setiap halaman jadi slide yang tulisannya bisa diedit.
@@ -105,6 +109,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Gambar ke Vektor (SVG)](https://urusanku.id/alatku/gambar-ke-svg.html): Logo JPG atau PNG yang pecah jadi vektor yang tajam dibesarkan.
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
 - [Kompres Foto 200 KB](https://urusanku.id/alatku/kompres-foto-200kb.html): Untuk syarat unggah CPNS, beasiswa, dan lamaran.
+- [Kompres Foto 1 MB](https://urusanku.id/alatku/kompres-foto-1mb.html): Foto 5 sampai 10 MB jadi di bawah 1 MB.
+- [Perbesar Ukuran File Foto](https://urusanku.id/alatku/perbesar-ukuran-foto.html): Ditolak karena terlalu kecil? Naikkan KB atau MB-nya.
 - [Perjelas Foto (HD)](https://urusanku.id/alatku/perjelas-foto.html): Foto buram atau pecah jadi lebih tajam dan besar.
 - [Foto Jadi Kartun](https://urusanku.id/alatku/foto-jadi-kartun.html): Ubah foto jadi anime, komik, cat air, pop art, atau piksel.
 - [Crop Foto](https://urusanku.id/alatku/crop-foto.html): Potong, putar, dan luruskan foto dengan ukuran pas.
@@ -440,6 +446,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Kubikasi](https://urusanku.id/alatku/kalkulator-kubikasi.html): Kayu, log, pasir di truk, dan galian.
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 - [Kalkulator Cinta](https://urusanku.id/alatku/kalkulator-cinta.html): Permainan huruf dari dua nama, hanya untuk seru-seruan.
+- [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
 
 **Sekolah & Guru**
 
@@ -475,11 +482,23 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Undian & Acak**
 
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
-- [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
+- [Balap Bebek: Undian Nama](https://urusanku.id/alatku/undian-bebek.html): Nama jadi bebek, yang sampai duluan menang undian.
+- [Spin Angka 1-100](https://urusanku.id/alatku/spin-angka.html): Roda angka acak, dari 1-5 sampai 1-1000.
 - [Kocok Arisan Online](https://urusanku.id/alatku/kocok-arisan.html): Undi pemenang arisan dan urutan bulannya.
+- [Undian Doorprize](https://urusanku.id/alatku/undian-doorprize.html): Mesin nomor undian dengan daftar hadiah dan catatan pemenang.
+- [Spin Huruf dan ABC 5 Dasar](https://urusanku.id/alatku/spin-huruf.html): Roda huruf A-Z, suku kata, hijaiyah, dan game ABC 5 dasar.
+- [Spin Makanan: Makan Apa Hari Ini](https://urusanku.id/alatku/spin-makanan.html): Bingung mau makan apa? Biar roda yang memilih.
+- [Spin Kelompok](https://urusanku.id/alatku/spin-kelompok.html): Putar roda, nama langsung masuk ke kelompoknya.
+- [Spin Hukuman dan Tantangan](https://urusanku.id/alatku/spin-hukuman.html): Hukuman lucu dan aman untuk kelas, teman, dan keluarga.
+- [Spin Ya atau Tidak](https://urusanku.id/alatku/spin-ya-tidak.html): Roda keputusan: ya, tidak, atau mungkin.
+- [Spin Gambar untuk Anak](https://urusanku.id/alatku/spin-gambar.html): Roda hewan, buah, dan kendaraan dengan nama dan suaranya.
+- [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
 - [Angka Acak](https://urusanku.id/alatku/angka-acak.html): Undi nomor kupon atau pilih angka 1 sampai 100.
+- [Bingo Online dan Kartu Cetak](https://urusanku.id/alatku/bingo.html): Pemanggil angka bersuara dan kartu bingo siap cetak.
+- [Batu Gunting Kertas](https://urusanku.id/alatku/batu-gunting-kertas.html): Suit online lawan komputer atau berdua, ada suit gajah semut.
+- [Pilih Jari (Chooser)](https://urusanku.id/alatku/pilih-jari.html): Tempelkan jari ramai-ramai, HP memilih satu.
 - [Sudoku](https://urusanku.id/alatku/sudoku.html): Main sudoku tiga tingkat atau cetak soalnya.
 - [Lempar Dadu](https://urusanku.id/alatku/lempar-dadu.html): Satu sampai enam dadu, juga dadu 4 sampai 100 sisi.
 - [Lempar Koin](https://urusanku.id/alatku/lempar-koin.html): Angka atau gambar, lengkap dengan hitungannya.
@@ -489,6 +508,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
+- [Balap Bebek Matematika](https://urusanku.id/alatku/balap-bebek-matematika.html): Jawab soal, bebekmu maju. 1 sampai 4 pemain.
 - [Pasangkan Gambar](https://urusanku.id/alatku/pasangkan-gambar.html): Hubungkan dua gambar yang sama sebelum waktunya habis.
 - [Susun Balok](https://urusanku.id/alatku/susun-balok.html): Puzzle balok 8 x 8, santai tanpa batas waktu.
 - [Ludo](https://urusanku.id/alatku/ludo.html): Lawan komputer atau 2 sampai 4 orang di satu layar.
@@ -522,12 +542,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Waktu**
 
+- [Hitung Mundur Ramadhan 2027](https://urusanku.id/alatku/hitung-mundur-ramadhan.html): Puasa dan Lebaran 2027 tinggal berapa hari lagi.
+- [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.
 - [Kalender Jawa 2027](https://urusanku.id/alatku/kalender-jawa-2027.html): Weton, pasaran, tanggal Jawa, wuku, dan libur nasional.
 - [Kalender Bali 2027](https://urusanku.id/alatku/kalender-bali-2027.html): Galungan, Kuningan, purnama, tilem, tumpek, dan wuku.
 - [Stopwatch Online](https://urusanku.id/alatku/stopwatch.html): Hitung waktu dengan catatan putaran.
 - [Timer Online](https://urusanku.id/alatku/timer.html): Hitung mundur 1, 5, 10, 25 menit dengan bunyi.
 - [Jam Sekarang](https://urusanku.id/alatku/jam-online.html): Jam WIB, WITA, WIT, dan kota dunia.
-- [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.
 - [Hitung Mundur Tanggal](https://urusanku.id/alatku/hitung-mundur.html): Berapa hari lagi menuju Lebaran, ujian, atau acaramu.
 - [Tanggal Hijriah & Jawa Hari Ini](https://urusanku.id/alatku/tanggal-hari-ini.html): Masehi, Hijriah, pasaran Jawa, dan minggu ke berapa.
 - [Alarm Online](https://urusanku.id/alatku/alarm-online.html): Pasang alarm di laptop atau komputer.
@@ -548,6 +569,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Tes Kecepatan Internet](https://urusanku.id/alatku/tes-kecepatan-internet.html): Ukur unduhan, unggahan, dan ping WiFi atau kuota.
 - [Tes Buta Warna](https://urusanku.id/alatku/tes-buta-warna.html): Tebak angka di balik titik warna, hasilnya langsung keluar.
+- [Tes Vokal: Jangkauan Suara](https://urusanku.id/alatku/tes-vokal.html): Suaramu sopran, alto, tenor, atau bas? Cek nadanya.
+- [Tes Layar Sentuh](https://urusanku.id/alatku/tes-layar-sentuh.html): Cari bagian mati, sentuhan hantu, dan jumlah jari.
+- [Layar Putih dan Warna Polos](https://urusanku.id/alatku/layar-putih.html): Layar putih, hitam, atau warna lain memenuhi layar.
+- [Tes Ketajaman Warna](https://urusanku.id/alatku/tes-warna.html): Cari kotak yang beda warna atau susun gradasinya.
 - [Tes Mata Minus & Silinder](https://urusanku.id/alatku/tes-mata.html): Tes ketajaman huruf E dan garis silinder di layar.
 - [Cek Alamat IP Saya](https://urusanku.id/alatku/cek-ip.html): IP publik, penyedia internet, dan perkiraan lokasi.
 - [Tes Keyboard](https://urusanku.id/alatku/tes-keyboard.html): Cek tombol laptop yang rusak atau macet.
@@ -569,6 +594,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Waterpass Online](https://urusanku.id/alatku/waterpass.html): Cek kemiringan meja atau pigura dengan HP.
 - [Penggaris Online](https://urusanku.id/alatku/penggaris-online.html): Penggaris cm dan inci ukuran asli di layar.
 - [Speedometer GPS](https://urusanku.id/alatku/speedometer-gps.html): Kecepatan motor, mobil, sepeda, atau lari dari GPS HP.
+- [Busur Derajat Online](https://urusanku.id/alatku/busur-derajat.html): Ukur sudut di layar atau dari foto, bisa dicetak.
 
 **Info & Layanan**
 
