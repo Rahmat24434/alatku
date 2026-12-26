@@ -1,6 +1,6 @@
 # Alatku
 
-449 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+455 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -250,6 +250,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Teks & Tulisan**
 
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
+- [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
 - [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
 - [Kumpulan Ucapan](https://urusanku.id/alatku/kumpulan-ucapan.html): Wisuda, kelahiran, terima kasih, maaf, dan semangat.
@@ -285,6 +286,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
 - [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
 - [Hitung Umur & Tanggal](https://urusanku.id/alatku/hitung-umur.html): Umur per tanggal tertentu, selisih hari, dan hari kerja.
+- [Kalkulator Nilai SNBP 2027](https://urusanku.id/alatku/kalkulator-snbp.html): Hitung rata-rata rapor, mapel pendukung, dan kuota eligible.
 - [Kalkulator Persen & Diskon](https://urusanku.id/alatku/kalkulator-persen.html): Hitung persen, diskon, dan kenaikan harga.
 - [Kalkulator Diskon](https://urusanku.id/alatku/kalkulator-diskon.html): Harga sesudah diskon ganda, voucher, dan cashback.
 - [Kurs Dolar Hari Ini](https://urusanku.id/alatku/kurs-dollar.html): 1 dolar berapa rupiah, juga riyal, ringgit, dan won.
@@ -298,6 +300,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Weton Jawa](https://urusanku.id/alatku/kalkulator-weton.html): Weton, neptu, wuku, dan hitungan jodoh.
 - [Hitung Selamatan Orang Meninggal](https://urusanku.id/alatku/hitung-selamatan.html): Tanggal 3, 7, 40, 100, dan 1000 hari.
 - [Status Gizi Anak](https://urusanku.id/alatku/status-gizi-anak.html): Cek berat, tinggi, dan risiko stunting anak.
+- [Jadwal Imunisasi Bayi](https://urusanku.id/alatku/jadwal-imunisasi.html): Isi tanggal lahir, dapat jadwal dan pengingat imunisasi.
 - [Kalkulator Kehamilan (HPL)](https://urusanku.id/alatku/hari-perkiraan-lahir.html): Usia kandungan dan hari perkiraan lahir.
 - [Kalkulator Masa Subur](https://urusanku.id/alatku/kalkulator-masa-subur.html): Perkiraan masa subur dan haid berikutnya.
 - [Kalkulator PPN 12% & 11%](https://urusanku.id/alatku/kalkulator-ppn.html): Hitung PPN, DPP nilai lain 11/12, dan harga sebelum pajak.
@@ -394,6 +397,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
 - [Lembar Kerja Anak TK](https://urusanku.id/alatku/lembar-kerja-anak.html): Buat lembar latihan TK dan PAUD, langsung jadi PDF.
 - [Mewarnai Gambar](https://urusanku.id/alatku/mewarnai-gambar.html): Ratusan gambar untuk diwarnai di layar atau dicetak.
+- [Menebalkan Huruf Hijaiyah](https://urusanku.id/alatku/menebalkan-huruf-hijaiyah.html): Lembar latihan alif sampai ya, harakat, dan huruf sambung.
+- [Asmaul Husna](https://urusanku.id/alatku/asmaul-husna.html): 99 nama Allah, artinya, kartu hafalan, dan kuis.
 - [Kocok Arisan Online](https://urusanku.id/alatku/kocok-arisan.html): Undi pemenang arisan dan urutan bulannya.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
@@ -451,6 +456,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Tes Kecepatan Internet](https://urusanku.id/alatku/tes-kecepatan-internet.html): Ukur unduhan, unggahan, dan ping WiFi atau kuota.
 - [Tes Buta Warna](https://urusanku.id/alatku/tes-buta-warna.html): Tebak angka di balik titik warna, hasilnya langsung keluar.
+- [Tes Mata Minus & Silinder](https://urusanku.id/alatku/tes-mata.html): Tes ketajaman huruf E dan garis silinder di layar.
 - [Cek Alamat IP Saya](https://urusanku.id/alatku/cek-ip.html): IP publik, penyedia internet, dan perkiraan lokasi.
 - [Tes Keyboard](https://urusanku.id/alatku/tes-keyboard.html): Cek tombol laptop yang rusak atau macet.
 - [Tes Mouse](https://urusanku.id/alatku/tes-mouse.html): Cek klik kiri, kanan, scroll, dan klik ganda.
