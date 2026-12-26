@@ -135,7 +135,8 @@ ${seg('target', 'Target', [['33', '33'], ['99', '99'], ['100', '100'], ['0', 'Ta
 <div class="lembar-kunci" data-kotak-kunci hidden><h2 class="k-judul">Kunci jawaban</h2><ol data-kunci></ol></div>`,
     how: ['Pilih jenis hitungan dan tingkatnya.', 'Kerjakan langsung di layar (jawaban benar jadi hijau) atau cetak.', 'Untuk guru: buka kunci jawaban sebelum mencetak kalau kuncinya ingin ikut tercetak.'],
     faq: [['Apa maksud menyimpan dan meminjam?', 'Menyimpan: 8 + 5 = 13, puluhannya disimpan. Meminjam: 13 - 5, satuannya meminjam puluhan. Matikan pilihan ini untuk anak yang baru belajar.'], ['Boleh dibagikan ke siswa?', 'Boleh, gratis untuk kelas, les, dan di rumah.']],
-    terkait: ['tabel-perkalian', 'kalkulator-pecahan', 'teka-teki-silang', 'cari-kata'],
+    isi: `<h2>Soal per kelas, lengkap dengan soal cerita</h2><p>Halaman ini khusus hitungan dasar. Untuk soal cerita, pecahan, bangun datar, waktu, dan materi lain, buka halaman kelasnya:</p><ul>${[1, 2, 3, 4, 5, 6].map((k) => `<li><a href="soal-matematika-kelas-${k}.html">Soal matematika kelas ${k} SD</a></li>`).join('')}</ul>`,
+    terkait: ['soal-matematika-kelas-3', 'game-matematika', 'tabel-perkalian', 'kalkulator-pecahan', 'teka-teki-silang'],
   },
   {
     id: 'tabel-perkalian', cat: 'acak', ikon: 'table-2', name: 'Tabel & Latihan Perkalian', short: 'Tabel perkalian 1-10 dan latihan cepat.', kata: 'perkalian 1 sampai 10 tabel kali hafalan anak sd latihan',

@@ -11,5 +11,7 @@
   G.tombol = function (cb) { document.addEventListener('keydown', function (e) { if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return; if (cb(G.ARAH[e.key] || G.ARAH[e.key.toLowerCase()] || e.key, e)) e.preventDefault(); }); };
   G.penuh = function (b, el) { if (!b) return; if (!el.requestFullscreen) { b.hidden = true; return; } b.addEventListener('click', function () { if (document.fullscreenElement) document.exitFullscreen(); else el.requestFullscreen().catch(function () {}); }); };
   G.tombolSuara = function (b) { if (!b) return; function t() { b.textContent = senyap ? 'Suara mati' : 'Suara nyala'; b.setAttribute('aria-pressed', senyap ? 'false' : 'true'); } b.addEventListener('click', function () { G.senyap(!senyap); t(); G.bunyi(660, 0.08); }); t(); };
+  // di HP, setelah menekan Mulai papan digulir supaya terlihat utuh
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-tirai] button'); if (!b || document.fullscreenElement || innerWidth > 760) return; var p = b.closest('[data-bungkus]') || b.closest('[data-papan]'); if (!p) return; var r = p.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight * 0.8) scrollTo({ top: Math.max(0, scrollY + r.top - 10), behavior: 'smooth' }); });
   G.waktu = function (d) { return Math.floor(d / 60) + ':' + ('0' + Math.floor(d % 60)).slice(-2); };
 })();

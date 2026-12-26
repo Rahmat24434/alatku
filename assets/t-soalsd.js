@@ -1,0 +1,24 @@
+/* Alatku: lembar latihan matematika SD per kelas. Soalnya dari soal-sd.js, dikerjakan di layar atau dicetak. */
+(function () {
+  'use strict';
+  const A = window.Alatku, h = A.h, SD = A.SD;
+  A.register('soal-sd', function (root) {
+    const q = (s) => root.querySelector(s), kelas = +JSON.parse(root.dataset.atur || '{}').kelas || 1, materi = q('[data-materi]'), n = q('[data-n]'), bentuk = A.seg(root, 'bentuk', () => gambar(true)), out = q('[data-lembar]'), kunci = q('[data-kunci]'), nilai = q('[data-nilai]'), HR = 'ABCD'; let S = [], sudah = false;
+    const el = (tag, kls, t) => h(tag, { class: kls, html: SD.html(t) }, []);
+    function buat() { S = SD.buat(kelas, +n.value, materi.value); S.forEach((s) => { s.p4 = SD.pilihan(s); }); gambar(false); }
+    function gambar(simpan) {
+      const lama = simpan ? S.map((s) => s.jawab) : []; sudah = false; nilai.hidden = true; out.textContent = ''; const nm = materi.value ? materi.selectedOptions[0].textContent : 'Latihan Matematika'; out.append(h('div', { class: 'soal-kepala' }, [h('h2', { text: nm + ' Kelas ' + kelas + ' SD' }), h('p', { text: 'Nama: ..............................   Kelas: ............   Nilai: ............' })]));
+      out.append(h('ol', { class: 'sd-soal' + (bentuk.value === 'pg' ? ' sd-pg' : '') }, S.map((s, i) => {
+        s.jawab = null; const li = h('li', {}, [el('div', 'sd-t', s.t)]); if (bentuk.value === 'pg') { const g = h('div', { class: 'sd-opsi', role: 'group', 'aria-label': 'Pilihan jawaban soal ' + (i + 1) }, s.p4.map((v, k) => { const b = h('button', { type: 'button', 'aria-pressed': 'false', html: '<em>' + HR[k] + '</em><span>' + SD.html(v) + '</span>' }, []); b.addEventListener('click', () => { if (sudah) return; s.jawab = v; [...g.children].forEach((z) => z.setAttribute('aria-pressed', String(z === b))); }); return b; })); li.append(g); }
+        else { const angka = typeof s.j === 'number' || /^\d/.test(s.j), a = h('input', { type: 'text', autocomplete: 'off', inputmode: angka && !/[/:]/.test(s.j) && s.j >= 0 ? 'decimal' : 'text', 'aria-label': 'Jawaban soal ' + (i + 1), placeholder: /\d\/\d/.test(s.j) ? 'contoh 3/4' : /^\d\d\.\d\d$/.test(s.j) ? 'contoh 09.30' : '' }); a.addEventListener('input', () => { s.jawab = a.value; }); a.addEventListener('keydown', (e) => { if (e.key !== 'Enter') return; const x = [...out.querySelectorAll('input')], k = x.indexOf(a); if (x[k + 1]) x[k + 1].focus(); else periksa(); }); if (lama[i] && typeof lama[i] === 'string' && simpan === 'isi') { a.value = lama[i]; s.jawab = lama[i]; } li.append(h('div', { class: 'sd-isi' }, [a])); } return li;
+      })));
+      kunci.textContent = ''; S.forEach((s) => { const i = s.p4.indexOf(SD.tulis(s.j)); kunci.append(h('li', { html: '<b>' + (bentuk.value === 'pg' ? HR[i] + '. ' : '') + SD.html(SD.tulis(s.j)) + '</b><span>' + SD.html(s.c) + '</span>' }, [])); }); q('[data-periksa]').textContent = 'Periksa jawaban';
+    }
+    function periksa() {
+      if (sudah) { buat(); out.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; } const isi = S.filter((s) => s.jawab != null && String(s.jawab).trim()); if (!isi.length) { nilai.hidden = false; nilai.className = 'msg warn cetak-tidak'; nilai.textContent = 'Belum ada soal yang dijawab.'; return; } sudah = true; let b = 0; const L = [...out.querySelectorAll('.sd-soal>li')], M = {}; S.forEach((s, i) => { const ok = SD.cek(s, s.jawab == null ? '' : s.jawab) === true; M[s.m] = M[s.m] || [0, 0]; M[s.m][1]++; if (ok) { b++; M[s.m][0]++; } L[i].classList.add(ok ? 'ya' : 'tidak'); const inp = L[i].querySelector('input'); if (inp) inp.readOnly = true; L[i].querySelectorAll('button').forEach((z, k) => { z.classList.toggle('benar', s.p4[k] === SD.tulis(s.j)); }); L[i].append(el('p', 'sd-bahas cetak-tidak', (ok ? 'Benar. ' : 'Jawabannya ' + SD.tulis(s.j) + '. ') + s.c)); });
+      const lm = Object.keys(M).filter((k) => M[k][0] / M[k][1] < 0.6).map((k) => SD.KELAS[kelas].find((z) => z.id === k).n.toLowerCase()); nilai.hidden = false; nilai.className = 'msg cetak-tidak ' + (b / S.length >= 0.7 ? 'good' : 'warn'); nilai.textContent = 'Nilai ' + A.num(b / S.length * 100, 0) + ', benar ' + b + ' dari ' + S.length + ' soal.' + (lm.length && !materi.value ? ' Perlu dilatih lagi: ' + lm.slice(0, 3).join(', ') + '.' : b === S.length ? ' Semua benar!' : ''); q('[data-periksa]').textContent = 'Soal baru'; nilai.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
+    function cetak(k) { const x = q('[data-kotak-kunci]'); x.hidden = !k; setTimeout(() => { window.print(); x.hidden = true; }, 60); }
+    [materi, n].forEach((e) => e.addEventListener('change', buat)); q('[data-buat]').addEventListener('click', buat); q('[data-periksa]').addEventListener('click', periksa); q('[data-cetak]').addEventListener('click', () => cetak(false)); q('[data-cetak-kunci]').addEventListener('click', () => cetak(true)); buat(); A._sd = { get S() { return S; }, periksa };
+  });
+})();

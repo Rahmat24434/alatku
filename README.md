@@ -1,6 +1,6 @@
 # Alatku
 
-569 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+588 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -154,6 +154,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Video Jadi HD (Perjelas)](https://urusanku.id/alatku/perjelas-video.html): Video buram, pecah, atau berbintik jadi lebih tajam.
 - [Denah Rumah Online](https://urusanku.id/alatku/denah-rumah.html): Gambar denah dengan ukuran, isi perabotnya, lalu lihat 3D.
 - [Pembuat Prompt Foto AI](https://urusanku.id/alatku/prompt-foto-ai.html): 41 tema siap salin untuk Gemini, ChatGPT, dan lainnya.
 - [Photobooth Web](https://urusanku.id/alatku/photobooth.html): Foto strip dari kamera laptop atau HP, lengkap dengan bingkai.
@@ -460,8 +461,14 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Jurnal 7 Kebiasaan Anak Hebat](https://urusanku.id/alatku/jurnal-7-kebiasaan.html): Cetak jurnal bulanan, mingguan, harian, atau isi langsung di HP.
 - [Persamaan & Lawan Kata](https://urusanku.id/alatku/sinonim-antonim.html): 378 kata dengan sinonim dan antonimnya, plus latihan soal.
 - [Peta Buta Indonesia & Dunia](https://urusanku.id/alatku/peta-buta.html): 38 provinsi, tiap pulau, tiap provinsi, sampai benua.
-- [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
+- [Soal Matematika Kelas 1 SD](https://urusanku.id/alatku/soal-matematika-kelas-1.html): Latihan 7 materi, dengan kunci dan pembahasan.
+- [Soal Matematika Kelas 2 SD](https://urusanku.id/alatku/soal-matematika-kelas-2.html): Latihan 9 materi, dengan kunci dan pembahasan.
+- [Soal Matematika Kelas 3 SD](https://urusanku.id/alatku/soal-matematika-kelas-3.html): Latihan 8 materi, dengan kunci dan pembahasan.
+- [Soal Matematika Kelas 4 SD](https://urusanku.id/alatku/soal-matematika-kelas-4.html): Latihan 9 materi, dengan kunci dan pembahasan.
+- [Soal Matematika Kelas 5 SD](https://urusanku.id/alatku/soal-matematika-kelas-5.html): Latihan 9 materi, dengan kunci dan pembahasan.
+- [Soal Matematika Kelas 6 SD](https://urusanku.id/alatku/soal-matematika-kelas-6.html): Latihan 9 materi, dengan kunci dan pembahasan.
 - [Soal Matematika SD](https://urusanku.id/alatku/soal-matematika-sd.html): Buat lembar soal acak dengan kunci jawaban, siap cetak.
+- [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
 - [Kalkulator Nilai SNBP 2027](https://urusanku.id/alatku/kalkulator-snbp.html): Hitung rata-rata rapor, mapel pendukung, dan kuota eligible.
 - [Nilai Akhir & Target UAS](https://urusanku.id/alatku/nilai-akhir.html): Nilai akhir dari tugas, UTS, dan UAS.
 - [Irregular Verb dan Artinya](https://urusanku.id/alatku/irregular-verb.html): V1, V2, V3 lengkap dengan arti, suara, dan latihan.
@@ -507,8 +514,20 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
+- [Balap Mobil](https://urusanku.id/alatku/game-mobil-balap.html): Lawan tujuh mobil di pantai, sawah, gunung, dan kota malam.
+- [Billiard 8 Bola](https://urusanku.id/alatku/billiard.html): Lawan komputer, berdua, atau latihan sendiri.
+- [Game 2 Pemain](https://urusanku.id/alatku/game-2-pemain.html): Duel berdua di satu layar, plus 14 game berdua lainnya.
+- [Game Matematika SD](https://urusanku.id/alatku/game-matematika.html): Roket Hitung kelas 1 sampai 6, plus game berhitung lain.
+- [Tembak Gelembung](https://urusanku.id/alatku/tembak-gelembung.html): Bubble shooter klasik, level makin sulit.
+- [Susun Warna Air](https://urusanku.id/alatku/susun-warna-air.html): Tuang air sampai tiap botol satu warna.
+- [Adu Penalti](https://urusanku.id/alatku/adu-penalti.html): Tendang dan tepis, lawan komputer atau berdua.
+- [Hoki Meja 2 Pemain](https://urusanku.id/alatku/hoki-meja.html): Air hockey di satu HP, atau lawan komputer.
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
+- [Lari Kancil](https://urusanku.id/alatku/lari-kancil.html): Lompati kayu dan buaya, pungut timun.
+- [Pecah Bata](https://urusanku.id/alatku/pecah-bata.html): Pantulkan bola, hancurkan bata, tangkap bonus.
+- [Cangkulan (Kartu Remi)](https://urusanku.id/alatku/cangkulan.html): Permainan kartu remi keluarga, lawan komputer.
 - [Balap Bebek Matematika](https://urusanku.id/alatku/balap-bebek-matematika.html): Jawab soal, bebekmu maju. 1 sampai 4 pemain.
+- [Pukul Tikus dan Hitungan](https://urusanku.id/alatku/pukul-tikus.html): Cepat-cepatan, atau pukul jawaban yang benar.
 - [Pasangkan Gambar](https://urusanku.id/alatku/pasangkan-gambar.html): Hubungkan dua gambar yang sama sebelum waktunya habis.
 - [Susun Balok](https://urusanku.id/alatku/susun-balok.html): Puzzle balok 8 x 8, santai tanpa batas waktu.
 - [Ludo](https://urusanku.id/alatku/ludo.html): Lawan komputer atau 2 sampai 4 orang di satu layar.
