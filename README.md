@@ -1,6 +1,6 @@
 # Alatku
 
-588 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+589 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -159,11 +159,12 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Pembuat Prompt Foto AI](https://urusanku.id/alatku/prompt-foto-ai.html): 41 tema siap salin untuk Gemini, ChatGPT, dan lainnya.
 - [Photobooth Web](https://urusanku.id/alatku/photobooth.html): Foto strip dari kamera laptop atau HP, lengkap dengan bingkai.
 - [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
-- [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
+- [Template Video](https://urusanku.id/alatku/template-video.html): 73 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
 - [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 388 template.
 - [Buat Presentasi](https://urusanku.id/alatku/buat-presentasi.html): Slide untuk kantor, sekolah, sidang skripsi, dan proposal usaha.
 - [Edit PPT Online](https://urusanku.id/alatku/edit-ppt.html): Buka file PowerPoint, ubah isinya, lalu simpan lagi. Tanpa memasang apa pun.
 - [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
+- [Video Ramadan & Lebaran](https://urusanku.id/alatku/video-ramadan.html): Ucapan puasa, undangan bukber, menu takjil, sampai Idulfitri.
 - [Jedag Jedug (JJ) Foto](https://urusanku.id/alatku/jedag-jedug.html): Foto berganti pas di ketukan musik, 10 gaya.
 - [Gabung Video](https://urusanku.id/alatku/gabung-video.html): Satukan beberapa video dan foto jadi satu file.
 - [Foto Jadi Video](https://urusanku.id/alatku/foto-jadi-video.html): Kumpulan foto jadi video dengan musik, termasuk gaya jedag jedug.
@@ -171,7 +172,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Undangan Video Nikah](https://urusanku.id/alatku/undangan-video.html): Undangan pernikahan bergerak untuk WhatsApp dan status.
 - [Pembuat Prompt Video AI](https://urusanku.id/alatku/prompt-video-ai.html): Lengkap dengan dialog Indonesia, gerak kamera, dan suara.
 - [Video Promosi Jualan](https://urusanku.id/alatku/video-promosi.html): Diskon, daftar menu, testimoni, dan lowongan.
-- [Video Ucapan Hari Besar](https://urusanku.id/alatku/video-ucapan.html): Ramadan, Idulfitri, Natal, Imlek, HUT RI, dan wisuda.
+- [Video Ucapan Hari Besar](https://urusanku.id/alatku/video-ucapan.html): Isra Mikraj, Ramadan, Idulfitri, Natal, Imlek, HUT RI, dan wisuda.
 - [Intro dan Outro Video](https://urusanku.id/alatku/intro-video.html): Pembuka logo, gaming, film, dan penutup channel.
 - [Efek Video](https://urusanku.id/alatku/efek-video.html): 189 efek dan 75 filter: glitch, VHS, zoom beat, salju.
 - [Efek Foto](https://urusanku.id/alatku/efek-foto.html): Glitch, film lama, neon, lukisan, salju, dan bingkai.

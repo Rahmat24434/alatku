@@ -62,5 +62,5 @@
     M.jalan(root, async function (kn, set) { if (T.foto[0] > 0 && !md.length) { q(root, '[data-drop]').scrollIntoView({ block: 'center', behavior: diam ? 'auto' : 'smooth' }); throw A.userError('Pilih fotomu dulu. Yang tampil sekarang masih gambar contoh.'); } lv.pm.jeda(); polos = true; await susun(); await VM.ekspor(u, R.P, R.G, +u.by('sisi').value, kn, set, 'video-' + T.id); });
     VM.keEditor(root, u, function () { return R && { P: R.P, G: R.G, pm: lv && lv.pm }; }); if (location.hash.length > 2) alamat(); var id = window.requestIdleCallback || function (f) { setTimeout(f, 1500); }; id(function () { if (!hemat) mesin().catch(function () {}); }, { timeout: 4000 });
   }
-  ['template-video', 'jedag-jedug', 'video-ulang-tahun', 'undangan-video', 'video-promosi', 'video-tahun-baru', 'video-ucapan', 'intro-video'].forEach(function (id) { A.register(id, pasang); });
+  ['template-video', 'jedag-jedug', 'video-ulang-tahun', 'undangan-video', 'video-promosi', 'video-tahun-baru', 'video-ucapan', 'video-ramadan', 'intro-video'].forEach(function (id) { A.register(id, pasang); });
 })();
