@@ -1,6 +1,6 @@
 # Alatku
 
-519 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+527 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -55,6 +55,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Cetak KTP Ukuran Asli](https://urusanku.id/alatku/cetak-ktp.html): Foto KTP jadi fotokopi yang ukurannya pas.
 - [Label Undangan](https://urusanku.id/alatku/label-undangan.html): Nomor 103, 121, dan lainnya, pas di stikernya.
 - [Gabung File Excel](https://urusanku.id/alatku/gabung-excel.html): Satukan banyak file Excel jadi satu tabel.
+- [Peta Tematik dari Excel](https://urusanku.id/alatku/peta-tematik.html): Tempel angka per provinsi, petanya langsung berwarna.
 - [Word ke PPT](https://urusanku.id/alatku/word-ke-ppt.html): Judul jadi slide, isinya jadi poin.
 - [PPT ke Word](https://urusanku.id/alatku/ppt-ke-word.html): Slide jadi dokumen Word yang bisa diedit.
 - [Excel ke JPG](https://urusanku.id/alatku/excel-ke-jpg.html): Tabel Excel jadi gambar yang utuh.
@@ -146,6 +147,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Pembuat Prompt Foto AI](https://urusanku.id/alatku/prompt-foto-ai.html): 41 tema siap salin untuk Gemini, ChatGPT, dan lainnya.
 - [Photobooth Web](https://urusanku.id/alatku/photobooth.html): Foto strip dari kamera laptop atau HP, lengkap dengan bingkai.
 - [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
@@ -158,6 +160,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Foto Jadi Video](https://urusanku.id/alatku/foto-jadi-video.html): Kumpulan foto jadi video dengan musik, termasuk gaya jedag jedug.
 - [Video Ulang Tahun](https://urusanku.id/alatku/video-ulang-tahun.html): Ucapan ulang tahun dengan foto, balon, dan musik.
 - [Undangan Video Nikah](https://urusanku.id/alatku/undangan-video.html): Undangan pernikahan bergerak untuk WhatsApp dan status.
+- [Pembuat Prompt Video AI](https://urusanku.id/alatku/prompt-video-ai.html): Lengkap dengan dialog Indonesia, gerak kamera, dan suara.
 - [Video Promosi Jualan](https://urusanku.id/alatku/video-promosi.html): Diskon, daftar menu, testimoni, dan lowongan.
 - [Video Ucapan Hari Besar](https://urusanku.id/alatku/video-ucapan.html): Ramadan, Idulfitri, Natal, Imlek, HUT RI, dan wisuda.
 - [Intro dan Outro Video](https://urusanku.id/alatku/intro-video.html): Pembuka logo, gaming, film, dan penutup channel.
@@ -264,6 +267,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
 - [Susunan Acara & Teks MC](https://urusanku.id/alatku/susunan-acara.html): Rundown dan naskah pembawa acara untuk 21 jenis acara.
 - [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
+- [Kumpulan Prompt ChatGPT](https://urusanku.id/alatku/prompt-chatgpt.html): 34 prompt siap isi untuk guru, skripsi, jualan, dan kerja.
 - [Kumpulan & Pembuat Pantun](https://urusanku.id/alatku/kumpulan-pantun.html): Lucu, nasihat, gombal, pembuka acara, dan buatan sendiri.
 - [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
@@ -441,6 +445,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Undian & Anak**
 
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
+- [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Peta Buta Indonesia & Dunia](https://urusanku.id/alatku/peta-buta.html): 38 provinsi, tiap pulau, tiap provinsi, sampai benua.
 - [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
 - [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
 - [Game Edukasi Anak](https://urusanku.id/alatku/game-edukasi-anak.html): 12 permainan TK dan SD: hitung, huruf, bayangan, pola.
@@ -474,6 +480,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Sambung Kata](https://urusanku.id/alatku/sambung-kata.html): Cari kata dari awalan atau akhiran, lalu main lawan komputer.
 - [Tebak Kata](https://urusanku.id/alatku/tebak-kata.html): Temukan kata rahasia dalam enam tebakan, ada kata harian.
 - [Tebak Emoji](https://urusanku.id/alatku/tebak-emoji.html): Tebak kata, makanan, peribahasa, dan cerita dari gambar.
+- [Tebak Provinsi Indonesia](https://urusanku.id/alatku/tebak-provinsi.html): Ketuk provinsinya di peta, atau tebak ibu kotanya.
 - [Tebak Bendera Negara](https://urusanku.id/alatku/tebak-bendera.html): Kuis bendera, nama negara, dan ibu kota sedunia.
 - [Tebak-Tebakan Lucu](https://urusanku.id/alatku/tebak-tebakan.html): 150 tebakan receh, logika, dan gombal beserta jawabannya.
 - [Truth or Dare](https://urusanku.id/alatku/truth-or-dare.html): Botol putar dan 288 kartu truth or dare bahasa Indonesia.
@@ -547,6 +554,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Info & Layanan**
 
+- [38 Provinsi & Ibu Kotanya](https://urusanku.id/alatku/daftar-provinsi.html): Peta, ibu kota, luas, penduduk, dan jumlah kabupatennya.
 - [Cuaca Hari Ini](https://urusanku.id/alatku/cuaca-hari-ini.html): Prakiraan per jam dan sembilan hari untuk 514 kota.
 - [Gempa Terkini BMKG](https://urusanku.id/alatku/gempa-terkini.html): Info gempa hari ini, petanya, dan jaraknya dari kotamu.
 - [Titik Koordinat Lokasi](https://urusanku.id/alatku/koordinat-lokasi.html): Lihat koordinatmu sekarang dan ubah formatnya.
