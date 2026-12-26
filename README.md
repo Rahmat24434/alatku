@@ -1,6 +1,6 @@
 # Alatku
 
-504 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+519 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -82,6 +82,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Usaha & Excel**
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
+- [Absensi QR Code](https://urusanku.id/alatku/absensi-qr.html): Kartu QR, pindai lewat kamera, rekap ke Excel.
+- [Buku Tamu Digital](https://urusanku.id/alatku/buku-tamu.html): Untuk kantor, sekolah, dan pernikahan. Ada tanda tangan.
+- [Aplikasi Nomor Antrian](https://urusanku.id/alatku/nomor-antrian.html): Ambil nomor, panggil dengan suara, dan layar untuk TV.
 - [Catatan Keuangan](https://urusanku.id/alatku/catatan-keuangan.html): Catat uang masuk dan keluar, lengkap dengan anggaran.
 - [Template Excel Gratis](https://urusanku.id/alatku/template-excel.html): 25 template dengan rumus otomatis, langsung unduh.
 - [Template Keuangan Excel](https://urusanku.id/alatku/template-keuangan-excel.html): Pemasukan, pengeluaran, kas, dan laporan laba rugi.
@@ -129,6 +132,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Foto Jadi Sketsa](https://urusanku.id/alatku/foto-ke-sketsa.html): Ubah foto jadi gambar pensil atau garis tinta.
 - [Buat Meme](https://urusanku.id/alatku/buat-meme.html): Teks atas bawah gaya meme di gambar apa pun.
 - [Buat GIF dari Foto](https://urusanku.id/alatku/buat-gif.html): Beberapa foto jadi satu animasi bergerak.
+- [Cetak Poster dari Kertas A4](https://urusanku.id/alatku/cetak-poster-besar.html): Gambar besar dibagi ke banyak lembar A4, lalu ditempel.
+- [Cetak Huruf Besar](https://urusanku.id/alatku/cetak-huruf-besar.html): Tulisan dekorasi satu huruf per lembar, atau jadi bendera.
 - [Foto Polaroid Siap Cetak](https://urusanku.id/alatku/foto-polaroid.html): Susun foto polaroid di kertas A4 dengan tulisan.
 - [Susun Foto untuk Dicetak](https://urusanku.id/alatku/cetak-foto.html): Isi satu lembar A4 dengan foto 2R, 3R, 4R, atau 3×4.
 - [Kode Warna & Palet](https://urusanku.id/alatku/kode-warna.html): Ambil warna dari foto, dapatkan HEX, RGB, HSL, dan CMYK.
@@ -259,11 +264,15 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
 - [Susunan Acara & Teks MC](https://urusanku.id/alatku/susunan-acara.html): Rundown dan naskah pembawa acara untuk 21 jenis acara.
 - [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
+- [Kumpulan & Pembuat Pantun](https://urusanku.id/alatku/kumpulan-pantun.html): Lucu, nasihat, gombal, pembuka acara, dan buatan sendiri.
 - [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
 - [Kumpulan Ucapan](https://urusanku.id/alatku/kumpulan-ucapan.html): Wisuda, kelahiran, terima kasih, maaf, dan semangat.
 - [Ucapan Ulang Tahun](https://urusanku.id/alatku/ucapan-ulang-tahun.html): Untuk teman, pacar, orang tua, anak, dan atasan.
 - [Nama Bayi dan Artinya](https://urusanku.id/alatku/nama-bayi.html): Cari, rangkai, dan periksa nama dari 403 nama beserta artinya.
+- [Ide Nama Usaha](https://urusanku.id/alatku/nama-usaha.html): Islami, Jawa, modern, atau lucu, lengkap dengan artinya.
+- [Ide Nama Grup WA](https://urusanku.id/alatku/nama-grup-wa.html): Keluarga, sahabat, kelas, kantor, dan yang kocak.
+- [Ide Nama Kucing](https://urusanku.id/alatku/nama-kucing.html): Jantan, betina, oren, islami, dan yang lucu.
 - [Ide Username Keren](https://urusanku.id/alatku/username-keren.html): Untuk Roblox, TikTok, Instagram, dan game, sesuai aturannya.
 - [Nama FF & ML Keren](https://urusanku.id/alatku/nama-ff-keren.html): Buat nama game keren dengan simbol dan huruf unik.
 - [Simbol Copy Paste](https://urusanku.id/alatku/simbol-copy-paste.html): Centang, panah, bintang, hati, matematika, dan kaomoji.
@@ -277,6 +286,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Aksara Bali](https://urusanku.id/alatku/aksara-bali.html): Tulisan Latin ke aksara Bali dan sebaliknya.
 - [Aksara Sunda](https://urusanku.id/alatku/aksara-sunda.html): Tulisan Latin ke aksara Sunda baku dan sebaliknya.
 - [Aksara Lontara](https://urusanku.id/alatku/aksara-lontara.html): Tulisan Latin ke aksara Bugis dan Makassar.
+- [Nama Kamu dalam Bahasa Lain](https://urusanku.id/alatku/nama-dalam-bahasa.html): Jepang, Korea, Arab, Mandarin, dan Rusia.
+- [Irregular Verb dan Artinya](https://urusanku.id/alatku/irregular-verb.html): V1, V2, V3 lengkap dengan arti, suara, dan latihan.
 - [Nulis Online](https://urusanku.id/alatku/nulis-online.html): Ubah ketikan jadi tulisan tangan di kertas bergaris.
 - [Pembuat Daftar Pustaka](https://urusanku.id/alatku/daftar-pustaka.html): Format APA, Harvard, MLA, Chicago, dan IEEE.
 - [Hitung Kata](https://urusanku.id/alatku/hitung-kata.html): Jumlah kata, karakter, kalimat, dan waktu baca.
@@ -321,6 +332,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Hitung Patungan (Split Bill)](https://urusanku.id/alatku/split-bill.html): Bagi tagihan makan sesuai pesanan, lengkap dengan pajak.
 - [Kalkulator BMI / IMT](https://urusanku.id/alatku/kalkulator-bmi.html): Cek indeks massa tubuh dewasa menurut Kemenkes.
 - [Kalkulator Cicilan & Pinjaman](https://urusanku.id/alatku/kalkulator-cicilan.html): Cicilan per bulan dengan bunga flat, anuitas, atau efektif.
+- [Simulasi Kredit Motor](https://urusanku.id/alatku/simulasi-kredit-motor.html): Angsuran, total bayar, dan bunga asli dari brosur.
+- [Simulasi Kredit Mobil](https://urusanku.id/alatku/simulasi-kredit-mobil.html): Angsuran 1 sampai 5 tahun, lengkap dengan bayar pertama.
 - [Simulasi KUR 2026](https://urusanku.id/alatku/simulasi-kur.html): Tabel angsuran KUR 5 juta sampai 500 juta per bulan.
 - [Kalkulator Token Listrik](https://urusanku.id/alatku/kalkulator-token-listrik.html): Token 50 ribu, 100 ribu, atau 200 ribu dapat berapa kWh.
 - [Kalkulator Weton Jawa](https://urusanku.id/alatku/kalkulator-weton.html): Weton, neptu, wuku, dan hitungan jodoh.
@@ -432,6 +445,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
 - [Game Edukasi Anak](https://urusanku.id/alatku/game-edukasi-anak.html): 12 permainan TK dan SD: hitung, huruf, bayangan, pola.
 - [Belajar Membaca Anak](https://urusanku.id/alatku/belajar-membaca.html): Suku kata bersuara, kata bergambar, dan lembar PDF.
+- [Belajar Hiragana dan Katakana](https://urusanku.id/alatku/belajar-hiragana.html): Tabel lengkap, urutan goresan, kuis, dan lembar tulis.
 - [Lembar Kerja Anak TK](https://urusanku.id/alatku/lembar-kerja-anak.html): Buat lembar latihan TK dan PAUD, langsung jadi PDF.
 - [Mewarnai Gambar](https://urusanku.id/alatku/mewarnai-gambar.html): Ratusan gambar untuk diwarnai di layar atau dicetak.
 - [Menebalkan Huruf Hijaiyah](https://urusanku.id/alatku/menebalkan-huruf-hijaiyah.html): Lembar latihan alif sampai ya, harakat, dan huruf sambung.
@@ -484,6 +498,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Kalender Jawa 2027](https://urusanku.id/alatku/kalender-jawa-2027.html): Weton, pasaran, tanggal Jawa, wuku, dan libur nasional.
 - [Kalender Bali 2027](https://urusanku.id/alatku/kalender-bali-2027.html): Galungan, Kuningan, purnama, tilem, tumpek, dan wuku.
+- [Bel Sekolah Otomatis](https://urusanku.id/alatku/bel-sekolah.html): Jadwal tiap hari, bunyi bel, dan pengumuman suara.
 - [Stopwatch Online](https://urusanku.id/alatku/stopwatch.html): Hitung waktu dengan catatan putaran.
 - [Timer Online](https://urusanku.id/alatku/timer.html): Hitung mundur 1, 5, 10, 25 menit dengan bunyi.
 - [Jam Sekarang](https://urusanku.id/alatku/jam-online.html): Jam WIB, WITA, WIT, dan kota dunia.
