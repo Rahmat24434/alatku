@@ -22,6 +22,8 @@
     return out;
   }
 
+  A.aksaraPecah = pecah;
+
   /* ---------- aksara Jawa ---------- */
   var JK = { h: 'ꦲ', n: 'ꦤ', c: 'ꦕ', r: 'ꦫ', k: 'ꦏ', d: 'ꦢ', t: 'ꦠ', s: 'ꦱ', w: 'ꦮ', l: 'ꦭ', p: 'ꦥ', dh: 'ꦝ', j: 'ꦗ', y: 'ꦪ', ny: 'ꦚ', m: 'ꦩ', g: 'ꦒ', b: 'ꦧ', th: 'ꦛ', ng: 'ꦔ', f: 'ꦥ꦳', v: 'ꦮ꦳', z: 'ꦗ꦳', kh: 'ꦏ꦳', gh: 'ꦒ꦳', q: 'ꦏ', x: 'ꦏ꧀ꦱ' };
   var JV = { a: '', i: 'ꦶ', u: 'ꦸ', 'é': 'ꦺ', e: 'ꦼ', o: 'ꦺꦴ' };
@@ -160,9 +162,10 @@
         baris.forEach(function (b, i) { x.fillText(b, 800, 40 + uk * 1.1 + i * uk * 2.2); });
         A.toBlob(c, 'image/png').then(function (b) { A.save(b, id + '.png'); });
       }
-      lukis();
+      lukis(); if (opsi && opsi.siap) opsi.siap(lukis);
     });
   }
+  A.halamanAksara = halamanAksara;
   halamanAksara('aksara-jawa', A.keJawa, A.dariJawa);
   halamanAksara('aksara-sunda', A.keSunda, A.dariSunda);
 

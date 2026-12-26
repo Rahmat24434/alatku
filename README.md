@@ -1,6 +1,6 @@
 # Alatku
 
-478 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+486 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -204,7 +204,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
 - [Amplop Lebaran Siap Cetak](https://urusanku.id/alatku/amplop-lebaran.html): Template amplop THR anak, dewasa, dan angpao Imlek. Gunting, lipat, lem.
 - [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
-- [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal kelas, piket, dan absen yang lucu, tinggal isi dan cetak.
+- [Jadwal Piket & Daftar Hadir](https://urusanku.id/alatku/jadwal-piket.html): Template piket kelas, absen, dan planner yang lucu.
 - [Template CV](https://urusanku.id/alatku/template-cv.html): CV dua kolom, estetik, berfoto, dan polos ramah ATS.
 - [Tulisan Tempel Siap Cetak](https://urusanku.id/alatku/tulisan-tempel.html): Dilarang parkir, area CCTV, tutup pintu, WiFi, toilet, dan toko tutup.
 - [Infografis APBDes](https://urusanku.id/alatku/infografis-apbdes.html): Pendapatan dan belanja desa jadi baliho yang mudah dibaca warga.
@@ -267,6 +267,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Ucapan Pernikahan](https://urusanku.id/alatku/ucapan-pernikahan.html): Selamat menikah untuk sahabat, rekan, dan atasan.
 - [Ucapan Duka Cita](https://urusanku.id/alatku/ucapan-duka-cita.html): Belasungkawa yang sopan untuk semua agama.
 - [Ucapan Idul Fitri 1448 H](https://urusanku.id/alatku/ucapan-idul-fitri.html): Selamat Lebaran 2027, resmi, akrab, dan lucu.
+- [Arab Melayu (Jawi)](https://urusanku.id/alatku/arab-melayu.html): Tulisan Latin ke Arab Melayu dan sebaliknya.
+- [Aksara Jawa](https://urusanku.id/alatku/aksara-jawa.html): Tulisan Latin ke aksara Jawa dan sebaliknya.
+- [Aksara Bali](https://urusanku.id/alatku/aksara-bali.html): Tulisan Latin ke aksara Bali dan sebaliknya.
+- [Aksara Sunda](https://urusanku.id/alatku/aksara-sunda.html): Tulisan Latin ke aksara Sunda baku dan sebaliknya.
+- [Aksara Lontara](https://urusanku.id/alatku/aksara-lontara.html): Tulisan Latin ke aksara Bugis dan Makassar.
 - [Nulis Online](https://urusanku.id/alatku/nulis-online.html): Ubah ketikan jadi tulisan tangan di kertas bergaris.
 - [Pembuat Daftar Pustaka](https://urusanku.id/alatku/daftar-pustaka.html): Format APA, Harvard, MLA, Chicago, dan IEEE.
 - [Hitung Kata](https://urusanku.id/alatku/hitung-kata.html): Jumlah kata, karakter, kalimat, dan waktu baca.
@@ -277,8 +282,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Ubah 08 Jadi 62](https://urusanku.id/alatku/ubah-08-jadi-62.html): Rapikan daftar nomor HP, buang yang ganda, simpan ke kontak.
 - [Bandingkan Dua Teks](https://urusanku.id/alatku/bandingkan-teks.html): Lihat kata yang berubah antara dua versi tulisan.
 - [Lorem Ipsum & Teks Contoh](https://urusanku.id/alatku/lorem-ipsum.html): Teks pengisi Latin atau bahasa Indonesia.
-- [Aksara Jawa](https://urusanku.id/alatku/aksara-jawa.html): Tulisan Latin ke aksara Jawa dan sebaliknya.
-- [Aksara Sunda](https://urusanku.id/alatku/aksara-sunda.html): Tulisan Latin ke aksara Sunda baku dan sebaliknya.
 - [Keyboard Arab Online](https://urusanku.id/alatku/keyboard-arab.html): Ketik huruf Arab dan harakat tanpa pasang keyboard.
 - [Sandi Morse](https://urusanku.id/alatku/sandi-morse.html): Teks ke Morse dan sebaliknya, lengkap dengan bunyi.
 - [Sandi Pramuka](https://urusanku.id/alatku/sandi-pramuka.html): Sandi kotak, rumput, semaphore, AN, AZ, dan angka.
@@ -287,6 +290,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Kalkulator**
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
+- [Kalkulator Fisika](https://urusanku.id/alatku/kalkulator-fisika.html): 84 rumus fisika SMP dan SMA, lengkap dengan langkahnya.
+- [Shio 2027 & Ciong](https://urusanku.id/alatku/shio-2027.html): Cek shiomu cocok atau ciong di tahun Kambing Api.
 - [Kalori Makanan](https://urusanku.id/alatku/kalori-makanan.html): 222 makanan Indonesia, per porsi dan per 100 gram.
 - [Kalkulator Siklus Haid](https://urusanku.id/alatku/kalkulator-haid.html): Rata-rata siklus, haid berikutnya, dan telat berapa hari.
 - [Rencana Pelunasan Utang](https://urusanku.id/alatku/pelunasan-utang.html): Urutan bayar tercepat, kapan lunas, dan bunga yang dihemat.
@@ -409,6 +414,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Undian & Anak**
 
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
+- [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
+- [Game Edukasi Anak](https://urusanku.id/alatku/game-edukasi-anak.html): 12 permainan TK dan SD: hitung, huruf, bayangan, pola.
+- [Belajar Membaca Anak](https://urusanku.id/alatku/belajar-membaca.html): Suku kata bersuara, kata bergambar, dan lembar PDF.
 - [Lembar Kerja Anak TK](https://urusanku.id/alatku/lembar-kerja-anak.html): Buat lembar latihan TK dan PAUD, langsung jadi PDF.
 - [Mewarnai Gambar](https://urusanku.id/alatku/mewarnai-gambar.html): Ratusan gambar untuk diwarnai di layar atau dicetak.
 - [Menebalkan Huruf Hijaiyah](https://urusanku.id/alatku/menebalkan-huruf-hijaiyah.html): Lembar latihan alif sampai ya, harakat, dan huruf sambung.
