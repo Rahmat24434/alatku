@@ -1,6 +1,6 @@
 # Alatku
 
-500 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+504 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -43,6 +43,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Dokumen & Arsip**
 
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
+- [Teks AI ke Word](https://urusanku.id/alatku/markdown-ke-word.html): Rapikan jawaban ChatGPT dan Gemini jadi Word, lengkap tabel dan rumus.
 - [JPG ke Word](https://urusanku.id/alatku/jpg-ke-word.html): Foto atau scan jadi Word, susunannya ikut.
 - [Word ke JPG](https://urusanku.id/alatku/word-ke-jpg.html): Tiap halaman Word jadi gambar JPG atau PNG.
 - [Nomor Halaman Word](https://urusanku.id/alatku/nomor-halaman-word.html): Romawi di depan, angka mulai BAB I, otomatis.
@@ -256,6 +257,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Teks & Tulisan**
 
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
+- [Susunan Acara & Teks MC](https://urusanku.id/alatku/susunan-acara.html): Rundown dan naskah pembawa acara untuk 21 jenis acara.
 - [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
 - [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
@@ -426,6 +428,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Undian & Anak**
 
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
+- [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
 - [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
 - [Game Edukasi Anak](https://urusanku.id/alatku/game-edukasi-anak.html): 12 permainan TK dan SD: hitung, huruf, bayangan, pola.
 - [Belajar Membaca Anak](https://urusanku.id/alatku/belajar-membaca.html): Suku kata bersuara, kata bergambar, dan lembar PDF.
@@ -454,6 +457,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Solitaire](https://urusanku.id/alatku/solitaire.html): Klondike klasik, setiap soal pasti bisa diselesaikan.
 - [Spider Solitaire](https://urusanku.id/alatku/spider-solitaire.html): Dua dek kartu, pilih satu, dua, atau empat jenis.
 - [FreeCell](https://urusanku.id/alatku/freecell.html): Solitaire adu strategi, semua kartu terbuka.
+- [Sambung Kata](https://urusanku.id/alatku/sambung-kata.html): Cari kata dari awalan atau akhiran, lalu main lawan komputer.
 - [Tebak Kata](https://urusanku.id/alatku/tebak-kata.html): Temukan kata rahasia dalam enam tebakan, ada kata harian.
 - [Tebak Emoji](https://urusanku.id/alatku/tebak-emoji.html): Tebak kata, makanan, peribahasa, dan cerita dari gambar.
 - [Tebak Bendera Negara](https://urusanku.id/alatku/tebak-bendera.html): Kuis bendera, nama negara, dan ibu kota sedunia.
