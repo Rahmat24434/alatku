@@ -1,6 +1,6 @@
 # Alatku
 
-402 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+411 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -121,6 +121,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Photobooth Web](https://urusanku.id/alatku/photobooth.html): Foto strip dari kamera laptop atau HP, lengkap dengan bingkai.
 - [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
 - [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 388 template.
@@ -216,9 +217,12 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Hapus Suara Video](https://urusanku.id/alatku/hapus-suara-video.html): Bisukan video tanpa mengubah gambarnya.
 - [Hapus Vokal Lagu](https://urusanku.id/alatku/hapus-vokal.html): Lagu jadi karaoke, atau ambil vokalnya saja.
 - [Audio ke Teks (Transkrip)](https://urusanku.id/alatku/transkrip-audio.html): Rekaman rapat, wawancara, atau video jadi tulisan.
+- [Piano Online](https://urusanku.id/alatku/piano-online.html): Main piano dari keyboard atau layar sentuh, dengan do re mi.
+- [Stem Gitar Online](https://urusanku.id/alatku/stem-gitar.html): Setel gitar, bass, ukulele, atau biola lewat mikrofon.
 - [Kompres MP3](https://urusanku.id/alatku/kompres-mp3.html): Perkecil ukuran lagu atau rekaman, bisa sampai target MB.
 - [Rekam Suara](https://urusanku.id/alatku/rekam-suara.html): Perekam suara online, simpan MP3 atau WAV.
 - [Rekam Layar](https://urusanku.id/alatku/rekam-layar.html): Rekam layar laptop dengan suara, hasilnya MP4.
+- [Rekam Video](https://urusanku.id/alatku/rekam-video.html): Rekam lewat kamera laptop atau HP, simpan MP4.
 - [Suara ke Teks](https://urusanku.id/alatku/suara-ke-teks.html): Ketik pakai suara dalam bahasa Indonesia.
 - [Teks ke Suara](https://urusanku.id/alatku/teks-ke-suara.html): Teks dibacakan dalam bahasa Indonesia.
 - [Putar Video](https://urusanku.id/alatku/putar-video.html): Betulkan video yang miring, terbalik, atau seperti cermin.
@@ -226,7 +230,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Nada Dering](https://urusanku.id/alatku/nada-dering.html): Potong lagu jadi nada dering Android dan iPhone.
 - [Ubah Tempo dan Nada Lagu](https://urusanku.id/alatku/ubah-tempo-lagu.html): Percepat atau pelankan lagu, naik atau turunkan nadanya.
 - [Perbesar Volume MP3](https://urusanku.id/alatku/perbesar-volume-mp3.html): Keraskan rekaman yang pelan, tambah bas, tanpa pecah.
-- [Rekam Video](https://urusanku.id/alatku/rekam-video.html): Rekam lewat kamera laptop atau HP, simpan MP4.
 
 **Teks & Tulisan**
 
@@ -260,6 +263,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Kalkulator**
 
+- [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
 - [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
 - [Hitung Umur & Tanggal](https://urusanku.id/alatku/hitung-umur.html): Umur per tanggal tertentu, selisih hari, dan hari kerja.
 - [Kalkulator Persen & Diskon](https://urusanku.id/alatku/kalkulator-persen.html): Hitung persen, diskon, dan kenaikan harga.
@@ -384,13 +388,15 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Game & Kuis**
 
+- [Truth or Dare](https://urusanku.id/alatku/truth-or-dare.html): Botol putar dan 288 kartu truth or dare bahasa Indonesia.
+- [Kartu Deep Talk](https://urusanku.id/alatku/deep-talk.html): Pertanyaan untuk ngobrol lebih dalam, satu kartu satu topik.
 - [Tarik Tambang Matematika](https://urusanku.id/alatku/tarik-tambang-matematika.html): Dua tim adu cepat berhitung, talinya ikut tertarik.
 - [Tarik Tambang Kuis](https://urusanku.id/alatku/tarik-tambang-kuis.html): Cerdas cermat dua tim, soalnya bisa buatan sendiri.
 - [Ular Tangga](https://urusanku.id/alatku/ular-tangga.html): 1 sampai 6 pemain, papannya baru setiap main, bisa pakai soal.
 - [Mancing Kata](https://urusanku.id/alatku/mancing-kata.html): Pancing ikan yang membawa kata, huruf, atau angka yang tepat.
-- [Puzzle Foto](https://urusanku.id/alatku/puzzle-foto.html): Ubah fotomu jadi puzzle 12 sampai 150 keping.
 - [Buat Kuis Online](https://urusanku.id/alatku/buat-kuis.html): Tulis soal, bagikan tautannya, nilai langsung keluar.
 - [Belajar Mengetik 10 Jari](https://urusanku.id/alatku/belajar-mengetik.html): 20 pelajaran bertahap dan game kata jatuh.
+- [Puzzle Foto](https://urusanku.id/alatku/puzzle-foto.html): Ubah fotomu jadi puzzle 12 sampai 150 keping.
 
 **Waktu**
 
@@ -404,17 +410,20 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Hitung Mundur Tanggal](https://urusanku.id/alatku/hitung-mundur.html): Berapa hari lagi menuju Lebaran, ujian, atau acaramu.
 - [Tanggal Hijriah & Jawa Hari Ini](https://urusanku.id/alatku/tanggal-hari-ini.html): Masehi, Hijriah, pasaran Jawa, dan minggu ke berapa.
 
-**Tes Perangkat**
+**Tes Online**
 
 - [Tes Kecepatan Internet](https://urusanku.id/alatku/tes-kecepatan-internet.html): Ukur unduhan, unggahan, dan ping WiFi atau kuota.
+- [Tes Buta Warna](https://urusanku.id/alatku/tes-buta-warna.html): Tebak angka di balik titik warna, hasilnya langsung keluar.
 - [Cek Alamat IP Saya](https://urusanku.id/alatku/cek-ip.html): IP publik, penyedia internet, dan perkiraan lokasi.
 - [Tes Keyboard](https://urusanku.id/alatku/tes-keyboard.html): Cek tombol laptop yang rusak atau macet.
 - [Tes Mouse](https://urusanku.id/alatku/tes-mouse.html): Cek klik kiri, kanan, scroll, dan klik ganda.
 - [Tes CPS](https://urusanku.id/alatku/tes-cps.html): Berapa klik per detik kecepatan jarimu.
+- [Tes Reaksi](https://urusanku.id/alatku/tes-reaksi.html): Ukur kecepatan reaksimu dalam milidetik.
 - [Tes Layar](https://urusanku.id/alatku/tes-layar.html): Cek dead pixel dan bagian layar sentuh yang mati.
-- [Tes Refresh Rate (Hz)](https://urusanku.id/alatku/tes-refresh-rate.html): Cek layar 60, 90, 120, atau 144 Hz.
-- [Tes Mikrofon](https://urusanku.id/alatku/tes-mikrofon.html): Cek mic laptop atau headset sebelum rapat.
 - [Tes Kamera](https://urusanku.id/alatku/tes-kamera.html): Cek webcam laptop atau kamera HP.
+- [Tes Mikrofon](https://urusanku.id/alatku/tes-mikrofon.html): Cek mic laptop atau headset sebelum rapat.
+- [Kompas Online](https://urusanku.id/alatku/kompas-online.html): Arah mata angin dan kiblat dari sensor HP.
+- [Tes Refresh Rate (Hz)](https://urusanku.id/alatku/tes-refresh-rate.html): Cek layar 60, 90, 120, atau 144 Hz.
 - [Tes Speaker Kiri Kanan](https://urusanku.id/alatku/tes-speaker.html): Cek speaker, headset, dan nada 20-20.000 Hz.
 - [Suara Pengeluar Air Speaker](https://urusanku.id/alatku/keluarkan-air-speaker.html): Getaran untuk mendorong air dari speaker HP.
 - [Tes Pendengaran](https://urusanku.id/alatku/tes-pendengaran.html): Nada tertinggi yang masih kamu dengar.
