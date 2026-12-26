@@ -1,0 +1,83 @@
+// Kalkulator dapur, tani, dan rumah (assets/k-dapur.js).
+import fs from 'node:fs';
+import vm from 'node:vm';
+import { tbl } from './10-uang.mjs';
+const c = vm.createContext({ console }); c.window = c; c.globalThis = c;
+for (const f of ['kalk.js', 'k-dapur.js']) vm.runInContext(fs.readFileSync(new URL('../../assets/' + f, import.meta.url), 'utf8'), c);
+const A = c.Alatku, n1 = (x) => A.fmt(x, x < 100 ? 1 : 0);
+const TK = tbl(['Bahan', '1 sdt', '1 sdm', '1 cup', '100 gram'], A.BAHAN.map(([n, g]) => [n, n1(g / 48) + ' g', n1(g / 16) + ' g', n1(g) + ' g', A.takar(100 / (g / 16)).replace('sekitar ', '') + ' sdm']));
+const K = (id, x) => ({ id, cat: 'hit', kalk: id, ...x });
+export default [
+  K('konversi-takaran', {
+    ikon: 'cooking-pot', name: 'Konversi Takaran Resep', short: 'Sendok makan dan cup ke gram untuk 32 bahan.', kata: '1 sendok makan berapa gram 1 sdm berapa gram 1 sendok teh berapa gram 1 cup berapa gram 250 gram berapa sendok makan takaran sendok makan tepung terigu gula pasir margarin minyak konversi takaran kue',
+    title: '1 Sendok Makan Berapa Gram? Konversi Sdm, Sdt, Cup ke Gram', desc: 'Ubah sendok makan, sendok teh, cup, dan gelas ke gram atau sebaliknya untuk tepung, gula, margarin, minyak, susu, dan bahan kue lain. Lengkap dengan tabelnya.',
+    isi: `<h2>Tabel takaran sendok ke gram</h2><p>Semua sendok diratakan. Satu sendok makan sama dengan tiga sendok teh, dan satu cup sama dengan 16 sendok makan.</p>${TK}<h2>Menakar tanpa timbangan</h2><ul><li>Sendoki tepung ke sendok atau cup, lalu ratakan dengan punggung pisau. Jangan ditekan.</li><li>Gula merah sisir justru dipadatkan saat ditakar.</li><li>Untuk cairan, letakkan gelas takar di meja dan lihat sejajar dengan mata.</li><li>Satu butir telur ayam sedang beratnya sekitar 50 gram tanpa kulit.</li></ul>`,
+    how: ['Isi jumlah dan pilih takarannya.', 'Pilih bahannya, karena berat satu sendok tiap bahan berbeda.', 'Lihat hasilnya dalam gram, sendok, cup, dan ml.'],
+    faq: [['1 sendok makan gula berapa gram?', 'Sekitar 12,5 gram kalau diratakan. Kalau munjung bisa 20 gram lebih.'], ['250 gram tepung terigu berapa sendok makan?', 'Sekitar 32 sendok makan rata, atau 2 cup.'], ['1 ons berapa gram?', '100 gram. Hati-hati dengan resep luar negeri, karena 1 ounce (oz) di sana 28,35 gram.'], ['Kenapa angkanya berbeda dari situs lain?', 'Kepadatan tepung dan gula tergantung merek dan cara menakarnya, jadi selisih 10% itu wajar.']],
+    terkait: ['skala-resep', 'kalori-makanan', 'konversi-berat', 'konversi-volume', 'hpp-makanan'],
+  }),
+  K('skala-resep', {
+    ikon: 'chef-hat', name: 'Skala Resep & Loyang', short: 'Sesuaikan semua bahan ke jumlah porsi atau ukuran loyangmu.', kata: 'konversi loyang ukuran loyang 20 ke 24 menghitung resep untuk loyang berbeda mengubah porsi resep kalikan resep takaran kue bolu brownies loyang bulat ke kotak',
+    title: 'Konversi Ukuran Loyang dan Porsi Resep Otomatis', desc: 'Tempel bahan resepnya, lalu semua takaran disesuaikan ke ukuran loyang atau jumlah porsi yang kamu mau. Bisa dari loyang bulat ke persegi atau sebaliknya.',
+    isi: `<h2>Perbandingan loyang bulat</h2>${tbl(['Dari', 'Ke 18 cm', 'Ke 20 cm', 'Ke 22 cm', 'Ke 24 cm', 'Ke 26 cm'], [16, 18, 20, 22, 24].map((a) => [a + ' cm', ...[18, 20, 22, 24, 26].map((b) => '× ' + A.fmt(b * b / a / a, 2))]))}<h2>Loyang persegi yang setara dengan bulat</h2>${tbl(['Loyang bulat', 'Loyang persegi yang mendekati'], [[18, 16], [20, 18], [22, 20], [24, 22], [26, 23]].map(([a, b]) => [a + ' cm', b + ' × ' + b + ' cm']))}<p>Perbandingannya memakai luas alas, dengan anggapan tinggi adonannya sama.</p>`,
+    how: ['Pilih mau menyesuaikan porsi atau loyang.', 'Isi ukuran di resep dan ukuran yang kamu punya.', 'Tempel daftar bahannya, lalu salin hasilnya.'],
+    faq: [['Hasil telurnya pecahan, bagaimana?', 'Kocok satu telur lalu ambil sebagian, atau bulatkan ke angka terdekat dan kurangi sedikit cairannya.'], ['Apakah suhu ovennya ikut berubah?', 'Umumnya tetap. Loyang lebih besar perlu waktu sedikit lebih lama, loyang kecil lebih cepat matang.'], ['Bisa untuk masakan, bukan kue?', 'Bisa. Pilih <strong>Jumlah porsi</strong>. Untuk garam dan cabai, tambah sedikit demi sedikit sambil dicicipi.']],
+    terkait: ['konversi-takaran', 'hpp-makanan', 'kalkulator-harga-jual', 'kalori-makanan'],
+  }),
+  K('kalkulator-berat-sapi', {
+    ikon: 'beef', name: 'Kalkulator Berat Sapi', short: 'Berat sapi dan kambing dari lingkar dada, tanpa timbangan.', kata: 'cara menghitung berat sapi dengan meteran rumus lingkar dada schoorl winter menghitung bobot sapi kambing kurban karkas daging harga sapi per kg hidup',
+    title: 'Kalkulator Berat Sapi dan Kambing dari Lingkar Dada', desc: 'Hitung bobot sapi, kambing, atau domba dari lingkar dada dan panjang badan dengan rumus Winter, Schoorl, dan Denmark. Ada perkiraan karkas, daging, dan harganya.',
+    isi: `<h2>Cara mengukur dengan meteran</h2><ol><li>Pastikan ternak berdiri tegak di tempat datar dan kepalanya menghadap ke depan.</li><li>Lingkarkan pita ukur tepat di belakang kaki depan. Itulah lingkar dada.</li><li>Ukur panjang badan dari tonjolan bahu sampai tulang duduk di pangkal ekor.</li></ol><h2>Perkiraan berat sapi dari lingkar dada saja</h2>${tbl(['Lingkar dada', 'Berat (rumus Schoorl)', 'Perkiraan karkas 50%'], [120, 130, 140, 150, 160, 170, 180, 190, 200].map((d) => { const b = (d + 22) ** 2 / 100; return [d + ' cm', A.fmt(b, 0) + ' kg', A.fmt(b / 2, 0) + ' kg']; }))}<h2>Untuk hewan kurban</h2><p>Sapi yang sah untuk kurban berumur minimal dua tahun, kambing satu tahun, dan domba enam bulan sampai satu tahun, serta sehat dan tidak cacat. Berat hanya membantu memperkirakan jumlah dagingnya.</p>`,
+    how: ['Pilih sapi atau kambing.', 'Isi lingkar dada dan panjang badan dalam cm.', 'Isi harga per kg berat hidup kalau ingin memperkirakan harganya.'],
+    faq: [['Seberapa tepat hasilnya?', 'Biasanya meleset 5 sampai 10%, tergantung jenis sapi dan kegemukannya.'], ['Rumus mana yang dipakai?', 'Kalau panjang badan diisi, dipakai rumus Winter karena lebih teliti. Kalau tidak, diambil rata-rata Schoorl dan Denmark.'], ['Berapa daging dari sapi 300 kg?', 'Karkasnya sekitar 150 kg, dan daging tanpa tulangnya kira-kira 110 kg.']],
+    terkait: ['kalkulator-panen-padi', 'jarak-tanam', 'konversi-berat', 'kalkulator-harga-jual'],
+  }),
+  K('kalkulator-panen-padi', {
+    ikon: 'wheat', name: 'Kalkulator Panen Padi', short: 'Hasil panen dari ubinan 2,5 × 2,5 meter.', kata: 'cara menghitung ubinan padi rumus ubinan 2,5 x 2,5 hasil panen padi per hektar gkp gkg rendemen beras gabah kering panen harga gabah',
+    title: 'Kalkulator Ubinan Padi: Hasil Panen per Hektare', desc: 'Hitung hasil panen padi dari ubinan 2,5 x 2,5 meter: gabah kering panen, gabah kering giling, beras, dan nilai jualnya untuk luas sawahmu.',
+    isi: `<h2>Cara mengambil ubinan</h2><ol><li>Pilih tempat yang mewakili sawah, jangan di pinggir pematang.</li><li>Buat petak 2,5 × 2,5 meter dengan tali atau pipa.</li><li>Panen semua rumpun di dalamnya, rontokkan, bersihkan, lalu timbang gabahnya.</li><li>Ulangi di dua atau tiga tempat, lalu ambil rata-ratanya.</li></ol><h2>Dari ubinan ke ton per hektare</h2>${tbl(['Berat ubinan', 'Hasil per hektare (GKP)'], [2, 2.5, 3, 3.5, 4, 4.5, 5].map((u) => [A.fmt(u, 1) + ' kg', A.fmt(u * 1.6, 2) + ' ton']))}<p>Untuk petak 2,5 × 2,5 meter, cukup kalikan beratnya dengan 1,6 untuk mendapat ton per hektare.</p>`,
+    how: ['Timbang gabah dari petak ubinan.', 'Isi luas sawah dan kadar airnya.', 'Lihat perkiraan gabah, beras, dan nilainya.'],
+    faq: [['Apa beda GKP dan GKG?', 'GKP (gabah kering panen) masih mengandung air sekitar 20 sampai 25%. GKG (gabah kering giling) sudah dikeringkan sampai kadar air 14%.'], ['Kadar airnya tidak tahu, bagaimana?', 'Pakai 24% untuk gabah yang baru dipanen di musim kemarau, dan 26 sampai 28% di musim hujan.'], ['Berapa beras dari 1 ton gabah?', 'Dari 1 ton gabah kering giling, berasnya sekitar 640 kg.']],
+    terkait: ['jarak-tanam', 'kalkulator-berat-sapi', 'konversi-luas', 'kalkulator-bep'],
+  }),
+  K('jarak-tanam', {
+    ikon: 'sprout', name: 'Kalkulator Jarak Tanam', short: 'Jumlah pohon atau bibit dari luas lahan dan jarak tanam.', kata: 'menghitung jumlah tanaman per hektar populasi tanaman jarak tanam sawit 9x9 segitiga karet kopi kakao cabai jagung padi pisang durian bibit per hektar',
+    title: 'Kalkulator Jarak Tanam: Jumlah Pohon per Hektare', desc: 'Hitung jumlah bibit dari luas lahan dan jarak tanam, pola segi empat atau segitiga. Ada tabel jarak tanam sawit, karet, kopi, durian, cabai, jagung, dan padi.',
+    isi: `<h2>Jarak tanam yang umum dipakai</h2>${tbl(['Tanaman', 'Jarak tanam', 'Jumlah per hektare'], [['Kelapa sawit', '9 m, segitiga', 9, 9 * Math.sqrt(3) / 2], ['Karet', '3 × 6 m', 3, 6], ['Kopi robusta', '2,5 × 2,5 m', 2.5, 2.5], ['Kakao', '3 × 3 m', 3, 3], ['Durian', '10 × 10 m', 10, 10], ['Pisang', '3 × 3 m', 3, 3], ['Kelapa dalam', '9 × 9 m', 9, 9], ['Singkong', '1 × 1 m', 1, 1], ['Cabai', '60 × 70 cm', 0.6, 0.7], ['Jagung', '20 × 75 cm', 0.2, 0.75], ['Padi', '25 × 25 cm', 0.25, 0.25]].map(([n, j, a, b]) => [n, j, A.fmt(Math.floor(10000 / a / b + 1e-6), 0)]))}<p>Angka ini untuk lahan yang penuh ditanami. Jarak terbaik tetap tergantung varietas, kesuburan tanah, dan kemiringan lahan.</p>`,
+    how: ['Isi luas lahan.', 'Isi jarak tanam dan pilih polanya.', 'Lihat jumlah tanaman dan bibit yang perlu disiapkan.'],
+    faq: [['Apa bedanya pola segitiga dan segi empat?', 'Pola segitiga memuat sekitar 15% lebih banyak tanaman dengan jarak yang sama, karena barisnya selang-seling.'], ['Berapa pohon sawit per hektare?', 'Dengan jarak 9 meter pola segitiga sekitar 143 pohon.'], ['Jaraknya dalam cm, bagaimana?', 'Ubah ke meter. 25 cm ditulis 0,25.']],
+    terkait: ['kalkulator-panen-padi', 'konversi-luas', 'luas-bangun-datar', 'kalkulator-berat-sapi'],
+  }),
+  K('kalkulator-tetesan-infus', {
+    ikon: 'droplet', name: 'Kalkulator Tetesan Infus', short: 'Tetes per menit dan lama habisnya cairan infus.', kata: 'rumus menghitung tetesan infus tpm tetes per menit makro mikro 500 ml 8 jam berapa tetes infus habis berapa jam perawat faktor tetes',
+    title: 'Kalkulator Tetesan Infus: TPM Makro dan Mikro', desc: 'Hitung tetes per menit infus makro dan mikro dari volume dan waktu, atau berapa jam infus habis. Lengkap dengan rumus dan tabel untuk mahasiswa keperawatan.',
+    isi: `<h2>Rumus tetesan infus</h2><p>Tetes per menit = volume (ml) × faktor tetes ÷ (waktu dalam jam × 60).</p><h2>Tabel tetesan infus 500 ml</h2>${tbl(['Habis dalam', 'Makro 20', 'Makro 15', 'Mikro 60'], [4, 6, 8, 10, 12, 24].map((j) => [j + ' jam', ...[20, 15, 60].map((k) => A.fmt(500 * k / j / 60, 0) + ' tpm')]))}<h2>Faktor tetes</h2><p>Selang makro di Indonesia umumnya 20 tetes per ml, ada juga yang 15. Selang mikro 60 tetes per ml dan dipakai untuk anak atau cairan yang harus sangat teliti. Selalu lihat angka di kemasannya.</p>`,
+    how: ['Pilih yang dicari, tetes per menit atau lama habis.', 'Isi volume, waktu, dan faktor tetesnya.', 'Hitung tetesan selama 15 detik untuk mengatur klemnya.'],
+    faq: [['500 ml habis 8 jam berapa tetes?', 'Dengan selang makro 20 tetes/ml, sekitar 21 tetes per menit.'], ['Bolehkah mengatur infus sendiri di rumah?', 'Jangan mengubah kecepatan infus tanpa arahan tenaga kesehatan. Terlalu cepat atau terlalu lambat bisa berbahaya, jadi hubungi perawat atau dokter yang merawat.']],
+    terkait: ['kalkulator-bmi', 'kalkulator-gfr', 'konversi-volume', 'timer'],
+  }),
+  K('kalkulator-panel-surya', {
+    ikon: 'sun', name: 'Kalkulator Panel Surya', short: 'Jumlah panel, biaya, dan balik modal untuk rumahmu.', kata: 'kalkulator panel surya plts atap rumah berapa panel surya untuk rumah 1300 va 2200 va biaya pasang panel surya balik modal berapa kwh per hari hemat listrik',
+    title: 'Kalkulator Panel Surya Rumah: Jumlah Panel dan Biaya', desc: 'Hitung berapa panel surya yang dibutuhkan rumahmu dari pemakaian atau tagihan listrik, perkiraan biaya pasang, hemat per bulan, dan kapan balik modal.',
+    isi: `<h2>Listrik dari satu panel</h2><p>Dengan matahari efektif 4 jam sehari dan rugi 20%:</p>${tbl(['Panel', 'Per hari', 'Per bulan'], [100, 200, 330, 450, 550, 600].map((w) => [w + ' Wp', A.fmt(w * 4 * 0.8 / 1000, 2) + ' kWh', A.fmt(w * 4 * 0.8 * 30 / 1000, 0) + ' kWh']))}<h2>Sebelum memasang</h2><ul><li>Atap yang teduh karena pohon atau bangunan mengurangi hasilnya banyak sekali.</li><li>Pastikan rangka atap kuat menahan sekitar 12 sampai 15 kg per meter persegi.</li><li>Sistem yang terhubung ke PLN perlu pengajuan ke PLN dan memakai meteran khusus. Kuotanya dibuka berkala.</li><li>Baterai menambah biaya cukup besar dan umurnya lebih pendek daripada panel.</li></ul>`,
+    how: ['Isi pemakaian kWh atau tagihan listrik per bulan.', 'Tentukan bagian yang ingin dipasok panel.', 'Lihat jumlah panel, luas atap, biaya, dan lama balik modalnya.'],
+    faq: [['Berapa panel untuk rumah 1.300 VA?', 'Kalau pemakaiannya 200 kWh sebulan dan setengahnya ingin dari panel, cukup dua panel 550 Wp.'], ['Apakah malam hari tetap menyala?', 'Tanpa baterai, malam hari listriknya tetap dari PLN.'], ['Berapa lama umur panel?', 'Umumnya 20 sampai 25 tahun, dengan hasil yang turun sedikit setiap tahun.']],
+    terkait: ['biaya-listrik-alat', 'kalkulator-token-listrik', 'kalkulator-aki', 'kebutuhan-atap'],
+  }),
+  K('kalkulator-aki', {
+    ikon: 'battery-charging', name: 'Kalkulator Lama Aki', short: 'Berapa jam aki bertahan dan lama mengisinya.', kata: 'aki 12v 45ah bertahan berapa jam menghitung ketahanan aki inverter lampu kipas aki 70ah berapa watt lama pengisian aki baterai lifepo4',
+    title: 'Kalkulator Aki: Bertahan Berapa Jam dengan Beban Watt', desc: 'Hitung berapa jam aki 12V 45Ah atau ukuran lain bertahan dengan beban lampu, kipas, atau TV lewat inverter, serta lama pengisiannya.',
+    isi: `<h2>Aki 12 volt dengan inverter</h2><p>Aki biasa, dipakai setengah kapasitasnya supaya awet:</p>${tbl(['Aki', 'Beban 20 W', 'Beban 50 W', 'Beban 100 W'], [35, 45, 70, 100].map((a) => ['12 V ' + a + ' Ah', ...[20, 50, 100].map((b) => A.fmt(12 * a * 0.5 * 0.85 / b, 1) + ' jam')]))}<h2>Supaya aki awet</h2><ul><li>Jangan sering menghabiskan aki biasa sampai di bawah setengah.</li><li>Isi ulang segera setelah dipakai, dengan arus sekitar sepersepuluh kapasitasnya.</li><li>Isi di tempat berventilasi dan jauhkan dari api, karena aki basah mengeluarkan gas yang mudah terbakar.</li></ul>`,
+    how: ['Pilih tegangan dan isi kapasitas aki dalam Ah.', 'Jumlahkan watt alat yang dipakai bersamaan.', 'Pilih jenis akinya, lalu lihat berapa jam bertahan.'],
+    faq: [['Aki 45 Ah bisa menyalakan apa saja?', 'Lampu, kipas, router, dan TV kecil selama beberapa jam. Alat pemanas seperti setrika dan penanak nasi terlalu besar.'], ['Kenapa hanya setengah kapasitas yang dihitung?', 'Aki timbal biasa cepat rusak kalau dikosongkan. Aki deep cycle dan lithium boleh dipakai lebih dalam.']],
+    terkait: ['kalkulator-panel-surya', 'biaya-listrik-alat', 'kalkulator-token-listrik', 'kebutuhan-pk-ac'],
+  }),
+  K('kebutuhan-gorden', {
+    ikon: 'blinds', name: 'Kebutuhan Kain Gorden', short: 'Berapa meter kain untuk jendela dan modelnya.', kata: 'cara menghitung kebutuhan kain gorden smokering jendela 2 meter berapa meter kain gordyn lipit lebar kain 280 cm 150 cm harga gorden minimalis',
+    title: 'Kalkulator Kebutuhan Kain Gorden dan Perkiraan Harganya', desc: 'Hitung berapa meter kain gorden yang perlu dibeli dari ukuran jendela, model smokering atau lipit, dan lebar kain di toko, lengkap dengan perkiraan harganya.',
+    isi: `<h2>Kelipatan kain menurut model</h2>${tbl(['Model', 'Lebar kain', 'Kesan'], [['Smokering', '2 kali lebar jendela', 'Gelombang rapi dan modern'], ['Lipit biasa', '2,5 kali', 'Jatuhnya penuh'], ['Lipit rapat', '3 kali', 'Mewah, kainnya paling banyak'], ['Polos', '1,2 kali', 'Hemat, cocok untuk dapur']])}<h2>Cara mengukur</h2><ul><li>Ukur relnya, bukan hanya kacanya. Rel sebaiknya lebih lebar 15 cm di kiri dan kanan jendela.</li><li>Untuk gorden sampai lantai, sisakan 1 sampai 2 cm supaya tidak menyapu lantai.</li><li>Cuci dulu kain yang mudah menyusut sebelum dijahit.</li></ul>`,
+    how: ['Ukur lebar rel dan tinggi gorden.', 'Pilih model dan lebar kain yang dijual di toko.', 'Lihat meter kain dan perkiraan harganya.'],
+    faq: [['Jendela 2 meter butuh berapa meter kain?', 'Untuk lipit biasa dengan kain lebar 280 cm sekitar 5,2 meter.'], ['Lebih hemat kain lebar 150 atau 280 cm?', 'Kain 280 cm biasanya lebih hemat untuk gorden sampai lantai karena tidak perlu disambung.']],
+    terkait: ['kebutuhan-cat', 'kebutuhan-keramik', 'kebutuhan-atap', 'luas-bangun-datar'],
+  }),
+];

@@ -1,6 +1,6 @@
 # Alatku
 
-486 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+500 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -61,6 +61,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Excel ke Kontak HP (VCF)](https://urusanku.id/alatku/excel-ke-vcf.html): Simpan ratusan nomor ke kontak HP sekaligus.
 - [Kontak HP ke Excel (VCF)](https://urusanku.id/alatku/vcf-ke-excel.html): Daftar kontak HP jadi tabel Excel yang rapi.
 - [Kompres Word, Excel & PowerPoint](https://urusanku.id/alatku/kompres-dokumen.html): Perkecil file DOCX, XLSX, dan PPTX dengan mengoptimalkan gambarnya.
+- [Cetak Kertas Bergaris](https://urusanku.id/alatku/kertas-bergaris.html): Folio, buku tulis, kotak, titik, dan 10 jenis kertas lain.
+- [Kertas Milimeter Blok](https://urusanku.id/alatku/kertas-milimeter-blok.html): Kertas grafik mm, kotak, isometrik, dan semilog.
+- [Kertas Not Balok & Tab](https://urusanku.id/alatku/kertas-not-balok.html): Paranada kosong, not piano, dan tab gitar.
 - [Buat & Buka ZIP](https://urusanku.id/alatku/arsip-zip.html): Satukan banyak file jadi ZIP, atau lihat dan ambil isi ZIP.
 - [Buat & Ekstrak 7z / RAR](https://urusanku.id/alatku/arsip-7z.html): Kompres file ke 7z (bisa pakai kata sandi) dan buka 7z, RAR, TAR.
 - [CSV ke Excel](https://urusanku.id/alatku/csv-ke-excel.html): CSV jadi XLSX rapi, nol di depan dan NIK tidak rusak.
@@ -291,6 +294,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
 - [Kalkulator Fisika](https://urusanku.id/alatku/kalkulator-fisika.html): 84 rumus fisika SMP dan SMA, lengkap dengan langkahnya.
+- [Konversi Takaran Resep](https://urusanku.id/alatku/konversi-takaran.html): Sendok makan dan cup ke gram untuk 32 bahan.
+- [Skala Resep & Loyang](https://urusanku.id/alatku/skala-resep.html): Sesuaikan semua bahan ke jumlah porsi atau ukuran loyangmu.
 - [Shio 2027 & Ciong](https://urusanku.id/alatku/shio-2027.html): Cek shiomu cocok atau ciong di tahun Kambing Api.
 - [Kalori Makanan](https://urusanku.id/alatku/kalori-makanan.html): 222 makanan Indonesia, per porsi dan per 100 gram.
 - [Kalkulator Siklus Haid](https://urusanku.id/alatku/kalkulator-haid.html): Rata-rata siklus, haid berikutnya, dan telat berapa hari.
@@ -337,6 +342,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Hitung PK AC](https://urusanku.id/alatku/kebutuhan-pk-ac.html): AC berapa PK untuk ruanganmu, dan listriknya.
 - [Biaya Listrik per Alat](https://urusanku.id/alatku/biaya-listrik-alat.html): Berapa biaya AC, kulkas, atau rice cooker sebulan.
 - [Kalkulator Biaya Bensin](https://urusanku.id/alatku/kalkulator-bensin.html): Biaya BBM perjalanan dan patungan per orang.
+- [Kalkulator Panel Surya](https://urusanku.id/alatku/kalkulator-panel-surya.html): Jumlah panel, biaya, dan balik modal untuk rumahmu.
+- [Kalkulator Lama Aki](https://urusanku.id/alatku/kalkulator-aki.html): Berapa jam aki bertahan dan lama mengisinya.
+- [Kebutuhan Kain Gorden](https://urusanku.id/alatku/kebutuhan-gorden.html): Berapa meter kain untuk jendela dan modelnya.
+- [Kalkulator Berat Sapi](https://urusanku.id/alatku/kalkulator-berat-sapi.html): Berat sapi dan kambing dari lingkar dada, tanpa timbangan.
+- [Kalkulator Panen Padi](https://urusanku.id/alatku/kalkulator-panen-padi.html): Hasil panen dari ubinan 2,5 × 2,5 meter.
+- [Kalkulator Jarak Tanam](https://urusanku.id/alatku/jarak-tanam.html): Jumlah pohon atau bibit dari luas lahan dan jarak tanam.
+- [Kalkulator Tetesan Infus](https://urusanku.id/alatku/kalkulator-tetesan-infus.html): Tetes per menit dan lama habisnya cairan infus.
 - [Kalkulator Investasi & Bunga Majemuk](https://urusanku.id/alatku/kalkulator-investasi.html): Perkiraan nilai tabungan rutin dengan bunga berbunga.
 - [Kalkulator Bunga Deposito](https://urusanku.id/alatku/kalkulator-deposito.html): Bunga bersih deposito setelah pajak 20%.
 - [Hitung Kebutuhan Keramik](https://urusanku.id/alatku/kebutuhan-keramik.html): Berapa dus keramik untuk lantai atau dinding.
@@ -466,6 +478,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Waktu**
 
+- [Kalender Jawa 2027](https://urusanku.id/alatku/kalender-jawa-2027.html): Weton, pasaran, tanggal Jawa, wuku, dan libur nasional.
+- [Kalender Bali 2027](https://urusanku.id/alatku/kalender-bali-2027.html): Galungan, Kuningan, purnama, tilem, tumpek, dan wuku.
 - [Stopwatch Online](https://urusanku.id/alatku/stopwatch.html): Hitung waktu dengan catatan putaran.
 - [Timer Online](https://urusanku.id/alatku/timer.html): Hitung mundur 1, 5, 10, 25 menit dengan bunyi.
 - [Jam Sekarang](https://urusanku.id/alatku/jam-online.html): Jam WIB, WITA, WIT, dan kota dunia.
