@@ -58,7 +58,7 @@ export default [
     panel: panel('video-tahun-baru', ['tahunbaru', 'kilasbalik', 'jj-klasik', 'albumkeluarga', 'kenangankelas', 'perjalanansinema', 'jj-tiga', 'polaroid', 'kutipanmalam', 'kalimatbergerak', 'rolfilm', 'kartuucapan']),
     isi: '<h2>Membuat kilas balik 2026</h2><p>Siapkan 12 foto, satu untuk tiap bulan dari Januari sampai Desember, lalu masukkan sesuai urutannya. Nama bulannya muncul otomatis. Kalau fotonya kurang dari 12, sebagian dipakai lebih dari sekali.</p><h2>Ide kalimat</h2><ul><li>Terima kasih 2026, sudah mengajarkan banyak hal.</li><li>Semoga 2027 lebih ringan langkahnya.</li><li>Tahun boleh ganti, yang sayang jangan.</li><li>Sehat, rukun, dan cukup. Itu saja dulu.</li></ul>',
     faq: [['Kapan sebaiknya diunggah?', 'Kilas balik biasanya ramai sejak minggu terakhir Desember. Video hitung mundur paling pas diunggah menjelang tengah malam 31 Desember.'], ['Tulisan tahunnya bisa diganti?', 'Bisa. Semua tulisan di template bisa diubah, termasuk angka tahunnya.'], ISI, HAK, PRIV, BROWSER],
-    terkait: ['template-video', 'kartu-ucapan', 'video-ucapan', 'jedag-jedug', 'buat-caption'],
+    terkait: ['hitung-mundur-tahun-baru', 'template-video', 'kartu-ucapan', 'video-ucapan', 'jedag-jedug', 'buat-caption'],
   }),
   hal({
     id: 'video-ulang-tahun', ikon: 'cake', name: 'Video Ulang Tahun', short: 'Ucapan ulang tahun dengan foto, balon, dan musik.', kata: 'video ucapan ulang tahun buat video ultah dari foto template video ulang tahun anak pacar sahabat suami istri happy birthday video selamat ulang tahun status wa',

@@ -53,13 +53,13 @@ ${F('Pesan', `<textarea id="${K}--pesan" rows="6" maxlength="1500" placeholder="
 <details class="uc-lebih"><summary>Mau pakai foto? Unduh sebagai file HTML</summary><p class="hint">Fotonya ikut di dalam satu file. Kirim filenya sebagai dokumen, lalu penerima membukanya di browser.</p>${DROP(K, { judul: 'Pilih foto', ket: 'Paling banyak 8 foto', banyak: true })}<div class="uc-fotos" data-foto></div><div class="actions"><button type="button" class="btn btn-ghost" data-html>Unduh file HTML</button></div></details>`,
     how: ['Pilih acaranya, lalu isi nama dan pesan. Contoh pesannya bisa dipilih.', 'Lihat pratinjaunya di gambar HP, ketuk untuk melanjutkan.', 'Klik <strong>Kirim lewat WhatsApp</strong> atau salin tautannya.'],
     faq: [['Di mana ucapanku disimpan?', 'Di dalam tautannya sendiri, bukan di server. Siapa pun yang punya tautannya bisa membukanya, jadi jangan menulis hal rahasia.'], ['Sampai kapan tautannya bisa dibuka?', 'Selama situs ini ada. Tautannya tidak punya masa berlaku.'], ['Lilinnya bisa ditiup sungguhan?', 'Bisa. Di acara ulang tahun, penerima menekan ikon mikrofon lalu meniup HP-nya. Kalau tidak mau, lilinnya cukup diketuk.'], ['Kenapa foto tidak bisa ikut di tautan?', 'Tautan hanya muat untuk tulisan. Untuk ucapan berfoto, pakai pilihan unduh file HTML di atas, atau buat videonya di <a href="video-ucapan.html">Video Ucapan</a>.']],
-    terkait: ['ucapan-ulang-tahun', 'ucapan-tahun-baru', 'video-ucapan', 'kartu-ucapan', 'buat-undangan'],
+    terkait: ['hitung-mundur-tahun-baru', 'ucapan-ulang-tahun', 'ucapan-tahun-baru', 'video-ucapan', 'kartu-ucapan', 'buat-undangan'],
   },
   halaman({
     id: 'ucapan-tahun-baru', ikon: 'party-popper', name: `Ucapan Tahun Baru ${T.t}`, short: 'Siap salin untuk keluarga, teman, pacar, dan pelanggan.', grup: UCAPAN.tahunbaru, atur: { tema: 'tahunbaru' }, kata: 'ucapan selamat tahun baru 2027 bahasa inggris singkat islami lucu untuk pacar keluarga atasan pelanggan toko kata kata tahun baru gambar kartu happy new year',
     title: `Ucapan Tahun Baru ${T.t}: Singkat, Islami, Lucu, Inggris`, desc: `Kumpulan ucapan selamat tahun baru ${T.t} yang siap disalin: singkat, untuk keluarga, pacar, atasan, pelanggan, islami, lucu, dan bahasa Inggris. Bisa jadi gambar.`,
     faq: [['Kapan waktu yang tepat mengirimnya?', 'Malam 31 Desember atau pagi 1 Januari. Untuk atasan dan pelanggan, pagi hari lebih sopan.'], ['Bisa dijadikan gambar untuk status?', 'Bisa. Klik <strong>Jadikan gambar</strong> di bawah ucapannya, lalu pilih ukuran status.'], PRIV],
-    terkait: [K, 'video-tahun-baru', 'resolusi-tahun-baru', 'kartu-ucapan', 'hitung-mundur'],
+    terkait: ['hitung-mundur-tahun-baru', K, 'video-tahun-baru', 'resolusi-tahun-baru', 'kartu-ucapan', 'hitung-mundur'],
   }),
   halaman({
     id: 'ucapan-ulang-tahun', ikon: 'cake', name: 'Ucapan Ulang Tahun', short: 'Untuk teman, pacar, orang tua, anak, dan atasan.', grup: UCAPAN.ulangtahun, atur: { tema: 'ulangtahun' }, kata: 'ucapan selamat ulang tahun untuk teman pacar islami barakallah fii umrik ibu ayah anak suami istri atasan bahasa inggris lucu singkat happy birthday',

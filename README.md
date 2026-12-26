@@ -1,6 +1,6 @@
 # Alatku
 
-432 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+433 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -427,12 +427,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Stopwatch Online](https://urusanku.id/alatku/stopwatch.html): Hitung waktu dengan catatan putaran.
 - [Timer Online](https://urusanku.id/alatku/timer.html): Hitung mundur 1, 5, 10, 25 menit dengan bunyi.
 - [Jam Sekarang](https://urusanku.id/alatku/jam-online.html): Jam WIB, WITA, WIT, dan kota dunia.
-- [Konversi Zona Waktu](https://urusanku.id/alatku/konversi-zona-waktu.html): Ubah jam WIB ke WITA, KST, EST, dan lainnya.
-- [Alarm Online](https://urusanku.id/alatku/alarm-online.html): Pasang alarm di laptop atau komputer.
-- [Pomodoro Timer](https://urusanku.id/alatku/pomodoro.html): Fokus 25 menit, istirahat 5 menit.
-- [Metronom Online](https://urusanku.id/alatku/metronom.html): Ketukan 20 sampai 300 BPM untuk latihan musik.
+- [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.
 - [Hitung Mundur Tanggal](https://urusanku.id/alatku/hitung-mundur.html): Berapa hari lagi menuju Lebaran, ujian, atau acaramu.
 - [Tanggal Hijriah & Jawa Hari Ini](https://urusanku.id/alatku/tanggal-hari-ini.html): Masehi, Hijriah, pasaran Jawa, dan minggu ke berapa.
+- [Alarm Online](https://urusanku.id/alatku/alarm-online.html): Pasang alarm di laptop atau komputer.
+- [Konversi Zona Waktu](https://urusanku.id/alatku/konversi-zona-waktu.html): Ubah jam WIB ke WITA, KST, EST, dan lainnya.
+- [Pomodoro Timer](https://urusanku.id/alatku/pomodoro.html): Fokus 25 menit, istirahat 5 menit.
+- [Metronom Online](https://urusanku.id/alatku/metronom.html): Ketukan 20 sampai 300 BPM untuk latihan musik.
 
 **Tes Online**
 

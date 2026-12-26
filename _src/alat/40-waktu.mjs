@@ -96,7 +96,7 @@ export default [
 <div class="actions"><button type="button" class="btn btn-primary" data-salin>Salin tautan</button>${PENUH}</div>`,
     how: ['Pilih acara yang sudah ada, atau isi nama dan tanggalmu sendiri.', 'Klik <strong>Salin tautan</strong> untuk membagikannya ke keluarga atau teman.'],
     faq: [['Tanggal Ramadan dan Lebaran 2027 dari mana?', 'Tanggal libur mengikuti SKB 3 Menteri. Awal Ramadan memakai kalender Hijriah Kementerian Agama, 8 Februari 2027. Kepastiannya tetap menunggu sidang isbat.'], ['Bisa untuk tanggal yang sudah lewat?', 'Bisa. Hitungannya berubah menjadi sudah berapa lama sejak tanggal itu.']],
-    terkait: ['hitung-umur', 'tanggal-hari-ini', 'timer'],
+    terkait: ['hitung-mundur-tahun-baru', 'hitung-umur', 'tanggal-hari-ini', 'timer'],
   },
   {
     id: 'tanggal-hari-ini', cat: 'waktu', ikon: 'calendar-1', name: 'Tanggal Hijriah & Jawa Hari Ini', short: 'Masehi, Hijriah, pasaran Jawa, dan minggu ke berapa.', kata: 'tanggal hijriyah hari ini islam jawa pasaran weton minggu ke berapa hari ke kalender',
@@ -107,6 +107,6 @@ export default [
 <div class="actions"><button type="button" class="btn btn-ghost btn-sm" data-maju="-1">Kemarin</button><button type="button" class="btn btn-ghost btn-sm" data-hariini>Hari ini</button><button type="button" class="btn btn-ghost btn-sm" data-maju="1">Besok</button><button type="button" class="btn btn-ghost btn-sm" data-salin>Salin</button></div>`,
     faq: [['Kenapa bisa berbeda sehari dengan kalender di rumah?', 'Tanggal Hijriah di sini memakai kalender Umm al-Qura. Kalender Kementerian Agama memakai kriteria hilal sendiri, jadi kadang berbeda satu hari. Pakai penyesuaian kalau perlu, dan untuk ibadah ikuti pengumuman resmi.'], ['Tanggal Jawa dihitung dari mana?', 'Bulan Jawa berjalan bersama bulan Hijriah sejak zaman Sultan Agung, dan tahunnya selisih 512. Pasarannya berulang setiap lima hari. Perhitungan Aboge bisa berbeda satu atau dua hari.']],
     how: ['Buka halaman ini untuk melihat tanggal hari ini.', 'Isi tanggal lain untuk melihat padanannya.'],
-    terkait: ['kalkulator-weton', 'jam-online', 'hitung-mundur'],
+    terkait: ['hitung-mundur-tahun-baru', 'kalkulator-weton', 'jam-online', 'hitung-mundur'],
   },
 ];
