@@ -46,7 +46,7 @@
     try {
       if (w.self !== w.top) return;
       var p = location.pathname.replace(/index\.html$/, ''), h = d.querySelector('h1');
-      if (!/^\/(alatku|hitungku|siapcpns|cvku|pasfotoku|suratku|psikotesku|tanahku|pangkatku|bendaharaku)\//.test(p) || /\/(tentang|privasi|kebijakan-privasi)(\.html|\/)$/.test(p) || p === '/alatku/') return;
+      if (!/^\/(alatku|hitungku|siapcpns|cvku|pasfotoku|suratku|psikotesku|tanahku|pangkatku|bendaharaku|baca)\//.test(p) || /\/(tentang|privasi|kebijakan-privasi)(\.html|\/)$/.test(p) || p === '/alatku/' || p === '/baca/') return;
       var n = ((h && h.textContent) || d.title.split(/[:|]/)[0]).replace(/\s+/g, ' ').trim().slice(0, 60);
       var r = JSON.parse(localStorage.getItem('urusanku-riwayat') || '[]').filter(function (x) { return x && x.p !== p; });
       r.unshift({ p: p, n: n, t: Date.now() });
