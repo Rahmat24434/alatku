@@ -1,6 +1,6 @@
 # Alatku
 
-420 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+429 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -45,6 +45,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
 - [JPG ke Word](https://urusanku.id/alatku/jpg-ke-word.html): Foto atau scan jadi Word, susunannya ikut.
 - [Word ke JPG](https://urusanku.id/alatku/word-ke-jpg.html): Tiap halaman Word jadi gambar JPG atau PNG.
+- [Template Excel Gratis](https://urusanku.id/alatku/template-excel.html): 25 template dengan rumus otomatis, langsung unduh.
+- [Template Keuangan Excel](https://urusanku.id/alatku/template-keuangan-excel.html): Pemasukan, pengeluaran, kas, dan laporan laba rugi.
+- [Template Stok Barang Excel](https://urusanku.id/alatku/template-stok-barang.html): Barang masuk, keluar, dan peringatan stok habis.
+- [Template Absensi Excel](https://urusanku.id/alatku/template-absensi.html): Absensi karyawan, siswa, dan daftar hadir rapat.
 - [Nomor Halaman Word](https://urusanku.id/alatku/nomor-halaman-word.html): Romawi di depan, angka mulai BAB I, otomatis.
 - [Daftar Isi Otomatis](https://urusanku.id/alatku/daftar-isi-word.html): Daftar isi, gambar, dan tabel dari judul di Word.
 - [Gabung Word](https://urusanku.id/alatku/gabung-word.html): Beberapa DOCX jadi satu, susunannya tetap.
@@ -53,6 +57,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Word ke Excel](https://urusanku.id/alatku/word-ke-excel.html): Tabel di Word jadi baris dan kolom Excel.
 - [Cetak KTP Ukuran Asli](https://urusanku.id/alatku/cetak-ktp.html): Foto KTP jadi fotokopi yang ukurannya pas.
 - [Label Undangan](https://urusanku.id/alatku/label-undangan.html): Nomor 103, 121, dan lainnya, pas di stikernya.
+- [Template Jadwal Kerja Excel](https://urusanku.id/alatku/template-jadwal-kerja.html): Jadwal shift otomatis, timeline, dan daftar tugas.
+- [Template Slip Gaji Excel](https://urusanku.id/alatku/template-slip-gaji.html): Daftar gaji dan slip dalam satu file.
+- [Template RAB Excel](https://urusanku.id/alatku/template-rab.html): Rencana anggaran biaya untuk bangunan dan acara.
+- [Template Nilai Siswa Excel](https://urusanku.id/alatku/template-nilai-siswa.html): Daftar nilai, absensi, dan jadwal untuk guru.
+- [Rumus Excel Lengkap](https://urusanku.id/alatku/rumus-excel.html): 72 rumus dengan contoh yang bisa langsung disalin.
 - [Gabung File Excel](https://urusanku.id/alatku/gabung-excel.html): Satukan banyak file Excel jadi satu tabel.
 - [Word ke PPT](https://urusanku.id/alatku/word-ke-ppt.html): Judul jadi slide, isinya jadi poin.
 - [PPT ke Word](https://urusanku.id/alatku/ppt-ke-word.html): Slide jadi dokumen Word yang bisa diedit.
