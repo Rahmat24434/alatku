@@ -109,7 +109,7 @@ ${seg('mode', 'Cara mengocok', [['satu', 'Satu pemenang'], ['urut', 'Urutan semu
     terkait: ['stopwatch', 'timer', 'bagi-kelompok'],
   },
   {
-    id: 'tasbih-digital', cat: 'acak', ikon: 'circle-dot', name: 'Tasbih Digital', short: 'Penghitung zikir 33, 99, atau 100 dengan getar.', kata: 'tasbih online dzikir zikir counter penghitung 33 99 istighfar sholawat',
+    id: 'tasbih-digital', cat: 'iba', ikon: 'circle-dot', name: 'Tasbih Digital', short: 'Penghitung zikir 33, 99, atau 100 dengan getar.', kata: 'tasbih online dzikir zikir counter penghitung 33 99 istighfar sholawat',
     title: 'Tasbih Digital Online: Penghitung Zikir 33, 99, 100', desc: 'Tasbih digital di browser untuk menghitung zikir, istigfar, dan selawat. Target 33, 99, atau 100, dengan getar dan hitungan yang tersimpan.',
     js: ['t-acak.js'],
     panel: `<div class="field" style="max-width:420px"><label class="label" for="td-b">Bacaan</label><select id="td-b" data-bacaan><option value="0" data-arab="سُبْحَانَ اللهِ" data-arti="Mahasuci Allah">Subhanallah</option><option value="1" data-arab="اَلْحَمْدُ لِلّٰهِ" data-arti="Segala puji bagi Allah">Alhamdulillah</option><option value="2" data-arab="اَللهُ أَكْبَرُ" data-arti="Allah Mahabesar">Allahu akbar</option><option value="3" data-arab="لَا إِلٰهَ إِلَّا اللهُ" data-arti="Tiada tuhan selain Allah">La ilaha illallah</option><option value="4" data-arab="أَسْتَغْفِرُ اللهَ الْعَظِيْمَ" data-arti="Aku memohon ampun kepada Allah Yang Mahaagung">Astagfirullahal azim</option><option value="5" data-arab="اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ" data-arti="Ya Allah, limpahkan rahmat kepada junjungan kami Nabi Muhammad">Selawat Nabi</option><option value="6">Hitungan bebas</option></select></div>
@@ -121,7 +121,7 @@ ${seg('target', 'Target', [['33', '33'], ['99', '99'], ['100', '100'], ['0', 'Ta
 <div class="actions"><button type="button" class="btn btn-ghost btn-sm" data-kurang>Kurangi satu</button><button type="button" class="btn btn-ghost btn-sm" data-nol>Mulai dari nol</button><button type="button" class="btn btn-ghost btn-sm" data-nolsemua>Hapus total</button></div>`,
     how: ['Pilih bacaannya.', 'Ketuk lingkaran besar setiap satu bacaan. Di komputer bisa memakai tombol spasi.', 'HP bergetar lebih panjang saat target tercapai.'],
     faq: [['Apakah hitungannya hilang kalau ditutup?', 'Tidak. Hitungan terakhir dan totalnya tersimpan di perangkatmu.'], ['Bisa dipakai tanpa internet?', 'Bisa, setelah halaman ini pernah dibuka sekali saat ada internet.'], ['Kenapa tidak bergetar?', 'iPhone tidak mengizinkan getar dari browser. Di Android, pastikan mode getar aktif.']],
-    terkait: ['tanggal-hari-ini', 'keyboard-arab', 'timer'],
+    terkait: ['dzikir-setelah-sholat', 'dzikir-pagi-petang', 'doa-harian', 'asmaul-husna'],
   },
   {
     id: 'soal-matematika-sd', cat: 'acak', ikon: 'notebook-pen', name: 'Soal Matematika SD', short: 'Buat lembar soal acak dengan kunci jawaban, siap cetak.', kata: 'lembar kerja penjumlahan pengurangan perkalian pembagian latihan anak kelas 1 2 3 worksheet',

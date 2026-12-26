@@ -1,6 +1,6 @@
 # Alatku
 
-474 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+478 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -412,7 +412,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lembar Kerja Anak TK](https://urusanku.id/alatku/lembar-kerja-anak.html): Buat lembar latihan TK dan PAUD, langsung jadi PDF.
 - [Mewarnai Gambar](https://urusanku.id/alatku/mewarnai-gambar.html): Ratusan gambar untuk diwarnai di layar atau dicetak.
 - [Menebalkan Huruf Hijaiyah](https://urusanku.id/alatku/menebalkan-huruf-hijaiyah.html): Lembar latihan alif sampai ya, harakat, dan huruf sambung.
-- [Asmaul Husna](https://urusanku.id/alatku/asmaul-husna.html): 99 nama Allah, artinya, kartu hafalan, dan kuis.
 - [Kocok Arisan Online](https://urusanku.id/alatku/kocok-arisan.html): Undi pemenang arisan dan urutan bulannya.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
@@ -425,7 +424,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lempar Dadu](https://urusanku.id/alatku/lempar-dadu.html): Satu sampai enam dadu, juga dadu 4 sampai 100 sisi.
 - [Lempar Koin](https://urusanku.id/alatku/lempar-koin.html): Angka atau gambar, lengkap dengan hitungannya.
 - [Papan Skor](https://urusanku.id/alatku/papan-skor.html): Skor badminton, voli, futsal, dan lomba.
-- [Tasbih Digital](https://urusanku.id/alatku/tasbih-digital.html): Penghitung zikir 33, 99, atau 100 dengan getar.
 
 **Game & Kuis**
 
@@ -470,6 +468,15 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Konversi Zona Waktu](https://urusanku.id/alatku/konversi-zona-waktu.html): Ubah jam WIB ke WITA, KST, EST, dan lainnya.
 - [Pomodoro Timer](https://urusanku.id/alatku/pomodoro.html): Fokus 25 menit, istirahat 5 menit.
 - [Metronom Online](https://urusanku.id/alatku/metronom.html): Ketukan 20 sampai 300 BPM untuk latihan musik.
+
+**Doa & Ibadah**
+
+- [Doa Harian](https://urusanku.id/alatku/doa-harian.html): 70 doa: Arab, latin, arti, dan sumbernya.
+- [Bacaan Sholat Lengkap](https://urusanku.id/alatku/bacaan-sholat.html): Dari niat sampai salam, urut dengan artinya.
+- [Dzikir Setelah Sholat](https://urusanku.id/alatku/dzikir-setelah-sholat.html): Urut dengan penghitung 33 kali yang tinggal diketuk.
+- [Dzikir Pagi dan Petang](https://urusanku.id/alatku/dzikir-pagi-petang.html): Al-Ma'tsurat ringkas dengan penghitung dan arti.
+- [Asmaul Husna](https://urusanku.id/alatku/asmaul-husna.html): 99 nama Allah, artinya, kartu hafalan, dan kuis.
+- [Tasbih Digital](https://urusanku.id/alatku/tasbih-digital.html): Penghitung zikir 33, 99, atau 100 dengan getar.
 
 **Tes Online**
 

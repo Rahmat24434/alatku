@@ -43,7 +43,7 @@ export default [
     terkait: ['lembar-kerja-anak', 'mewarnai-gambar', 'asmaul-husna', 'keyboard-arab', 'tasbih-digital'],
   },
   {
-    id: 'asmaul-husna', cat: 'acak', ikon: 'moon-star', name: 'Asmaul Husna', short: '99 nama Allah, artinya, kartu hafalan, dan kuis.', kata: 'asmaul husna 99 nama allah dan artinya lengkap latin arab teks asmaul husna hafalan kuis asmaul husna anak tpa ramadan',
+    id: 'asmaul-husna', cat: 'iba', ikon: 'moon-star', name: 'Asmaul Husna', short: '99 nama Allah, artinya, kartu hafalan, dan kuis.', kata: 'asmaul husna 99 nama allah dan artinya lengkap latin arab teks asmaul husna hafalan kuis asmaul husna anak tpa ramadan',
     title: 'Asmaul Husna Lengkap 99: Arab, Latin, dan Artinya', desc: 'Asmaul husna lengkap 99 nama Allah dengan tulisan Arab, latin, dan arti bahasa Indonesia. Ada kartu hafalan per sepuluh nama dan kuis untuk anak.',
     js: ['t-asmaul.js'],
     panel: `${fSeg('au-m', 'Mau apa?', [['daftar', 'Daftar lengkap'], ['hafal', 'Hafalan'], ['kuis', 'Kuis']], 'daftar')}
@@ -54,7 +54,7 @@ export default [
     isi: `<h2>Cara menghafal yang ringan</h2><ul><li>Hafalkan sepuluh nama setiap hari. Dalam sepuluh hari semuanya sudah terbaca.</li><li>Baca artinya sekalian, supaya mudah diingat dan bisa dipakai saat berdoa.</li><li>Tandai yang sudah hafal, lalu ulang bagian <strong>Yang belum hafal</strong>.</li><li>Main kuisnya bersama anak setelah salat Magrib.</li></ul><h2>Tentang daftar ini</h2><p>Urutannya mengikuti riwayat At-Tirmidzi yang paling banyak dipakai di Indonesia. Terjemahan tiap buku bisa sedikit berbeda. Untuk belajar maknanya lebih dalam, tanyakan ke guru mengaji atau ustaz.</p>`,
     how: ['Buka daftar lengkapnya, atau cari lewat arti.', 'Pilih <strong>Hafalan</strong>, ketuk kartu untuk membuka artinya.', 'Uji ingatanmu di <strong>Kuis</strong>.'],
     faq: [['Bisa dibuka tanpa internet?', 'Bisa setelah halamannya terbuka sekali.'], ['Kemajuan hafalannya tersimpan?', 'Tersimpan di browser ini.']],
-    terkait: ['tasbih-digital', 'menebalkan-huruf-hijaiyah', 'keyboard-arab', 'ucapan-idul-fitri', 'buat-kuis'],
+    terkait: ['doa-harian', 'dzikir-setelah-sholat', 'tasbih-digital', 'menebalkan-huruf-hijaiyah', 'keyboard-arab'],
   },
   {
     id: 'tes-mata', cat: 'uji', ikon: 'scan-eye', name: 'Tes Mata Minus & Silinder', short: 'Tes ketajaman huruf E dan garis silinder di layar.', kata: 'tes mata minus online tes mata silinder tes mata huruf e snellen tes ketajaman penglihatan cek mata rabun jauh visus 6/6 eye test gratis',
