@@ -1,6 +1,6 @@
 # Alatku
 
-382 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+392 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -120,10 +120,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Konten & Medsos**
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
-- [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 223 template.
+- [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
 - [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 65 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
-- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 223 template.
+- [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 388 template.
 - [Buat Presentasi](https://urusanku.id/alatku/buat-presentasi.html): Slide untuk kantor, sekolah, sidang skripsi, dan proposal usaha.
 - [Edit PPT Online](https://urusanku.id/alatku/edit-ppt.html): Buka file PowerPoint, ubah isinya, lalu simpan lagi. Tanpa memasang apa pun.
 - [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
@@ -183,6 +183,16 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Cek Syarat Monetisasi YouTube](https://urusanku.id/alatku/monetisasi-youtube.html): Syarat baru mulai 1 Februari 2027: 8.000 jam tayang.
 - [Penghasilan YouTube](https://urusanku.id/alatku/penghasilan-youtube.html): Perkiraan pendapatan dari tayangan dan RPM kanalmu.
 - [Engagement Rate](https://urusanku.id/alatku/engagement-rate.html): Hitung ER Instagram dan TikTok dari pengikut atau jangkauan.
+- [Label Produk & Stiker](https://urusanku.id/alatku/label-produk.html): Label keripik, sambal, kopi, madu, dan stiker terima kasih siap cetak.
+- [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
+- [Amplop Lebaran Siap Cetak](https://urusanku.id/alatku/amplop-lebaran.html): Template amplop THR anak, dewasa, dan angpao Imlek. Gunting, lipat, lem.
+- [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
+- [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal kelas, piket, dan absen yang lucu, tinggal isi dan cetak.
+- [Template CV](https://urusanku.id/alatku/template-cv.html): CV dua kolom, estetik, berfoto, dan polos ramah ATS.
+- [Tulisan Tempel Siap Cetak](https://urusanku.id/alatku/tulisan-tempel.html): Dilarang parkir, area CCTV, tutup pintu, WiFi, toilet, dan toko tutup.
+- [Infografis APBDes](https://urusanku.id/alatku/infografis-apbdes.html): Pendapatan dan belanja desa jadi baliho yang mudah dibaca warga.
+- [Ucapan Hari Besar 2027](https://urusanku.id/alatku/ucapan-hari-besar.html): Kartu ucapan hari nasional untuk akun kantor dan sekolah.
+- [Kupon & Tiket Bernomor](https://urusanku.id/alatku/kupon-tiket.html): Kupon jalan sehat, doorprize, tiket acara, dengan nomor urut otomatis.
 
 **Video & Audio**
 

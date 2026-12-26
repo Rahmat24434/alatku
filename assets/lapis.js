@@ -116,7 +116,7 @@
         if (k !== ' ') hr.push([k, px, py, rt, cw]); });
     });
     if (!hr.length) { delete o.bs; return; }
-    var cx = (x0 + x1) / 2, cy = (y0 + y1) / 2; hr.forEach(function (q) { q[1] -= cx; q[2] -= cy; }); o.bs = hr; o.w = x1 - x0; o.h = y1 - y0;
+    var cx = (x0 + x1) / 2, cy = (y0 + y1) / 2; hr.forEach(function (q) { q[1] -= cx; q[2] -= cy; }); o.bc = [cx, cy]; o.bs = hr; o.w = x1 - x0; o.h = y1 - y0;
   }
 
   // ---------- menggambar satu objek (konteks sudah dalam satuan gambar asli) ----------
