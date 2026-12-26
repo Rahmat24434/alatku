@@ -7,6 +7,7 @@
    hitungan TIDAK PERNAH dikirim. Dasbor: https://<KODE>.goatcounter.com
 
    Berkas ini juga memuat /aset/pantau.js: tombol suka, kolom komentar, dan catatan pesan error teknis.
+   Nama alat yang terakhir dibuka disimpan di perangkat pengunjung sendiri (localStorage) dan tidak dikirim ke mana pun.
 
    Pemilik situs: buka halaman mana pun dengan akhiran #toggle-goatcounter (contoh:
    https://urusanku.id/alatku/#toggle-goatcounter) agar kunjungan dari browser itu
@@ -39,6 +40,20 @@
   }
   if (d.readyState === 'complete') setTimeout(muatPantau, 200);
   else w.addEventListener('load', function () { setTimeout(muatPantau, 200); });
+
+  // ---- alat yang terakhir dibuka: hanya disimpan di perangkat pengunjung, untuk baris "Terakhir dibuka" di halaman depan ----
+  function ingat() {
+    try {
+      if (w.self !== w.top) return;
+      var p = location.pathname.replace(/index\.html$/, ''), h = d.querySelector('h1');
+      if (!/^\/(alatku|hitungku|siapcpns|cvku|pasfotoku|suratku|psikotesku|tanahku|pangkatku|bendaharaku)\//.test(p) || /\/(tentang|privasi|kebijakan-privasi)(\.html|\/)$/.test(p) || p === '/alatku/') return;
+      var n = ((h && h.textContent) || d.title.split(/[:|]/)[0]).replace(/\s+/g, ' ').trim().slice(0, 60);
+      var r = JSON.parse(localStorage.getItem('urusanku-riwayat') || '[]').filter(function (x) { return x && x.p !== p; });
+      r.unshift({ p: p, n: n, t: Date.now() });
+      localStorage.setItem('urusanku-riwayat', JSON.stringify(r.slice(0, 12)));
+    } catch (e) { /* penyimpanan ditutup */ }
+  }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', ingat); else ingat();
 
   function lewati() { try { return localStorage.getItem('skipgc') === 't'; } catch (e) { return false; } }
   function alih() {
