@@ -1,6 +1,6 @@
 # Alatku
 
-433 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+439 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -130,6 +130,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Favicon & ICO](https://urusanku.id/alatku/gambar-ke-ico.html): Ubah logo jadi ikon situs dan ikon Windows.
 - [Ukuran Foto 2R, 3R, 4R](https://urusanku.id/alatku/ukuran-foto.html): Tabel ukuran cetak foto dalam cm, inci, dan piksel.
 - [Cek & Hapus Metadata Foto](https://urusanku.id/alatku/info-foto.html): Lihat lokasi, tanggal, dan kamera di foto, lalu hapus.
+- [Kamera GPS & Tanggal](https://urusanku.id/alatku/kamera-gps.html): Foto dengan stempel tanggal, jam, dan titik koordinat.
 
 **Konten & Medsos**
 
@@ -404,6 +405,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
+- [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
 - [Truth or Dare](https://urusanku.id/alatku/truth-or-dare.html): Botol putar dan 288 kartu truth or dare bahasa Indonesia.
 - [Main Catur](https://urusanku.id/alatku/catur.html): Lawan komputer lima tingkat atau main berdua.
 - [Gabung Angka 2048](https://urusanku.id/alatku/gabung-angka.html): Geser kotak dan gabungkan angka yang sama.
@@ -458,14 +460,18 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Tes Stik Game](https://urusanku.id/alatku/tes-gamepad.html): Cek tombol, analog, dan drift stik PS atau Xbox.
 - [Waterpass Online](https://urusanku.id/alatku/waterpass.html): Cek kemiringan meja atau pigura dengan HP.
 - [Penggaris Online](https://urusanku.id/alatku/penggaris-online.html): Penggaris cm dan inci ukuran asli di layar.
+- [Speedometer GPS](https://urusanku.id/alatku/speedometer-gps.html): Kecepatan motor, mobil, sepeda, atau lari dari GPS HP.
 
-**Kode & Layanan**
+**Info & Layanan**
 
+- [Cuaca Hari Ini](https://urusanku.id/alatku/cuaca-hari-ini.html): Prakiraan per jam dan sembilan hari untuk 514 kota.
+- [Gempa Terkini BMKG](https://urusanku.id/alatku/gempa-terkini.html): Info gempa hari ini, petanya, dan jaraknya dari kotamu.
+- [Titik Koordinat Lokasi](https://urusanku.id/alatku/koordinat-lokasi.html): Lihat koordinatmu sekarang dan ubah formatnya.
 - [Cek Operator Nomor HP](https://urusanku.id/alatku/cek-operator.html): Nomor 0812, 0857, 0895 itu kartu apa.
-- [Tautan Layanan Resmi](https://urusanku.id/alatku/layanan-resmi.html): Situs resmi pajak, BPJS, CPNS, bansos, NISN, dan lainnya.
 - [Kode Bank](https://urusanku.id/alatku/kode-bank.html): Kode transfer BRI, BCA, Mandiri, BSI, dan bank digital.
 - [Kode Plat Nomor](https://urusanku.id/alatku/plat-nomor.html): Plat DA, KT, AD, atau PY dari daerah mana.
 - [Kode Telepon Daerah](https://urusanku.id/alatku/kode-telepon.html): Kode area 021, 0511, 0274, dan kota lain.
+- [Tautan Layanan Resmi](https://urusanku.id/alatku/layanan-resmi.html): Situs resmi pajak, BPJS, CPNS, bansos, NISN, dan lainnya.
 
 **Keamanan & Pengembang**
 

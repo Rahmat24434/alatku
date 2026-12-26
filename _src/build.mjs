@@ -33,7 +33,7 @@ export const KATEGORI = [
   ['main', 'Game & Kuis', 'Truth or dare, game klasik, kuis, dan permainan kelas'],
   ['waktu', 'Waktu', 'Stopwatch, timer, jam, dan hitung mundur'],
   ['uji', 'Tes Online', 'Cek keyboard, layar, kamera, internet, buta warna, dan reaksi'],
-  ['ref', 'Kode & Layanan', 'Kode bank, plat nomor, dan situs resmi'],
+  ['ref', 'Info & Layanan', 'Cuaca, gempa terkini, kode bank, plat nomor, dan situs resmi'],
   ['dev', 'Keamanan & Pengembang', 'Kata sandi, hash, JSON, dan Base64'],
 ];
 
@@ -64,8 +64,9 @@ const URUT = {
   img: 'hapus-background hapus-objek gambar-ke-svg kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar svg-ke-png svg-ke-pdf foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
   kon: 'edit-video desainku photobooth kartu-ucapan-online template-video desain-gambar buat-presentasi edit-ppt video-tahun-baru jedag-jedug gabung-video foto-jadi-video video-ulang-tahun undangan-video video-promosi video-ucapan intro-video efek-video efek-foto tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara teks-di-video crop-video pecah-video kolase-video watermark-video mp3-ke-mp4 green-screen-video buat-stiker buat-carousel buat-infografis papan-tulis mockup-desain template-dokumen buat-planner thumbnail-youtube buat-quotes buat-poster kartu-ucapan buat-undangan buat-sertifikat daftar-menu template-story buat-logo kartu-nama buat-spanduk potong-feed susun-feed ukuran-konten hashtag buat-caption buat-bio ide-konten teleprompter balik-video gif-ke-mp4 hapus-noise-suara monetisasi-youtube penghasilan-youtube engagement-rate',
   av: 'kompres-video potong-video video-ke-mp3 potong-mp3 gabung-mp3 konversi-mp3 konversi-video-mp4 video-ke-gif hapus-suara-video hapus-vokal transkrip-audio piano-online stem-gitar kompres-mp3 rekam-suara rekam-layar rekam-video suara-ke-teks teks-ke-suara',
-  main: 'game-online truth-or-dare catur gabung-angka game-ular sapu-ranjau congklak tic-tac-toe empat-sejajar memori deep-talk tarik-tambang-matematika tarik-tambang-kuis ular-tangga mancing-kata buat-kuis belajar-mengetik puzzle-foto',
+  main: 'game-online game-motor truth-or-dare catur gabung-angka game-ular sapu-ranjau congklak tic-tac-toe empat-sejajar memori deep-talk tarik-tambang-matematika tarik-tambang-kuis ular-tangga mancing-kata buat-kuis belajar-mengetik puzzle-foto',
   waktu: 'stopwatch timer jam-online hitung-mundur-tahun-baru hitung-mundur tanggal-hari-ini alarm-online konversi-zona-waktu pomodoro metronom',
+  ref: 'cuaca-hari-ini gempa-terkini koordinat-lokasi cek-operator kode-bank plat-nomor kode-telepon layanan-resmi',
   uji: 'tes-kecepatan-internet tes-buta-warna cek-ip tes-keyboard tes-mouse tes-cps tes-reaksi tes-layar tes-kamera tes-mikrofon kompas-online',
   hit: 'kalkulator-online kalkulator-ilmiah hitung-umur kalkulator-persen kalkulator-diskon kurs-dollar selisih-tanggal kalkulator-jam split-bill kalkulator-bmi kalkulator-cicilan simulasi-kur kalkulator-token-listrik kalkulator-weton hitung-selamatan status-gizi-anak hari-perkiraan-lahir kalkulator-masa-subur kalkulator-ppn kalkulator-harga-jual hpp-makanan biaya-admin-marketplace kalkulator-emas tabel-periodik kalkulator-turunan kalkulator-integral grafik-fungsi rumus-slovin uji-validitas tabel-statistik kebutuhan-pk-ac biaya-listrik-alat kalkulator-bensin',
 };
