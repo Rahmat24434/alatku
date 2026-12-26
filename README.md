@@ -1,6 +1,6 @@
 # Alatku
 
-462 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+474 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -287,6 +287,17 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Kalkulator**
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
+- [Kalori Makanan](https://urusanku.id/alatku/kalori-makanan.html): 222 makanan Indonesia, per porsi dan per 100 gram.
+- [Kalkulator Siklus Haid](https://urusanku.id/alatku/kalkulator-haid.html): Rata-rata siklus, haid berikutnya, dan telat berapa hari.
+- [Rencana Pelunasan Utang](https://urusanku.id/alatku/pelunasan-utang.html): Urutan bayar tercepat, kapan lunas, dan bunga yang dihemat.
+- [Kalkulator Inflasi](https://urusanku.id/alatku/kalkulator-inflasi.html): Uang dulu setara berapa sekarang, dari data BPS sejak 1990.
+- [Kalkulator ROAS Iklan](https://urusanku.id/alatku/kalkulator-roas.html): ROAS, ACOS, titik impas, dan untung setelah iklan.
+- [Kalkulator CC Motor](https://urusanku.id/alatku/kalkulator-cc-motor.html): Isi silinder dari bore dan stroke, bore up, dan rasio kompresi.
+- [Jangka Sorong Online](https://urusanku.id/alatku/jangka-sorong.html): Geser, baca skalanya, lalu uji dirimu dengan soal latihan.
+- [Mikrometer Sekrup Online](https://urusanku.id/alatku/mikrometer-sekrup.html): Putar, baca skalanya, dan latihan soal dengan pembahasan.
+- [Kalkulator Molaritas](https://urusanku.id/alatku/kalkulator-molaritas.html): Molaritas, massa yang ditimbang, dan pengenceran.
+- [Numerologi Tanggal Lahir](https://urusanku.id/alatku/numerologi.html): Angka jalan hidup dan angka nama, lengkap dengan hitungannya.
+- [Kalkulator Right Issue](https://urusanku.id/alatku/kalkulator-right-issue.html): Harga teoritis, nilai HMETD, dan dana untuk menebus.
 - [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
 - [Hitung Umur & Tanggal](https://urusanku.id/alatku/hitung-umur.html): Umur per tanggal tertentu, selisih hari, dan hari kerja.
 - [Kalkulator Nilai SNBP 2027](https://urusanku.id/alatku/kalkulator-snbp.html): Hitung rata-rata rapor, mapel pendukung, dan kuota eligible.
@@ -420,6 +431,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
+- [Susun Balok](https://urusanku.id/alatku/susun-balok.html): Puzzle balok 8 x 8, santai tanpa batas waktu.
 - [Ludo](https://urusanku.id/alatku/ludo.html): Lawan komputer atau 2 sampai 4 orang di satu layar.
 - [Solitaire](https://urusanku.id/alatku/solitaire.html): Klondike klasik, setiap soal pasti bisa diselesaikan.
 - [Spider Solitaire](https://urusanku.id/alatku/spider-solitaire.html): Dua dek kartu, pilih satu, dua, atau empat jenis.

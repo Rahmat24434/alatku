@@ -83,7 +83,7 @@
     var h = '';
     if (r.utama != null) h += '<div class="k-utama">' + (r.label ? '<span class="k-label">' + e(r.label) + '</span>' : '') + '<strong>' + e(r.utama) + '</strong>' + (r.chip ? '<span class="chip ' + ({ ok: 'good', bad: 'crit' }[r.chip[0]] || r.chip[0]) + '">' + e(r.chip[1]) + '</span>' : '') + (r.ket ? '<span class="k-ket">' + e(r.ket) + '</span>' : '') + '</div>';
     if (r.html) h += r.html;
-    if (r.rinci && r.rinci.length) h += '<dl class="k-rinci">' + r.rinci.map(function (x) { return '<div' + (x[2] ? ' class="' + x[2] + '"' : '') + '><dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd></div>'; }).join('') + '</dl>';
+    if (r.rinci && r.rinci.length) h += '<dl class="k-rinci">' + r.rinci.map(function (x) { var kl = [x[2], /\S{20,}/.test(String(x[1])) ? 'pecah' : ''].filter(Boolean).join(' '); return '<div' + (kl ? ' class="' + kl + '"' : '') + '><dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd></div>'; }).join('') + '</dl>';
     if (r.langkah && r.langkah.length) h += '<div class="k-langkah"><h2>' + e(r.judulLangkah || 'Cara menghitungnya') + '</h2><ol>' + r.langkah.map(function (x) { return '<li>' + e(x) + '</li>'; }).join('') + '</ol></div>';
     (r.tabel ? [].concat(r.tabel) : []).forEach(function (t) { h += (t.judul ? '<h2 class="k-judul">' + e(t.judul) + '</h2>' : '') + A.tabel(t); });
     if (r.catatan) h += '<p class="k-catatan">' + (r.catatanHtml ? r.catatan : e(r.catatan)) + '</p>';

@@ -1,0 +1,234 @@
+# nama | kkal | protein | lemak | karbohidrat (per 100 gram yang dimakan) | nama porsi | gram per porsi | asal (kosong = TKPI Kemenkes, u = USDA, r = dihitung dari bahannya)
+= Nasi, mi, dan umbi
+Nasi putih | 180 | 3 | 0.3 | 39.8 | 1 piring sedang | 150
+Nasi merah | 149 | 2.8 | 0.4 | 32.5 | 1 piring sedang | 150
+Nasi goreng telur | 195 | 5 | 6.1 | 29 | 1 piring | 280 | r
+Nasi gurih (nasi uduk) | 190 | 4.7 | 7.5 | 26 | 1 piring sedang | 150
+Nasi rames | 155 | 10.3 | 4.2 | 19.1 | 1 bungkus | 300
+Nasi tim | 120 | 2.4 | 0.4 | 26 | 1 mangkuk | 200
+Bubur nasi | 60 | 1 | 0 | 13 | 1 mangkuk | 250
+Ketan putih kukus | 163 | 3 | 0.4 | 35.7 | 1 potong | 80
+Ketan hitam kukus | 181 | 4 | 1.2 | 37.3 | 1 mangkuk kecil | 100
+Lemper | 221 | 3.8 | 3.6 | 43.4 | 1 buah | 60
+Bacang | 103 | 3.3 | 2.7 | 16.3 | 1 buah | 150
+Buras | 126 | 3.3 | 1.9 | 23.9 | 1 buah | 100
+Bihun goreng | 154 | 3 | 4.5 | 25.5 | 1 piring | 200
+Mi instan goreng (berat kering) | 468 | 7.6 | 20.4 | 62.4 | 1 bungkus | 85
+Bihun goreng instan (berat kering) | 381 | 6.1 | 3.9 | 80.3 | 1 bungkus | 60
+Mi ayam | 102 | 6.2 | 3.9 | 10.5 | 1 mangkuk | 300
+Mi bakso | 114 | 5.3 | 3 | 16.4 | 1 mangkuk | 350
+Mi basah | 86 | 0.6 | 3.3 | 14 | 1 porsi | 150
+Mi Aceh rebus | 113 | 3 | 3.2 | 18.1 | 1 porsi | 350
+Mi pangsit basah | 105 | 5.9 | 4.9 | 9.4 | 1 mangkuk | 300
+Spageti | 139 | 7.4 | 2.1 | 22.6 | 1 piring | 200
+Laksa | 166 | 2.7 | 3.9 | 29.5 | 1 mangkuk | 300
+Roti tawar putih | 248 | 8 | 1.2 | 50 | 1 lembar | 30
+Roti gandum | 249 | 7.9 | 1.5 | 49.7 | 1 lembar | 30
+Havermut (oat kering) | 390 | 14.2 | 7.4 | 68.2 | 4 sendok makan | 35
+Singkong kukus | 146 | 1.2 | 0.3 | 34.7 | 1 potong | 100
+Singkong goreng | 285 | 1 | 18 | 28 | 1 potong | 50
+Ubi rebus | 114 | 1.4 | 0.6 | 25.6 | 1 buah sedang | 135
+Ubi Cilembu | 186 | 1.9 | 0.2 | 44.3 | 1 buah sedang | 150
+Jagung rebus | 175 | 1.8 | 1.8 | 35 | 1 tongkol | 125
+Kentang | 83 | 2 | 0.1 | 19.1 | 1 buah sedang | 100
+Talas kukus | 120 | 1.5 | 0.3 | 28.2 | 1 potong | 100
+Papeda | 61 | 0.2 | 0.1 | 14.9 | 1 mangkuk | 200
+= Ayam, daging, dan sate
+Dada ayam panggang tanpa kulit | 165 | 31 | 3.6 | 0 | 1 potong | 120 | u
+Dada ayam goreng tepung | 295 | 37.4 | 14.7 | 0.6 | 1 potong | 120
+Paha ayam goreng | 287 | 31 | 15.7 | 1.7 | 1 potong | 80
+Ayam goreng Kalasan (paha) | 275 | 37.4 | 12.2 | 1.3 | 1 potong | 80
+Ayam Taliwang | 264 | 18.2 | 20.1 | 2.7 | 1 potong | 120
+Ampela ayam goreng | 270 | 32.3 | 11.2 | 9.9 | 1 buah | 25
+Usus ayam goreng | 473 | 45.2 | 26.3 | 13.9 | 1 porsi kecil | 30
+Rendang sapi | 193 | 22.6 | 7.9 | 7.8 | 1 potong | 50
+Empal goreng | 590 | 18.5 | 57 | 0 | 1 potong | 40
+Daging sapi mentah | 207 | 18.8 | 14 | 0 | 1 potong | 50
+Kornet sapi | 289 | 16 | 25 | 0 | 3 sendok makan | 45
+Sosis sapi | 452 | 14.5 | 42.3 | 2.3 | 1 buah | 40
+Hati sapi | 136 | 19.7 | 3.2 | 6 | 1 potong | 50
+Paru sapi goreng | 268 | 23.9 | 12.7 | 14.5 | 1 potong | 30
+Abon | 280 | 9.2 | 28.4 | 0 | 1 sendok makan | 5
+Burger daging | 258 | 10.6 | 9.5 | 32.5 | 1 buah | 150
+Bakso | 76 | 4.1 | 2.5 | 9.2 | 1 mangkuk | 300
+Sate bandeng | 283 | 12.1 | 16.8 | 20.9 | 1 tusuk besar | 100
+Sate kulit | 110 | 15.5 | 0.5 | 11.5 | 5 tusuk | 60
+Gulai kambing | 126 | 4.2 | 9.4 | 6.2 | 1 mangkuk | 200
+= Ikan dan hasil laut
+Lele goreng | 252 | 19.9 | 19.1 | 0 | 1 ekor | 80
+Ikan mas goreng | 188 | 19.3 | 12.2 | 0 | 1 potong | 80
+Pepes ikan mas | 209 | 15.2 | 11.3 | 11.8 | 1 bungkus | 100
+Mujair goreng | 416 | 46.9 | 23.9 | 0 | 1 ekor kecil | 50
+Pepes mujair | 121 | 21.7 | 2.8 | 0.8 | 1 bungkus | 100
+Patin bakar | 144 | 17.5 | 6.3 | 4.3 | 1 potong | 100
+Bandeng presto | 296 | 17.1 | 20.3 | 11.3 | 1 ekor kecil | 100
+Kembung | 103 | 22 | 1 | 0 | 1 ekor | 80
+Kakap | 92 | 20 | 0.7 | 0 | 1 potong | 80
+Teri goreng | 430 | 33.4 | 32.4 | 0 | 1 sendok makan | 10
+Sarden kaleng | 338 | 21.1 | 27 | 1 | 1 porsi | 80
+Cumi goreng | 265 | 40.6 | 10.1 | 0 | 1 porsi | 75
+Udang | 91 | 21 | 0.2 | 0.1 | 5 ekor sedang | 50
+Kepiting | 151 | 13.8 | 3.8 | 14.1 | 1 ekor | 90
+Kerang | 59 | 8 | 1.1 | 3.6 | 1 porsi | 75
+Belut goreng | 417 | 25.9 | 19.4 | 32 | 1 porsi | 50
+Gulai ikan | 106 | 16.5 | 3.3 | 2.5 | 1 potong berkuah | 120
+Pempek kapal selam | 152 | 4.5 | 2.3 | 28.2 | 1 buah | 120
+Pempek adaan | 162 | 4.9 | 3 | 27.8 | 1 buah | 30
+Pempek tenggiri | 173 | 7.2 | 1.2 | 33.4 | 1 buah | 50
+Tekwan | 53 | 1.9 | 0.9 | 9.4 | 1 mangkuk | 300
+Siomai | 95 | 4.4 | 2.2 | 14.4 | 1 porsi | 170
+= Telur
+Telur rebus | 155 | 12.6 | 10.6 | 1.1 | 1 butir | 50 | u
+Telur ayam mentah | 162 | 12.8 | 11.5 | 0.7 | 1 butir | 55
+Telur ceplok | 383 | 15.1 | 32.9 | 8.3 | 1 butir | 45
+Telur dadar | 251 | 16.3 | 19.4 | 1.4 | 1 butir | 60
+Telur ayam kampung | 179 | 13.6 | 13.3 | 4.4 | 1 butir | 40
+Putih telur | 50 | 10.8 | 0 | 0.8 | 1 butir | 33
+Telur asin | 195 | 13.6 | 13.6 | 1.4 | 1 butir | 60
+= Tahu, tempe, dan kacang
+Tahu | 68 | 7.8 | 4.6 | 1.6 | 1 potong | 50
+Tahu goreng | 115 | 9.7 | 8.5 | 2.5 | 1 potong | 35
+Tahu telur | 328 | 12.6 | 19.9 | 24.6 | 1 porsi | 200
+Tempe goreng | 336 | 20 | 28 | 7.8 | 1 potong | 25
+Oncom goreng | 363 | 19.3 | 19.3 | 40.3 | 1 potong | 25
+Kacang tanah goreng | 564 | 25.5 | 44.4 | 25.5 | 1 genggam | 25
+Kacang tanah rebus | 385 | 14 | 31 | 13 | 1 genggam | 30
+Kacang kedelai goreng | 521 | 32.2 | 37.7 | 22.9 | 1 genggam | 25
+Kacang hijau rebus | 109 | 8.7 | 0.5 | 18.3 | 1 mangkuk kecil | 100
+Kacang mete goreng | 629 | 21.5 | 56.6 | 19.8 | 1 genggam | 25
+= Sayur, soto, dan sop
+Gado-gado | 137 | 6.1 | 3.2 | 21 | 1 piring | 250
+Karedok | 147 | 5.9 | 5.9 | 19.7 | 1 piring | 200
+Ketoprak | 153 | 7.9 | 7.7 | 13 | 1 piring | 300
+Rujak cingur | 153 | 11.3 | 8.4 | 8 | 1 piring | 250
+Gudeg | 53 | 1.6 | 1.6 | 8.8 | 1 porsi | 100
+Capcai | 97 | 5.8 | 6.3 | 4.2 | 1 porsi | 150
+Sayur asem | 29 | 0.7 | 0.6 | 5 | 1 mangkuk | 150
+Sayur sop | 27 | 1.3 | 2 | 1 | 1 mangkuk | 150
+Tumis kangkung | 52 | 1.8 | 3.6 | 3 | 1 porsi | 100
+Tumis kacang panjang | 150 | 2.5 | 12.5 | 7 | 1 porsi | 100
+Pelecing kangkung | 75 | 2.5 | 2.8 | 10 | 1 porsi | 100
+Buntil | 106 | 4.4 | 6.3 | 7.9 | 1 buah | 100
+Semur jengkol | 193 | 4.5 | 6 | 30.3 | 1 porsi | 75
+Bayam rebus | 23 | 1.2 | 0.6 | 3.7 | 1 mangkuk | 100
+Kangkung rebus | 22 | 2.5 | 0.6 | 3.1 | 1 mangkuk | 100
+Buncis rebus | 30 | 2.2 | 0.2 | 6.4 | 1 mangkuk | 100
+Wortel rebus | 28 | 0.7 | 0.5 | 6.3 | 1 mangkuk | 100
+Labu siam | 26 | 0.6 | 0.1 | 6.7 | 1 mangkuk | 100
+Sawi | 22 | 2.3 | 0.3 | 4 | 1 mangkuk | 100
+Terong kukus | 23 | 1.8 | 0.1 | 4.9 | 1 porsi | 100
+Taoge | 23 | 2.9 | 0.2 | 4.1 | 1 mangkuk kecil | 50
+Tomat | 20 | 1 | 0.3 | 4.2 | 1 buah | 80
+Mentimun | 12 | 0.7 | 0.1 | 2.7 | 1 buah kecil | 80
+Selada | 15 | 1.2 | 0.2 | 2.9 | 3 lembar | 20
+Soto daging | 128 | 2.6 | 9.4 | 8.3 | 1 mangkuk | 250
+Soto Betawi | 135 | 2.5 | 8.8 | 11.5 | 1 mangkuk | 300
+Soto Banjar | 110 | 2.9 | 9.5 | 3.2 | 1 mangkuk | 300
+Soto Padang | 127 | 5.9 | 6.6 | 11 | 1 mangkuk | 300
+Soto Madura | 60 | 3.5 | 4.5 | 1.3 | 1 mangkuk | 300
+Soto Kudus | 38 | 2.6 | 2.3 | 1.8 | 1 mangkuk | 250
+Soto Bandung | 42 | 3.9 | 1.7 | 2.8 | 1 mangkuk | 300
+Rawon | 60 | 5.4 | 2.5 | 4 | 1 mangkuk | 250
+Coto Makassar | 84 | 6 | 6 | 1.4 | 1 mangkuk | 250
+Sop buntut | 71 | 7.5 | 3.6 | 2.2 | 1 mangkuk | 300
+Sop daging sapi | 49 | 5.8 | 0.5 | 5.3 | 1 mangkuk | 250
+Sop kaki sapi | 68 | 9 | 1.9 | 3.7 | 1 mangkuk | 250
+Sop kambing | 34 | 5.5 | 0.8 | 1.1 | 1 mangkuk | 250
+Sop konro | 71 | 7.4 | 2.6 | 4.5 | 1 mangkuk | 300
+Sop saudara | 89 | 7.2 | 5 | 3.9 | 1 mangkuk | 250
+= Buah
+Alpukat | 85 | 0.9 | 6.5 | 7.7 | 1/2 buah | 80
+Apel | 58 | 0.3 | 0.4 | 14.9 | 1 buah | 150
+Belimbing | 36 | 0.4 | 0.4 | 8.8 | 1 buah | 125
+Buah naga merah | 71 | 1.7 | 3.1 | 9.1 | 1/2 buah | 150
+Duku | 63 | 1 | 0.2 | 16.1 | 10 buah | 80
+Durian | 134 | 2.5 | 3 | 28 | 2 biji berdaging | 80
+Jambu air | 46 | 0.6 | 0 | 11.8 | 2 buah | 100
+Jambu biji | 49 | 0.9 | 0.3 | 12.2 | 1 buah | 100
+Jeruk manis | 45 | 0.9 | 0.2 | 11.2 | 1 buah | 100
+Jeruk bali | 48 | 0.6 | 0.2 | 12.4 | 2 ruas | 100
+Langsat | 56 | 0.9 | 0.2 | 14.3 | 10 buah | 80
+Mangga harum manis | 46 | 0.4 | 0.2 | 11.9 | 1/2 buah | 125
+Mangga Indramayu | 72 | 0.8 | 0.2 | 18.7 | 1/2 buah | 125
+Manggis | 63 | 0.6 | 0.6 | 15.6 | 2 buah | 60
+Melon | 37 | 0.6 | 0.4 | 7.8 | 1 potong | 150
+Nanas | 52 | 0.4 | 0.2 | 13.7 | 1 potong | 100
+Nangka | 106 | 1.2 | 0.3 | 27.6 | 3 biji | 50
+Pepaya | 46 | 0.5 | 0 | 12.2 | 1 potong | 110
+Pisang ambon | 99 | 1.2 | 0.2 | 25.8 | 1 buah | 100
+Pisang mas | 127 | 1.4 | 0.2 | 33.6 | 1 buah | 40
+Pisang raja | 120 | 1.2 | 0.2 | 31.8 | 1 buah | 70
+Rambutan | 69 | 0.9 | 0.1 | 18.1 | 8 buah | 75
+Salak pondoh | 87 | 0.8 | 0.4 | 20.1 | 2 buah | 80
+Sawo | 92 | 0.5 | 1.1 | 22.4 | 1 buah | 55
+Semangka | 28 | 0.5 | 0.2 | 6.9 | 1 potong | 180
+Sirsak | 65 | 1 | 0.3 | 16.3 | 1 potong | 100
+Srikaya | 101 | 1.7 | 0.6 | 25.2 | 1 buah | 75
+Kesemek | 78 | 0.8 | 0.4 | 20 | 1 buah | 100
+= Gorengan, kue, dan jajanan
+Bakwan sayur | 280 | 8.2 | 10.2 | 39 | 1 buah | 40
+Pisang goreng | 240 | 2.7 | 8.4 | 38.5 | 1 potong | 65 | r
+Pastel | 307 | 4.5 | 13.3 | 42.4 | 1 buah | 50
+Risoles | 335 | 5.3 | 3.5 | 70.5 | 1 buah | 50
+Combro | 210 | 1.6 | 6.6 | 35.8 | 1 buah | 50
+Misro | 218 | 0.8 | 1.6 | 50.2 | 1 buah | 50
+Martabak telur | 200 | 8.9 | 5.1 | 29.5 | 1 potong | 40
+Martabak manis | 265 | 4.7 | 5.5 | 49.3 | 1 potong | 75
+Onde-onde | 289 | 8.3 | 8.9 | 44.3 | 1 buah | 45
+Klepon | 214 | 5.4 | 5.4 | 40.2 | 3 buah | 45
+Lopis | 163 | 2.8 | 2.2 | 33 | 1 potong | 60
+Getuk lindri | 171 | 4 | 4 | 32 | 1 potong | 40
+Kue lumpur | 291 | 3.6 | 11.1 | 44.1 | 1 buah | 50
+Kue putu | 304 | 5.3 | 7 | 54.9 | 1 buah | 25
+Kue talam | 180 | 5 | 5 | 32 | 1 potong | 50
+Kue apem | 187 | 1.6 | 1.6 | 39.6 | 1 buah | 50
+Kue mangkuk | 182 | 1 | 1 | 40.4 | 1 buah | 50
+Kue bugis | 240 | 1 | 4 | 54 | 1 buah | 50
+Kue sus | 221 | 7.5 | 10.2 | 24.8 | 1 buah | 40
+Bika Ambon | 199 | 2.1 | 1.5 | 44.4 | 1 potong | 50
+Lapis legit | 389 | 6.6 | 15.7 | 55.5 | 1 potong | 40
+Bakpia | 272 | 8.7 | 6.7 | 44.1 | 1 buah | 30
+Kue pia | 296 | 1.4 | 1.4 | 66.4 | 1 buah | 35
+Dodol | 395 | 3 | 5.7 | 81.2 | 1 potong | 20
+Wingko babat | 355 | 3.2 | 15.1 | 51.4 | 1 buah | 40
+Geplak | 350 | 1.4 | 14.4 | 53.6 | 1 buah | 25
+Tapai singkong | 169 | 1.4 | 0.3 | 40.2 | 1 potong | 100
+Tapai ketan hitam | 166 | 3.8 | 1 | 34.4 | 1 mangkuk kecil | 75
+= Camilan dan cokelat
+Keripik singkong | 478 | 0.9 | 20.7 | 72 | 1 genggam | 25
+Keripik kentang | 448 | 2.7 | 18.8 | 67.1 | 1 genggam | 25
+Keripik tempe | 581 | 12.1 | 40.6 | 41.7 | 1 lembar | 10
+Emping | 345 | 12 | 1.5 | 71.5 | 1 genggam | 10
+Kerupuk udang goreng | 477 | 4.7 | 20.5 | 68.5 | 1 lembar besar | 10
+Rempeyek kacang | 451 | 11.2 | 20.2 | 59.7 | 1 lembar | 15
+Kacang atom | 533 | 27.8 | 38.1 | 28.8 | 1 genggam | 25
+Biskuit | 458 | 6.9 | 14.4 | 75.1 | 3 keping | 30
+Cokelat susu batang | 535 | 7.7 | 29.7 | 59.4 | 1 potong kecil | 25 | u
+Cokelat hitam (70-85%) | 598 | 7.8 | 42.6 | 45.9 | 1 potong kecil | 25 | u
+Permen | 400 | 0 | 0 | 95 | 3 butir | 10
+Es krim | 210 | 4 | 12.5 | 20.6 | 1 cup kecil | 60
+Es mambo | 152 | 0 | 0 | 37.6 | 1 buah | 60
+= Minuman dan susu
+Air kelapa muda | 17 | 0.2 | 0.1 | 3.8 | 1 gelas | 240
+Teh manis | 33 | 0 | 0 | 7.8 | 1 gelas, gula 2 sendok makan | 240 | r
+Kopi hitam tanpa gula | 1 | 0.1 | 0 | 0 | 1 cangkir | 200 | u
+Kopi hitam manis | 39 | 0.1 | 0 | 9.4 | 1 cangkir, gula 2 sendok makan | 200 | r
+Es sirup | 45 | 0 | 0 | 11.3 | 1 gelas | 240
+Susu sapi segar | 61 | 3.2 | 3.5 | 4.3 | 1 gelas | 200
+Susu skim | 36 | 3.5 | 0.1 | 5.1 | 1 gelas | 200
+Susu kedelai | 41 | 3.5 | 2.5 | 5 | 1 gelas | 200
+Susu kental manis | 336 | 8.2 | 10 | 55 | 2 sendok makan | 40
+Yoghurt | 52 | 3.3 | 2.5 | 4 | 1 cup | 125
+= Gula, minyak, dan olesan
+Gula pasir | 394 | 0 | 0 | 94 | 1 sendok makan | 10
+Gula aren | 368 | 0 | 0 | 95 | 1 sendok makan | 10
+Madu | 294 | 0.3 | 0 | 79.5 | 1 sendok makan | 20
+Minyak goreng | 902 | 0 | 100 | 0 | 1 sendok makan | 10
+Margarin | 720 | 0.6 | 81 | 0.4 | 1 sendok teh | 5
+Mentega | 725 | 0.5 | 81.6 | 1.4 | 1 sendok teh | 5
+Santan encer | 122 | 2 | 10 | 7.6 | 1/2 gelas | 100
+Santan kental | 324 | 4.2 | 34.3 | 5.6 | 4 sendok makan | 40
+Keju | 326 | 22.8 | 20.3 | 13.1 | 1 lembar | 20
+Selai buah | 239 | 0.5 | 0.6 | 64.5 | 1 sendok makan | 15
+Kecap asin | 46 | 5.7 | 1.3 | 9 | 1 sendok makan | 10
+Saus tomat | 98 | 2 | 0.4 | 24.5 | 1 sendok makan | 15
