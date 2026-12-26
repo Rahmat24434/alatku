@@ -1,6 +1,6 @@
 # Alatku
 
-455 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+462 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -233,8 +233,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Hapus Suara Video](https://urusanku.id/alatku/hapus-suara-video.html): Bisukan video tanpa mengubah gambarnya.
 - [Hapus Vokal Lagu](https://urusanku.id/alatku/hapus-vokal.html): Lagu jadi karaoke, atau ambil vokalnya saja.
 - [Audio ke Teks (Transkrip)](https://urusanku.id/alatku/transkrip-audio.html): Rekaman rapat, wawancara, atau video jadi tulisan.
-- [Piano Online](https://urusanku.id/alatku/piano-online.html): Main piano dari keyboard atau layar sentuh, dengan do re mi.
+- [Kunci Gitar Lengkap](https://urusanku.id/alatku/kunci-gitar.html): Gambar posisi jari, suaranya, dan nama kunci dari posisi jari.
+- [Transpose Chord](https://urusanku.id/alatku/transpose-chord.html): Naik turunkan kunci lagu, cari capo, dan gulir otomatis.
 - [Stem Gitar Online](https://urusanku.id/alatku/stem-gitar.html): Setel gitar, bass, ukulele, atau biola lewat mikrofon.
+- [Drum Online](https://urusanku.id/alatku/drum-online.html): Main drum dengan jari atau keyboard, buat pola, unduh MP3.
+- [Piano Online](https://urusanku.id/alatku/piano-online.html): Main piano dari keyboard atau layar sentuh, dengan do re mi.
 - [Kompres MP3](https://urusanku.id/alatku/kompres-mp3.html): Perkecil ukuran lagu atau rekaman, bisa sampai target MB.
 - [Rekam Suara](https://urusanku.id/alatku/rekam-suara.html): Perekam suara online, simpan MP3 atau WAV.
 - [Rekam Layar](https://urusanku.id/alatku/rekam-layar.html): Rekam layar laptop dengan suara, hasilnya MP4.
@@ -417,6 +420,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
+- [Ludo](https://urusanku.id/alatku/ludo.html): Lawan komputer atau 2 sampai 4 orang di satu layar.
+- [Solitaire](https://urusanku.id/alatku/solitaire.html): Klondike klasik, setiap soal pasti bisa diselesaikan.
+- [Spider Solitaire](https://urusanku.id/alatku/spider-solitaire.html): Dua dek kartu, pilih satu, dua, atau empat jenis.
+- [FreeCell](https://urusanku.id/alatku/freecell.html): Solitaire adu strategi, semua kartu terbuka.
 - [Tebak Kata](https://urusanku.id/alatku/tebak-kata.html): Temukan kata rahasia dalam enam tebakan, ada kata harian.
 - [Tebak Emoji](https://urusanku.id/alatku/tebak-emoji.html): Tebak kata, makanan, peribahasa, dan cerita dari gambar.
 - [Tebak Bendera Negara](https://urusanku.id/alatku/tebak-bendera.html): Kuis bendera, nama negara, dan ibu kota sedunia.
