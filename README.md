@@ -1,6 +1,6 @@
 # Alatku
 
-445 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+449 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -97,6 +97,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
 - [Kompres Foto 200 KB](https://urusanku.id/alatku/kompres-foto-200kb.html): Untuk syarat unggah CPNS, beasiswa, dan lamaran.
 - [Perjelas Foto (HD)](https://urusanku.id/alatku/perjelas-foto.html): Foto buram atau pecah jadi lebih tajam dan besar.
+- [Foto Jadi Kartun](https://urusanku.id/alatku/foto-jadi-kartun.html): Ubah foto jadi anime, komik, cat air, pop art, atau piksel.
 - [Crop Foto](https://urusanku.id/alatku/crop-foto.html): Potong, putar, dan luruskan foto dengan ukuran pas.
 - [Ubah Ukuran & Pas Foto](https://urusanku.id/alatku/ubah-ukuran-gambar.html): Ubah piksel gambar atau buat pas foto 2×3, 3×4, 4×6.
 - [Tulis Teks di Foto](https://urusanku.id/alatku/teks-di-foto.html): Tambah tulisan, logo, dan stiker di atas foto.
@@ -121,7 +122,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Crop Foto Bulat](https://urusanku.id/alatku/crop-foto-bulat.html): Foto profil berbentuk lingkaran, latar transparan.
 - [Tanda Tangan Online](https://urusanku.id/alatku/tanda-tangan.html): Buat tanda tangan PNG transparan dari coretan atau foto.
 - [Foto Hitam Putih](https://urusanku.id/alatku/foto-hitam-putih.html): Ubah foto warna jadi hitam putih yang tegas.
-- [Foto Jadi Sketsa](https://urusanku.id/alatku/foto-ke-sketsa.html): Ubah foto jadi gambar pensil, tinta, atau kartun.
+- [Foto Jadi Sketsa](https://urusanku.id/alatku/foto-ke-sketsa.html): Ubah foto jadi gambar pensil atau garis tinta.
 - [Buat Meme](https://urusanku.id/alatku/buat-meme.html): Teks atas bawah gaya meme di gambar apa pun.
 - [Buat GIF dari Foto](https://urusanku.id/alatku/buat-gif.html): Beberapa foto jadi satu animasi bergerak.
 - [Foto Polaroid Siap Cetak](https://urusanku.id/alatku/foto-polaroid.html): Susun foto polaroid di kertas A4 dengan tulisan.
@@ -253,6 +254,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
 - [Kumpulan Ucapan](https://urusanku.id/alatku/kumpulan-ucapan.html): Wisuda, kelahiran, terima kasih, maaf, dan semangat.
 - [Ucapan Ulang Tahun](https://urusanku.id/alatku/ucapan-ulang-tahun.html): Untuk teman, pacar, orang tua, anak, dan atasan.
+- [Nama Bayi dan Artinya](https://urusanku.id/alatku/nama-bayi.html): Cari, rangkai, dan periksa nama dari 403 nama beserta artinya.
+- [Ide Username Keren](https://urusanku.id/alatku/username-keren.html): Untuk Roblox, TikTok, Instagram, dan game, sesuai aturannya.
 - [Nama FF & ML Keren](https://urusanku.id/alatku/nama-ff-keren.html): Buat nama game keren dengan simbol dan huruf unik.
 - [Simbol Copy Paste](https://urusanku.id/alatku/simbol-copy-paste.html): Centang, panah, bintang, hati, matematika, dan kaomoji.
 - [Link WA & Chat Tanpa Simpan Nomor](https://urusanku.id/alatku/link-wa.html): Buat link wa.me dengan pesan otomatis dan QR.
@@ -384,6 +387,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Berat Besi Beton](https://urusanku.id/alatku/berat-besi.html): Berat dan harga besi beton, plat, dan hollow.
 - [Kalkulator Kubikasi](https://urusanku.id/alatku/kalkulator-kubikasi.html): Kayu, log, pasir di truk, dan galian.
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
+- [Kalkulator Cinta](https://urusanku.id/alatku/kalkulator-cinta.html): Permainan huruf dari dua nama, hanya untuk seru-seruan.
 
 **Undian & Anak**
 

@@ -1,0 +1,404 @@
+# nama|jenis (L, P, U untuk keduanya)|asal|arti
+Abdullah|L|Arab|hamba Allah
+Abdurrahman|L|Arab|hamba Yang Maha Pengasih
+Adam|L|Arab|nama nabi, manusia pertama
+Adil|L|Arab|adil
+Ahmad|L|Arab|yang paling terpuji
+Aiman|L|Arab|diberkahi
+Akbar|L|Arab|paling besar
+Akmal|L|Arab|paling sempurna
+Ali|L|Arab|tinggi, luhur
+Alif|L|Arab|huruf pertama abjad Arab, juga berarti ramah
+Amin|L|Arab|dapat dipercaya
+Amir|L|Arab|pemimpin
+Ammar|L|Arab|yang memakmurkan
+Anas|L|Arab|keakraban
+Arif|L|Arab|bijaksana
+Arkan|L|Arab|tiang-tiang penyokong
+Asad|L|Arab|singa
+Asyraf|L|Arab|paling mulia
+Azhar|L|Arab|paling bercahaya
+Aziz|L|Arab|mulia, perkasa
+Azzam|L|Arab|berkemauan keras
+Badar|L|Arab|bulan purnama
+Basyir|L|Arab|pembawa kabar gembira
+Bilal|L|Arab|nama sahabat Nabi, muazin pertama
+Burhan|L|Arab|bukti yang nyata
+Dzaki|L|Arab|cerdas
+Fadhil|L|Arab|utama, mulia
+Fahmi|L|Arab|pemahaman
+Fajar|L|Arab|waktu fajar
+Faqih|L|Arab|sangat paham, ahli fikih
+Farhan|L|Arab|gembira
+Faris|L|Arab|penunggang kuda, kesatria
+Faruq|L|Arab|pembeda yang benar dan yang salah
+Fathan|L|Arab|kemenangan, pembukaan
+Fatih|L|Arab|pembuka, penakluk
+Fauzan|L|Arab|keberhasilan, kemenangan
+Fikri|L|Arab|pemikiran
+Firdaus|L|Arab|surga tertinggi
+Furqan|L|Arab|pembeda yang benar dan yang batil
+Ghani|L|Arab|kaya, berkecukupan
+Habib|L|Arab|yang dicintai
+Hadi|L|Arab|pemberi petunjuk
+Hafiz|L|Arab|penjaga, penghafal Al-Qur'an
+Hakim|L|Arab|bijaksana
+Halim|L|Arab|penyantun, lembut hati
+Hamid|L|Arab|yang memuji
+Hamzah|L|Arab|nama paman Nabi, teguh dan kuat
+Hanif|L|Arab|lurus, berpegang pada kebenaran
+Haris|L|Arab|penjaga
+Harun|L|Arab|nama nabi
+Hasan|L|Arab|baik, tampan
+Hilmi|L|Arab|penyantun, penyabar
+Husain|L|Arab|nama cucu Nabi, baik dan tampan
+Ibrahim|L|Arab|nama nabi, bapak para nabi
+Idris|L|Arab|nama nabi
+Ihsan|L|Arab|kebaikan
+Ilham|L|Arab|ilham, petunjuk dalam hati
+Ilyas|L|Arab|nama nabi
+Imam|L|Arab|pemimpin
+Imran|L|Arab|nama ayah Maryam
+Iqbal|L|Arab|kemajuan, keberuntungan
+Irfan|L|Arab|kearifan, pengetahuan
+Irsyad|L|Arab|bimbingan
+Ismail|L|Arab|nama nabi, Allah mendengar
+Jamal|L|Arab|ketampanan, keindahan
+Kamal|L|Arab|kesempurnaan
+Karim|L|Arab|mulia, dermawan
+Khalid|L|Arab|kekal
+Khalil|L|Arab|sahabat karib
+Latif|L|Arab|lembut
+Luqman|L|Arab|nama ahli hikmah, bijaksana
+Lutfi|L|Arab|lembut hati
+Mahdi|L|Arab|yang mendapat petunjuk
+Mahmud|L|Arab|terpuji
+Malik|L|Arab|raja, pemilik
+Mansur|L|Arab|yang mendapat pertolongan
+Maulana|L|Arab|pelindung kami
+Mubarak|L|Arab|diberkahi
+Muhammad|L|Arab|yang terpuji
+Mukhlis|L|Arab|ikhlas, tulus
+Munir|L|Arab|menerangi, bercahaya
+Musa|L|Arab|nama nabi
+Mustafa|L|Arab|yang terpilih
+Nabil|L|Arab|mulia, berbudi luhur
+Nasir|L|Arab|penolong
+Naufal|L|Arab|dermawan
+Nizam|L|Arab|aturan, ketertiban
+Rafi|L|Arab|tinggi, luhur
+Rais|L|Arab|pemimpin
+Ramadhan|L|Arab|bulan Ramadan
+Rasyid|L|Arab|berada di jalan yang benar
+Rauf|L|Arab|penyayang
+Rayyan|L|Arab|segar, nama pintu surga bagi yang berpuasa
+Ridha|L|Arab|kerelaan
+Rizki|L|Arab|rezeki
+Sabri|L|Arab|penyabar
+Shadiq|L|Arab|jujur
+Saif|L|Arab|pedang
+Saleh|L|Arab|saleh, baik
+Salim|L|Arab|selamat, sehat
+Salman|L|Arab|selamat, nama sahabat Nabi
+Sulaiman|L|Arab|nama nabi
+Syafiq|L|Arab|penyayang
+Syakir|L|Arab|pandai bersyukur
+Syamil|L|Arab|menyeluruh, lengkap
+Syarif|L|Arab|mulia
+Taufik|L|Arab|pertolongan dan bimbingan Allah
+Thariq|L|Arab|bintang malam
+Ubaidillah|L|Arab|hamba kecil Allah
+Umar|L|Arab|nama khalifah kedua, panjang umur
+Utsman|L|Arab|nama khalifah ketiga
+Wafi|L|Arab|menepati janji
+Wahid|L|Arab|satu, tunggal
+Yahya|L|Arab|nama nabi, hidup
+Yasir|L|Arab|mudah
+Yunus|L|Arab|nama nabi
+Yusuf|L|Arab|nama nabi
+Zaid|L|Arab|bertambah, berkembang
+Zain|L|Arab|hiasan, keindahan
+Zakaria|L|Arab|nama nabi, Allah mengingat
+Zaki|L|Arab|suci, bersih
+Zayyan|L|Arab|yang memperindah
+Zubair|L|Arab|nama sahabat Nabi, kuat
+Athaya|U|Arab|pemberian
+Nur|U|Arab|cahaya
+Raihan|U|Arab|tumbuhan harum
+Shafa|U|Arab|kemurnian, nama bukit di Makkah
+Adiba|P|Arab|sopan, terpelajar
+Adila|P|Arab|adil
+Afifah|P|Arab|menjaga kehormatan diri
+Aisyah|P|Arab|hidup sejahtera
+Aliyah|P|Arab|tinggi, luhur
+Alya|P|Arab|tinggi, langit
+Aminah|P|Arab|tepercaya
+Amirah|P|Arab|putri, pemimpin
+Anisa|P|Arab|ramah, teman yang menyenangkan
+Aqila|P|Arab|berakal, cerdas
+Arifah|P|Arab|bijaksana
+Azizah|P|Arab|mulia, disayangi
+Bilqis|P|Arab|nama ratu negeri Saba
+Faizah|P|Arab|pemenang
+Farah|P|Arab|kegembiraan
+Faridah|P|Arab|istimewa, tiada duanya
+Fatimah|P|Arab|nama putri Nabi
+Fitria|P|Arab|suci
+Habibah|P|Arab|yang dicintai
+Hafizah|P|Arab|penjaga, penghafal Al-Qur'an
+Haifa|P|Arab|ramping, anggun
+Hajar|P|Arab|nama ibu Nabi Ismail
+Hana|P|Arab|kebahagiaan
+Hanifah|P|Arab|lurus, teguh dalam kebenaran
+Hasna|P|Arab|cantik, baik
+Hayati|P|Arab|kehidupan
+Hilya|P|Arab|perhiasan
+Humaira|P|Arab|kemerahan pipinya, panggilan Aisyah
+Husna|P|Arab|yang terbaik
+Inayah|P|Arab|perhatian, pertolongan
+Jamilah|P|Arab|cantik
+Kamila|P|Arab|sempurna
+Karima|P|Arab|mulia, dermawan
+Khadijah|P|Arab|nama istri Nabi
+Khairunnisa|P|Arab|sebaik-baik perempuan
+Khalisa|P|Arab|murni, tulus
+Laila|P|Arab|malam
+Latifah|P|Arab|lembut
+Lubna|P|Arab|pohon yang harum getahnya
+Mahira|P|Arab|mahir, terampil
+Maisa|P|Arab|berjalan dengan anggun
+Maryam|P|Arab|nama ibu Nabi Isa
+Maulida|P|Arab|kelahiran
+Mawaddah|P|Arab|kasih sayang
+Mufida|P|Arab|bermanfaat
+Munira|P|Arab|bercahaya
+Mutia|P|Arab|patuh, taat
+Nabila|P|Arab|mulia, berbudi luhur
+Nadhirah|P|Arab|berseri-seri
+Nadira|P|Arab|jarang ada, istimewa
+Nafisa|P|Arab|berharga
+Naila|P|Arab|yang memperoleh, berhasil
+Najla|P|Arab|bermata indah
+Najwa|P|Arab|bisikan, percakapan rahasia
+Naura|P|Arab|bunga
+Nuraini|P|Arab|cahaya mataku
+Qanita|P|Arab|taat
+Rahma|P|Arab|kasih sayang
+Raisa|P|Arab|pemimpin
+Rania|P|Arab|yang memandang
+Rasyidah|P|Arab|berada di jalan yang benar
+Ruqayyah|P|Arab|nama putri Nabi
+Sabila|P|Arab|jalan
+Sakinah|P|Arab|ketenteraman
+Salma|P|Arab|selamat, damai
+Salsabila|P|Arab|mata air di surga
+Samira|P|Arab|teman bercerita di malam hari
+Syahira|P|Arab|termasyhur
+Syakila|P|Arab|elok parasnya
+Syakira|P|Arab|pandai bersyukur
+Syifa|P|Arab|kesembuhan
+Tsabita|P|Arab|teguh pendirian
+Ulfa|P|Arab|keakraban, kasih sayang
+Wafa|P|Arab|kesetiaan
+Wardah|P|Arab|bunga mawar
+Yasmin|P|Arab|bunga melati
+Yusra|P|Arab|kemudahan
+Zahira|P|Arab|bersinar
+Zahra|P|Arab|berseri, bercahaya
+Zaina|P|Arab|indah
+Zainab|P|Arab|nama putri Nabi, pohon yang harum
+Zakia|P|Arab|suci, bersih
+Zulaikha|P|Arab|nama perempuan dalam kisah Nabi Yusuf
+Aditya|L|Sanskerta|matahari
+Ananta|U|Sanskerta|tak terbatas
+Arjuna|L|Sanskerta|putih bersih, tokoh Pandawa
+Arya|L|Sanskerta|mulia
+Bayu|L|Sanskerta|angin
+Bima|L|Sanskerta|dahsyat, tokoh Pandawa yang kuat
+Candra|L|Sanskerta|bulan
+Daniswara|L|Sanskerta|penguasa kekayaan
+Darma|L|Sanskerta|kebajikan, kewajiban
+Dwi|U|Sanskerta|dua, anak kedua
+Eka|U|Sanskerta|satu, anak pertama
+Indra|L|Sanskerta|penguasa langit
+Jaya|L|Sanskerta|menang, berjaya
+Krisna|L|Sanskerta|hitam, tokoh Mahabharata yang bijak
+Kusuma|U|Sanskerta|bunga
+Mahardika|L|Sanskerta|berbudi luhur, bijak
+Mahendra|L|Sanskerta|Indra yang agung
+Nanda|U|Sanskerta|kegembiraan
+Nugraha|L|Sanskerta|anugerah
+Pradipta|L|Sanskerta|bercahaya terang
+Pratama|L|Sanskerta|pertama
+Putra|L|Sanskerta|anak laki-laki
+Rama|L|Sanskerta|menyenangkan, tokoh Ramayana
+Satria|L|Sanskerta|kesatria
+Satya|L|Sanskerta|benar, setia
+Surya|L|Sanskerta|matahari
+Tirta|U|Sanskerta|air suci
+Tri|U|Sanskerta|tiga, anak ketiga
+Wibisana|L|Sanskerta|tokoh Ramayana yang membela kebenaran
+Wira|L|Sanskerta|pahlawan, pemberani
+Wisnu|L|Sanskerta|dewa pemelihara
+Yoga|L|Sanskerta|penyatuan, keselarasan
+Yudha|L|Sanskerta|perjuangan, perang
+Yudhistira|L|Sanskerta|teguh dalam perang, tokoh Pandawa yang jujur
+Anindita|P|Sanskerta|tanpa cela
+Anjani|P|Sanskerta|nama ibu Hanoman
+Candrika|P|Sanskerta|cahaya bulan
+Citra|P|Sanskerta|gambar, rupa
+Dewi|P|Sanskerta|dewi
+Gita|P|Sanskerta|nyanyian
+Indira|P|Sanskerta|nama lain Dewi Laksmi
+Kirana|P|Sanskerta|sinar
+Maheswari|P|Sanskerta|dewi yang agung
+Nirmala|P|Sanskerta|bersih, tanpa noda
+Paramita|P|Sanskerta|kesempurnaan
+Pertiwi|P|Sanskerta|bumi
+Prameswari|P|Sanskerta|permaisuri
+Puspa|P|Sanskerta|bunga
+Putri|P|Sanskerta|anak perempuan, putri
+Ratih|P|Sanskerta|dewi cinta
+Ratna|P|Sanskerta|permata
+Saraswati|P|Sanskerta|dewi ilmu pengetahuan
+Sari|P|Sanskerta|inti, sari bunga
+Sinta|P|Sanskerta|tokoh Ramayana, lambang kesetiaan
+Sri|P|Sanskerta|kemakmuran, gelar kehormatan
+Widya|P|Sanskerta|ilmu pengetahuan
+Agung|L|Jawa|besar, mulia
+Bagas|L|Jawa|sehat, tegap
+Bagus|L|Jawa|baik, tampan
+Dimas|L|Jawa|adik laki-laki
+Galih|L|Jawa|inti kayu yang kuat
+Gilang|L|Jawa|bercahaya terang
+Jati|L|Jawa|sejati
+Panji|L|Jawa|bendera, kesatria dalam cerita Panji
+Prasetya|L|Jawa|janji setia
+Raka|L|Jawa|kakak laki-laki
+Rangga|L|Jawa|gelar kesatria
+Wicaksana|L|Jawa|bijaksana
+Dian|U|Jawa|pelita
+Lintang|U|Jawa|bintang
+Arum|P|Jawa|harum
+Asri|P|Jawa|indah dipandang
+Ayu|P|Jawa|cantik
+Dyah|P|Jawa|putri bangsawan
+Endah|P|Jawa|indah
+Gendis|P|Jawa|gula, manis
+Kartika|P|Jawa|bintang
+Kinanti|P|Jawa|dituntun, nama tembang
+Kinasih|P|Jawa|yang dikasihi
+Laras|P|Jawa|selaras
+Larasati|P|Jawa|tokoh wayang istri Arjuna
+Lestari|P|Jawa|abadi, terpelihara
+Rahayu|P|Jawa|selamat, sejahtera
+Sekar|P|Jawa|bunga
+Wening|P|Jawa|jernih
+Wulan|P|Jawa|bulan
+Bintang|U|Indonesia|bintang
+Cahaya|U|Indonesia|cahaya
+Wahyu|U|Indonesia|petunjuk dari Tuhan
+Anugerah|U|Indonesia|pemberian Tuhan
+Bumi|L|Indonesia|bumi
+Guntur|L|Indonesia|petir
+Langit|L|Indonesia|langit
+Pandu|L|Indonesia|penunjuk jalan
+Samudra|L|Indonesia|lautan luas
+Bulan|P|Indonesia|bulan
+Bunga|P|Indonesia|bunga
+Embun|P|Indonesia|titik air di pagi hari
+Indah|P|Indonesia|indah
+Intan|P|Indonesia|batu intan
+Kasih|P|Indonesia|cinta kasih
+Kejora|P|Indonesia|bintang pagi
+Melati|P|Indonesia|bunga melati
+Mentari|P|Indonesia|matahari
+Mutiara|P|Indonesia|mutiara
+Pelangi|P|Indonesia|pelangi
+Permata|P|Indonesia|batu mulia
+Rinjani|P|Indonesia|nama gunung di Lombok
+Senja|P|Indonesia|waktu matahari terbenam
+Andi|U|Daerah|gelar bangsawan Bugis
+Asep|L|Daerah|tampan (Sunda)
+Euis|P|Daerah|cantik (Sunda)
+Galuh|P|Daerah|sebutan anak perempuan (Banjar)
+Ketut|U|Daerah|anak keempat (Bali)
+Made|U|Daerah|anak kedua (Bali)
+Nyoman|U|Daerah|anak ketiga (Bali)
+Puti|P|Daerah|putri bangsawan (Minangkabau)
+Sutan|L|Daerah|gelar bangsawan (Minangkabau)
+Wayan|U|Daerah|anak pertama (Bali)
+Benjamin|L|Ibrani|anak tangan kanan
+Daniel|L|Ibrani|Tuhan adalah hakimku
+David|L|Ibrani|yang dikasihi
+Elia|L|Ibrani|Allahku adalah Tuhan
+Gabriel|L|Ibrani|Tuhan adalah kekuatanku
+Immanuel|L|Ibrani|Tuhan beserta kita
+Jonathan|L|Ibrani|pemberian Tuhan
+Joshua|L|Ibrani|Tuhan menyelamatkan
+Michael|L|Ibrani|siapa yang seperti Tuhan
+Mateus|L|Ibrani|pemberian Tuhan
+Nathan|L|Ibrani|pemberian
+Raphael|L|Ibrani|Tuhan menyembuhkan
+Samuel|L|Ibrani|Tuhan mendengar
+Abigail|P|Ibrani|kegembiraan ayah
+Anna|P|Ibrani|anugerah
+Elizabeth|P|Ibrani|Tuhan adalah sumpahku
+Eva|P|Ibrani|kehidupan
+Sarah|P|Ibrani|putri, bangsawan
+Alexander|L|Yunani|pelindung manusia
+Andreas|L|Yunani|berani
+Nicholas|L|Yunani|kemenangan rakyat
+Petrus|L|Yunani|batu karang
+Philip|L|Yunani|pencinta kuda
+Theodore|L|Yunani|hadiah Tuhan
+Timotius|L|Yunani|menghormati Tuhan
+Agatha|P|Yunani|baik
+Angela|P|Yunani|malaikat, utusan
+Chloe|P|Yunani|tunas hijau
+Helena|P|Yunani|cahaya terang
+Irene|P|Yunani|damai
+Katarina|P|Yunani|murni
+Melissa|P|Yunani|lebah madu
+Nicole|P|Yunani|kemenangan rakyat
+Selena|P|Yunani|bulan
+Sofia|P|Yunani|kebijaksanaan
+Stephanie|P|Yunani|mahkota
+Veronica|P|Yunani|pembawa kemenangan
+Zoe|P|Yunani|kehidupan
+Felix|L|Latin|bahagia, beruntung
+Kristian|L|Latin|pengikut Kristus
+Leo|L|Latin|singa
+Victor|L|Latin|pemenang
+Vincent|L|Latin|yang menang
+Amanda|P|Latin|layak dicintai
+Aurelia|P|Latin|keemasan
+Aurora|P|Latin|fajar
+Beatrice|P|Latin|pembawa kebahagiaan
+Clara|P|Latin|terang, jernih
+Diana|P|Latin|dewi bulan
+Felicia|P|Latin|bahagia
+Gloria|P|Latin|kemuliaan
+Grace|P|Latin|anugerah
+Laura|P|Latin|daun laurel, kemenangan
+Natalia|P|Latin|hari kelahiran
+Olivia|P|Latin|zaitun
+Patricia|P|Latin|bangsawan
+Regina|P|Latin|ratu
+Renata|P|Latin|lahir kembali
+Rosa|P|Latin|mawar
+Stella|P|Latin|bintang
+Tiara|P|Latin|mahkota kecil
+Valerie|P|Latin|kuat, sehat
+Victoria|P|Latin|kemenangan
+Viola|P|Latin|bunga violet
+Edward|L|Eropa|penjaga kekayaan (Inggris Kuno)
+Kevin|L|Eropa|lahir dengan rupa yang elok (Irlandia)
+Richard|L|Eropa|penguasa yang kuat (Jermanik)
+Robert|L|Eropa|termasyhur (Jermanik)
+Ryan|L|Eropa|raja kecil (Irlandia)
+William|L|Eropa|pelindung yang teguh (Jermanik)
+Bella|P|Eropa|cantik (Italia)
+Emma|P|Eropa|utuh (Jermanik)
+Nadia|P|Eropa|harapan (Slavia)
+Vera|P|Eropa|iman (Rusia), benar (Latin)

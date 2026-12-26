@@ -166,15 +166,15 @@ ${LARI('Buat foto')}${P}`,
       [['Apakah semua browser bisa membuka WebP?', 'Ya, semua browser modern termasuk Safari sejak 2020. Yang belum tentu bisa adalah aplikasi lama dan beberapa formulir pendaftaran.'], ['Apakah transparannya tetap ada?', 'Tetap. WebP mendukung transparan seperti PNG dengan ukuran jauh lebih kecil.']], ['webp-ke-jpg', 'kompres-gambar', 'gambar-ke-ico', 'konversi-gambar']],
   ].map(([id, name, ke, short, kata, title, desc, ket, accept, mutu, faq, terkait]) => ({ id, cat: 'img', ikon: 'file-image', name, short, kata, title, desc, tool: 'ubah-format', atur: { ke }, js: ['foto.js', 't-gambar.js'], panel: panelFormat('ubah-format', { ket, accept, mutu, latar: ke === 'image/jpeg' }), how: ['Pilih satu atau banyak gambar.', mutu ? 'Atur kualitasnya. Angka 90% sudah cukup untuk hampir semua keperluan.' : 'Pilih ukuran asli, atau kecilkan bila perlu.', 'Klik <strong>Ubah sekarang</strong>, lalu unduh satu per satu atau dalam ZIP.'], faq: [...faq, PRIV], terkait })),
   {
-    id: 'foto-ke-sketsa', cat: 'img', ikon: 'pencil', name: 'Foto Jadi Sketsa', short: 'Ubah foto jadi gambar pensil, tinta, atau kartun.', kata: 'foto jadi kartun lukisan pensil sketch pencil anime line art hitam putih gambar tangan',
-    title: 'Foto Jadi Sketsa Pensil dan Kartun Online', desc: 'Ubah foto jadi sketsa pensil, pensil warna, garis tinta, atau kartun dalam hitungan detik. Tebal garis bisa diatur. Gratis tanpa aplikasi.',
+    id: 'foto-ke-sketsa', cat: 'img', ikon: 'pencil', name: 'Foto Jadi Sketsa', short: 'Ubah foto jadi gambar pensil atau garis tinta.', kata: 'foto jadi sketsa lukisan pensil sketch pencil line art hitam putih gambar tangan sketsa wajah online',
+    title: 'Foto Jadi Sketsa Pensil Online Gratis', desc: 'Ubah foto jadi sketsa pensil, pensil warna, atau garis tinta dalam hitungan detik. Tebal garis bisa diatur. Gratis tanpa aplikasi, foto tidak diunggah.',
     js: ['foto.js', 't-foto.js'],
     panel: `${DROP('foto-ke-sketsa')}
 <div data-kerja hidden>${STAGE('Hasil sketsa').replace('class="bidang"','class="bidang lengket"')}<div class="opts">${fSeg('gaya', 'Gaya', [['pensil', 'Pensil'], ['warna', 'Pensil warna'], ['tinta', 'Garis tinta'], ['kartun', 'Kartun']], 'pensil')}${fGeser('foto-ke-sketsa', 'tebal', 'Tebal garis', 10, 100, 50, 5)}${fGeser('foto-ke-sketsa', 'halus', 'Kehalusan', 0, 100, 40, 5)}</div></div>
 ${LARI('Simpan sketsa')}${P}`,
     how: ['Pilih foto dengan wajah atau objek yang jelas.', 'Pilih gaya, lalu atur tebal garis dan kehalusannya.', 'Klik <strong>Simpan sketsa</strong>.'],
     faq: [['Foto seperti apa yang hasilnya bagus?', 'Foto dengan cahaya cukup dan latar polos. Kalau latarnya ramai, hapus dulu lewat <a href="hapus-background.html">Hapus Background Foto</a> lalu beri latar putih.'], ['Bisa dipakai untuk mewarnai anak?', 'Bisa. Pilih gaya Garis tinta, naikkan kehalusan, lalu cetak hasilnya.'], PRIV],
-    terkait: ['foto-hitam-putih', 'edit-foto', 'hapus-background', 'cetak-foto'],
+    terkait: ['foto-jadi-kartun', 'foto-hitam-putih', 'edit-foto', 'hapus-background', 'cetak-foto'],
   },
   {
     id: 'foto-hitam-putih', cat: 'img', ikon: 'contrast', name: 'Foto Hitam Putih', short: 'Ubah foto warna jadi hitam putih yang tegas.', kata: 'black and white grayscale bw foto hitam putih', tool: 'edit-foto', atur: { filter: 'hp' },
