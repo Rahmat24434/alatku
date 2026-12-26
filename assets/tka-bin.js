@@ -79,5 +79,4 @@
       ['kt', TI, 'Tentukan benar atau salah setiap pernyataan berdasarkan teks.', ['Kafein menambah tenaga tubuh.', 'Penulis menganjurkan tidur yang cukup.', 'Orang yang bisa terlelap setelah minum kopi belum tentu tidur nyenyak.'], [false, true, true], 'Kafein hanya menunda rasa kantuk, tidak menambah tenaga.']] }
   ] };
   // satu paket bacaan: pilihan diacak, kuncinya ikut berpindah
-  T.dariBaca = function (b) { return b.q.map(function (x) { var u = x[0] === 'kt' ? x[3].map(function (_, i) { return i; }) : T.kocok(x[3].map(function (_, i) { return i; })); return { t: x[0], e: x[1], m: b.judul, s: x[2], o: u.map(function (i) { return x[3][i]; }), k: x[0] === 'pg' ? u.indexOf(x[4]) : x[0] === 'mc' ? x[4].map(function (i) { return u.indexOf(i); }).sort(function (a, c) { return a - c; }) : x[4], p: x[5], l: x[6], baca: b }; }); };
 })(typeof window !== 'undefined' ? window : globalThis);

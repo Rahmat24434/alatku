@@ -1,6 +1,6 @@
 # Alatku
 
-527 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+543 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -83,6 +83,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Usaha & Excel**
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
+- [Jurnal Umum & Laporan Keuangan](https://urusanku.id/alatku/jurnal-umum.html): Catat jurnal, lalu buku besar, neraca lajur, dan laporannya jadi sendiri.
 - [Absensi QR Code](https://urusanku.id/alatku/absensi-qr.html): Kartu QR, pindai lewat kamera, rekap ke Excel.
 - [Buku Tamu Digital](https://urusanku.id/alatku/buku-tamu.html): Untuk kantor, sekolah, dan pernikahan. Ada tanda tangan.
 - [Aplikasi Nomor Antrian](https://urusanku.id/alatku/nomor-antrian.html): Ambil nomor, panggil dengan suara, dan layar untuk TV.
@@ -147,6 +148,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Denah Rumah Online](https://urusanku.id/alatku/denah-rumah.html): Gambar denah dengan ukuran, isi perabotnya, lalu lihat 3D.
 - [Pembuat Prompt Foto AI](https://urusanku.id/alatku/prompt-foto-ai.html): 41 tema siap salin untuk Gemini, ChatGPT, dan lainnya.
 - [Photobooth Web](https://urusanku.id/alatku/photobooth.html): Foto strip dari kamera laptop atau HP, lengkap dengan bingkai.
 - [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
@@ -213,10 +215,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Penghasilan YouTube](https://urusanku.id/alatku/penghasilan-youtube.html): Perkiraan pendapatan dari tayangan dan RPM kanalmu.
 - [Engagement Rate](https://urusanku.id/alatku/engagement-rate.html): Hitung ER Instagram dan TikTok dari pengikut atau jangkauan.
 - [Label Produk & Stiker](https://urusanku.id/alatku/label-produk.html): Label keripik, sambal, kopi, madu, dan stiker terima kasih siap cetak.
-- [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
 - [Amplop Lebaran Siap Cetak](https://urusanku.id/alatku/amplop-lebaran.html): Template amplop THR anak, dewasa, dan angpao Imlek. Gunting, lipat, lem.
-- [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
-- [Jadwal Piket & Daftar Hadir](https://urusanku.id/alatku/jadwal-piket.html): Template piket kelas, absen, dan planner yang lucu.
 - [Template CV](https://urusanku.id/alatku/template-cv.html): CV dua kolom, estetik, berfoto, dan polos ramah ATS.
 - [Tulisan Tempel Siap Cetak](https://urusanku.id/alatku/tulisan-tempel.html): Dilarang parkir, area CCTV, tutup pintu, WiFi, toilet, dan toko tutup.
 - [Infografis APBDes](https://urusanku.id/alatku/infografis-apbdes.html): Pendapatan dan belanja desa jadi baliho yang mudah dibaca warga.
@@ -265,7 +264,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Teks & Tulisan**
 
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
-- [Susunan Acara & Teks MC](https://urusanku.id/alatku/susunan-acara.html): Rundown dan naskah pembawa acara untuk 21 jenis acara.
+- [Teks MC](https://urusanku.id/alatku/teks-mc.html): Naskah pembawa acara formal, pengajian, pernikahan, dan upacara.
+- [Teks Pidato](https://urusanku.id/alatku/teks-pidato.html): 25 topik pidato dan sambutan, bisa singkat atau lengkap.
+- [Susunan Acara](https://urusanku.id/alatku/susunan-acara.html): Rundown 21 jenis acara dengan jam otomatis, plus naskah MC.
+- [Kamus Jawa Krama](https://urusanku.id/alatku/kamus-krama.html): 370 kata: ngoko, krama, krama inggil, plus pengubah kalimat.
 - [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
 - [Kumpulan Prompt ChatGPT](https://urusanku.id/alatku/prompt-chatgpt.html): 34 prompt siap isi untuk guru, skripsi, jualan, dan kerja.
 - [Kumpulan & Pembuat Pantun](https://urusanku.id/alatku/kumpulan-pantun.html): Lucu, nasihat, gombal, pembuka acara, dan buatan sendiri.
@@ -291,7 +293,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Aksara Sunda](https://urusanku.id/alatku/aksara-sunda.html): Tulisan Latin ke aksara Sunda baku dan sebaliknya.
 - [Aksara Lontara](https://urusanku.id/alatku/aksara-lontara.html): Tulisan Latin ke aksara Bugis dan Makassar.
 - [Nama Kamu dalam Bahasa Lain](https://urusanku.id/alatku/nama-dalam-bahasa.html): Jepang, Korea, Arab, Mandarin, dan Rusia.
-- [Irregular Verb dan Artinya](https://urusanku.id/alatku/irregular-verb.html): V1, V2, V3 lengkap dengan arti, suara, dan latihan.
 - [Nulis Online](https://urusanku.id/alatku/nulis-online.html): Ubah ketikan jadi tulisan tangan di kertas bergaris.
 - [Pembuat Daftar Pustaka](https://urusanku.id/alatku/daftar-pustaka.html): Format APA, Harvard, MLA, Chicago, dan IEEE.
 - [Hitung Kata](https://urusanku.id/alatku/hitung-kata.html): Jumlah kata, karakter, kalimat, dan waktu baca.
@@ -327,7 +328,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Right Issue](https://urusanku.id/alatku/kalkulator-right-issue.html): Harga teoritis, nilai HMETD, dan dana untuk menebus.
 - [Kalkulator Online](https://urusanku.id/alatku/kalkulator-ilmiah.html): Kalkulator biasa dan ilmiah, tulis hitungan apa adanya.
 - [Hitung Umur & Tanggal](https://urusanku.id/alatku/hitung-umur.html): Umur per tanggal tertentu, selisih hari, dan hari kerja.
-- [Kalkulator Nilai SNBP 2027](https://urusanku.id/alatku/kalkulator-snbp.html): Hitung rata-rata rapor, mapel pendukung, dan kuota eligible.
 - [Kalkulator Persen & Diskon](https://urusanku.id/alatku/kalkulator-persen.html): Hitung persen, diskon, dan kenaikan harga.
 - [Kalkulator Diskon](https://urusanku.id/alatku/kalkulator-diskon.html): Harga sesudah diskon ganda, voucher, dan cashback.
 - [Kurs Dolar Hari Ini](https://urusanku.id/alatku/kurs-dollar.html): 1 dolar berapa rupiah, juga riyal, ringgit, dan won.
@@ -399,7 +399,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Cek Zodiak & Shio](https://urusanku.id/alatku/cek-zodiak-shio.html): Zodiak, shio, unsur, dan weton dari tanggal lahir.
 - [Konversi Ukuran Sepatu](https://urusanku.id/alatku/ukuran-sepatu.html): Panjang kaki cm ke EU, US, dan UK.
 - [Kalkulator IPK](https://urusanku.id/alatku/kalkulator-ipk.html): Hitung IP semester, IPK, dan target kelulusan.
-- [Nilai Akhir & Target UAS](https://urusanku.id/alatku/nilai-akhir.html): Nilai akhir dari tugas, UTS, dan UAS.
 - [Kalkulator Pythagoras](https://urusanku.id/alatku/pythagoras.html): Sisi segitiga siku-siku dan langkahnya.
 - [Jarak, Kecepatan, Waktu](https://urusanku.id/alatku/jarak-kecepatan-waktu.html): Hitung lama perjalanan dan jam tiba.
 - [Kalkulator Skala Peta](https://urusanku.id/alatku/skala-peta.html): Jarak sebenarnya, jarak peta, dan skala.
@@ -442,27 +441,45 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 - [Kalkulator Cinta](https://urusanku.id/alatku/kalkulator-cinta.html): Permainan huruf dari dua nama, hanya untuk seru-seruan.
 
-**Undian & Anak**
+**Sekolah & Guru**
 
-- [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Latihan UTBK SNBT](https://urusanku.id/alatku/latihan-snbt.html): 7 subtes sesuai susunan 2027, dengan pembahasan dan simulasi waktu asli.
+- [Koreksi LJK Online](https://urusanku.id/alatku/koreksi-ljk.html): Pindai lembar jawaban dengan kamera HP, nilai langsung keluar.
+- [Buat LJK](https://urusanku.id/alatku/buat-ljk.html): Lembar jawaban 5 sampai 100 soal, siap cetak dan bisa dipindai.
+- [Buat & Acak Soal Ujian](https://urusanku.id/alatku/buat-soal.html): Acak soal Word menjadi paket A sampai E, lengkap dengan kuncinya.
+- [Modul Ajar & RPP Mendalam](https://urusanku.id/alatku/modul-ajar.html): RPP atau modul ajar pembelajaran mendalam, langsung jadi file Word.
+- [Catatan Wali Kelas](https://urusanku.id/alatku/catatan-wali-kelas.html): Catatan rapor untuk satu kelas sekaligus, bisa ke Excel.
+- [Jurnal 7 Kebiasaan Anak Hebat](https://urusanku.id/alatku/jurnal-7-kebiasaan.html): Cetak jurnal bulanan, mingguan, harian, atau isi langsung di HP.
+- [Persamaan & Lawan Kata](https://urusanku.id/alatku/sinonim-antonim.html): 378 kata dengan sinonim dan antonimnya, plus latihan soal.
 - [Peta Buta Indonesia & Dunia](https://urusanku.id/alatku/peta-buta.html): 38 provinsi, tiap pulau, tiap provinsi, sampai benua.
-- [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
 - [Buat Jadwal Pelajaran](https://urusanku.id/alatku/jadwal-pelajaran.html): Jadwal sekolah bergambar untuk dicetak atau wallpaper HP.
+- [Soal Matematika SD](https://urusanku.id/alatku/soal-matematika-sd.html): Buat lembar soal acak dengan kunci jawaban, siap cetak.
+- [Kalkulator Nilai SNBP 2027](https://urusanku.id/alatku/kalkulator-snbp.html): Hitung rata-rata rapor, mapel pendukung, dan kuota eligible.
+- [Nilai Akhir & Target UAS](https://urusanku.id/alatku/nilai-akhir.html): Nilai akhir dari tugas, UTS, dan UAS.
+- [Irregular Verb dan Artinya](https://urusanku.id/alatku/irregular-verb.html): V1, V2, V3 lengkap dengan arti, suara, dan latihan.
 - [Game Edukasi Anak](https://urusanku.id/alatku/game-edukasi-anak.html): 12 permainan TK dan SD: hitung, huruf, bayangan, pola.
 - [Belajar Membaca Anak](https://urusanku.id/alatku/belajar-membaca.html): Suku kata bersuara, kata bergambar, dan lembar PDF.
-- [Belajar Hiragana dan Katakana](https://urusanku.id/alatku/belajar-hiragana.html): Tabel lengkap, urutan goresan, kuis, dan lembar tulis.
 - [Lembar Kerja Anak TK](https://urusanku.id/alatku/lembar-kerja-anak.html): Buat lembar latihan TK dan PAUD, langsung jadi PDF.
 - [Mewarnai Gambar](https://urusanku.id/alatku/mewarnai-gambar.html): Ratusan gambar untuk diwarnai di layar atau dicetak.
 - [Menebalkan Huruf Hijaiyah](https://urusanku.id/alatku/menebalkan-huruf-hijaiyah.html): Lembar latihan alif sampai ya, harakat, dan huruf sambung.
+- [Belajar Hiragana dan Katakana](https://urusanku.id/alatku/belajar-hiragana.html): Tabel lengkap, urutan goresan, kuis, dan lembar tulis.
+- [Tabel & Latihan Perkalian](https://urusanku.id/alatku/tabel-perkalian.html): Tabel perkalian 1-10 dan latihan cepat.
+- [Pembuat TTS](https://urusanku.id/alatku/teka-teki-silang.html): Buat teka-teki silang dari kata dan petunjukmu.
+- [Pembuat Cari Kata](https://urusanku.id/alatku/cari-kata.html): Kotak huruf untuk mencari kata tersembunyi.
+- [Bel Sekolah Otomatis](https://urusanku.id/alatku/bel-sekolah.html): Jadwal tiap hari, bunyi bel, dan pengumuman suara.
+- [Jadwal Piket & Daftar Hadir](https://urusanku.id/alatku/jadwal-piket.html): Template piket kelas, absen, dan planner yang lucu.
+- [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
+- [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
+
+**Undian & Acak**
+
+- [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
+- [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
 - [Kocok Arisan Online](https://urusanku.id/alatku/kocok-arisan.html): Undi pemenang arisan dan urutan bulannya.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
 - [Angka Acak](https://urusanku.id/alatku/angka-acak.html): Undi nomor kupon atau pilih angka 1 sampai 100.
-- [Soal Matematika SD](https://urusanku.id/alatku/soal-matematika-sd.html): Buat lembar soal acak dengan kunci jawaban, siap cetak.
-- [Tabel & Latihan Perkalian](https://urusanku.id/alatku/tabel-perkalian.html): Tabel perkalian 1-10 dan latihan cepat.
-- [Pembuat TTS](https://urusanku.id/alatku/teka-teki-silang.html): Buat teka-teki silang dari kata dan petunjukmu.
-- [Pembuat Cari Kata](https://urusanku.id/alatku/cari-kata.html): Kotak huruf untuk mencari kata tersembunyi.
 - [Sudoku](https://urusanku.id/alatku/sudoku.html): Main sudoku tiga tingkat atau cetak soalnya.
 - [Lempar Dadu](https://urusanku.id/alatku/lempar-dadu.html): Satu sampai enam dadu, juga dadu 4 sampai 100 sisi.
 - [Lempar Koin](https://urusanku.id/alatku/lempar-koin.html): Angka atau gambar, lengkap dengan hitungannya.
@@ -472,12 +489,14 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
+- [Pasangkan Gambar](https://urusanku.id/alatku/pasangkan-gambar.html): Hubungkan dua gambar yang sama sebelum waktunya habis.
 - [Susun Balok](https://urusanku.id/alatku/susun-balok.html): Puzzle balok 8 x 8, santai tanpa batas waktu.
 - [Ludo](https://urusanku.id/alatku/ludo.html): Lawan komputer atau 2 sampai 4 orang di satu layar.
 - [Solitaire](https://urusanku.id/alatku/solitaire.html): Klondike klasik, setiap soal pasti bisa diselesaikan.
 - [Spider Solitaire](https://urusanku.id/alatku/spider-solitaire.html): Dua dek kartu, pilih satu, dua, atau empat jenis.
 - [FreeCell](https://urusanku.id/alatku/freecell.html): Solitaire adu strategi, semua kartu terbuka.
 - [Sambung Kata](https://urusanku.id/alatku/sambung-kata.html): Cari kata dari awalan atau akhiran, lalu main lawan komputer.
+- [Pencari Kata TTS & Susun Huruf](https://urusanku.id/alatku/pencari-kata.html): Isi huruf yang diketahui, kata yang cocok langsung muncul.
 - [Tebak Kata](https://urusanku.id/alatku/tebak-kata.html): Temukan kata rahasia dalam enam tebakan, ada kata harian.
 - [Tebak Emoji](https://urusanku.id/alatku/tebak-emoji.html): Tebak kata, makanan, peribahasa, dan cerita dari gambar.
 - [Tebak Provinsi Indonesia](https://urusanku.id/alatku/tebak-provinsi.html): Ketuk provinsinya di peta, atau tebak ibu kotanya.
@@ -505,7 +524,6 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Kalender Jawa 2027](https://urusanku.id/alatku/kalender-jawa-2027.html): Weton, pasaran, tanggal Jawa, wuku, dan libur nasional.
 - [Kalender Bali 2027](https://urusanku.id/alatku/kalender-bali-2027.html): Galungan, Kuningan, purnama, tilem, tumpek, dan wuku.
-- [Bel Sekolah Otomatis](https://urusanku.id/alatku/bel-sekolah.html): Jadwal tiap hari, bunyi bel, dan pengumuman suara.
 - [Stopwatch Online](https://urusanku.id/alatku/stopwatch.html): Hitung waktu dengan catatan putaran.
 - [Timer Online](https://urusanku.id/alatku/timer.html): Hitung mundur 1, 5, 10, 25 menit dengan bunyi.
 - [Jam Sekarang](https://urusanku.id/alatku/jam-online.html): Jam WIB, WITA, WIT, dan kota dunia.
@@ -563,6 +581,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kode Plat Nomor](https://urusanku.id/alatku/plat-nomor.html): Plat DA, KT, AD, atau PY dari daerah mana.
 - [Kode Telepon Daerah](https://urusanku.id/alatku/kode-telepon.html): Kode area 021, 0511, 0274, dan kota lain.
 - [Tautan Layanan Resmi](https://urusanku.id/alatku/layanan-resmi.html): Situs resmi pajak, BPJS, CPNS, bansos, NISN, dan lainnya.
+- [Cek Desil Bansos](https://urusanku.id/alatku/cek-desil.html): Situs resmi cek desil DTSEN dan arti desil 1 sampai 10.
 
 **Keamanan & Pengembang**
 
