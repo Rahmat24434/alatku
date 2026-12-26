@@ -1,6 +1,6 @@
 # Alatku
 
-411 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+420 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -388,7 +388,16 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Game & Kuis**
 
+- [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
 - [Truth or Dare](https://urusanku.id/alatku/truth-or-dare.html): Botol putar dan 288 kartu truth or dare bahasa Indonesia.
+- [Main Catur](https://urusanku.id/alatku/catur.html): Lawan komputer lima tingkat atau main berdua.
+- [Gabung Angka 2048](https://urusanku.id/alatku/gabung-angka.html): Geser kotak dan gabungkan angka yang sama.
+- [Game Ular](https://urusanku.id/alatku/game-ular.html): Permainan ular klasik, di laptop dan HP.
+- [Sapu Ranjau](https://urusanku.id/alatku/sapu-ranjau.html): Buka kotak yang aman, tandai yang berisi ranjau.
+- [Congklak](https://urusanku.id/alatku/congklak.html): Dakon tradisional, lawan komputer atau berdua.
+- [Tic Tac Toe dan Catur Jawa](https://urusanku.id/alatku/tic-tac-toe.html): Tiga sejajar atau lima sejajar, lawan komputer atau teman.
+- [Empat Sejajar](https://urusanku.id/alatku/empat-sejajar.html): Jatuhkan keping dan sejajarkan empat.
+- [Game Memori](https://urusanku.id/alatku/memori.html): Cari pasangan kartu, sendiri atau sampai empat pemain.
 - [Kartu Deep Talk](https://urusanku.id/alatku/deep-talk.html): Pertanyaan untuk ngobrol lebih dalam, satu kartu satu topik.
 - [Tarik Tambang Matematika](https://urusanku.id/alatku/tarik-tambang-matematika.html): Dua tim adu cepat berhitung, talinya ikut tertarik.
 - [Tarik Tambang Kuis](https://urusanku.id/alatku/tarik-tambang-kuis.html): Cerdas cermat dua tim, soalnya bisa buatan sendiri.
