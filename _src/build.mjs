@@ -29,7 +29,7 @@ export const KATEGORI = [
   ['av', 'Video & Audio', 'Kompres video, potong lagu, rekam layar, piano, dan stem gitar'],
   ['txt', 'Teks & Tulisan', 'Huruf unik, simbol, aksara, dan daftar pustaka'],
   ['hit', 'Kalkulator', 'Uang, listrik, kesehatan, sekolah, dan satuan'],
-  ['acak', 'Undian & Kelas', 'Spin, arisan, bagi kelompok, dan soal cetak'],
+  ['acak', 'Undian & Anak', 'Spin, arisan, lembar kerja TK, mewarnai, dan soal cetak'],
   ['main', 'Game & Kuis', 'Truth or dare, game klasik, kuis, dan permainan kelas'],
   ['waktu', 'Waktu', 'Stopwatch, timer, jam, dan hitung mundur'],
   ['uji', 'Tes Online', 'Cek keyboard, layar, kamera, internet, buta warna, dan reaksi'],
@@ -64,7 +64,8 @@ const URUT = {
   img: 'hapus-background hapus-objek gambar-ke-svg kompres-gambar kompres-foto-200kb perjelas-foto crop-foto ubah-ukuran-gambar teks-di-foto gabung-foto edit-foto scan-qr qr-code heic-ke-jpg webp-ke-jpg jpg-ke-png png-ke-jpg jpg-ke-webp konversi-gambar svg-ke-png svg-ke-pdf foto-tanpa-crop twibbon sensor-foto watermark-foto buat-barcode putar-foto crop-foto-bulat tanda-tangan foto-hitam-putih foto-ke-sketsa buat-meme buat-gif',
   kon: 'edit-video desainku photobooth kartu-ucapan-online template-video desain-gambar buat-presentasi edit-ppt video-tahun-baru jedag-jedug gabung-video foto-jadi-video video-ulang-tahun undangan-video video-promosi video-ucapan intro-video efek-video efek-foto tambah-musik-video ubah-ukuran-video kecepatan-video subtitle-video efek-suara musik-latar pengubah-suara teks-di-video crop-video pecah-video kolase-video watermark-video mp3-ke-mp4 green-screen-video buat-stiker buat-carousel buat-infografis papan-tulis mockup-desain template-dokumen buat-planner thumbnail-youtube buat-quotes buat-poster kartu-ucapan buat-undangan buat-sertifikat daftar-menu template-story buat-logo kartu-nama buat-spanduk potong-feed susun-feed ukuran-konten hashtag buat-caption buat-bio ide-konten teleprompter balik-video gif-ke-mp4 hapus-noise-suara monetisasi-youtube penghasilan-youtube engagement-rate',
   av: 'kompres-video potong-video video-ke-mp3 potong-mp3 gabung-mp3 konversi-mp3 konversi-video-mp4 video-ke-gif hapus-suara-video hapus-vokal transkrip-audio piano-online stem-gitar kompres-mp3 rekam-suara rekam-layar rekam-video suara-ke-teks teks-ke-suara',
-  main: 'game-online game-motor truth-or-dare catur gabung-angka game-ular sapu-ranjau congklak tic-tac-toe empat-sejajar memori deep-talk tarik-tambang-matematika tarik-tambang-kuis ular-tangga mancing-kata buat-kuis belajar-mengetik puzzle-foto',
+  acak: 'roda-undian lembar-kerja-anak mewarnai-gambar kocok-arisan bagi-kelompok acak-nama angka-acak soal-matematika-sd tabel-perkalian teka-teki-silang cari-kata sudoku lempar-dadu lempar-koin papan-skor tasbih-digital',
+  main: 'game-online game-motor tebak-kata tebak-emoji tebak-bendera tebak-tebakan truth-or-dare catur gabung-angka game-ular sapu-ranjau congklak tic-tac-toe empat-sejajar memori deep-talk tarik-tambang-matematika tarik-tambang-kuis ular-tangga mancing-kata buat-kuis belajar-mengetik puzzle-foto',
   waktu: 'stopwatch timer jam-online hitung-mundur-tahun-baru hitung-mundur tanggal-hari-ini alarm-online konversi-zona-waktu pomodoro metronom',
   ref: 'cuaca-hari-ini gempa-terkini koordinat-lokasi cek-operator kode-bank plat-nomor kode-telepon layanan-resmi',
   uji: 'tes-kecepatan-internet tes-buta-warna cek-ip tes-keyboard tes-mouse tes-cps tes-reaksi tes-layar tes-kamera tes-mikrofon kompas-online',
@@ -248,7 +249,7 @@ for (const [id, a] of Object.entries(APL)) {
 // ---------- beranda ----------
 const tampak = ALAT.filter((t) => !t.sembunyi);
 const adaAv = tampak.some((t) => t.cat === 'av'), adaWord = tampak.some((t) => t.id === 'word-ke-pdf');
-const POPULER = ['word-ke-pdf', 'kompres-pdf', 'edit-video', 'desainku', 'hitung-mundur-tahun-baru', 'kartu-ucapan-online', 'jpg-ke-word', 'photobooth', 'template-excel', 'kasir-gratis', 'buat-presentasi', 'edit-ppt', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'hapus-objek', 'buat-stiker', 'game-online', 'catatan-online', 'kompres-video', 'roda-undian'].filter((id) => tampak.some((t) => t.id === id));
+const POPULER = ['word-ke-pdf', 'kompres-pdf', 'edit-video', 'desainku', 'hitung-mundur-tahun-baru', 'kartu-ucapan-online', 'jpg-ke-word', 'photobooth', 'template-excel', 'kasir-gratis', 'buat-presentasi', 'edit-ppt', 'hapus-background', 'kurs-dollar', 'huruf-aesthetic', 'gambar-ke-teks', 'edit-pdf', 'perjelas-foto', 'hapus-objek', 'buat-stiker', 'game-online', 'mewarnai-gambar', 'lembar-kerja-anak', 'tebak-kata', 'catatan-online', 'kompres-video', 'roda-undian'].filter((id) => tampak.some((t) => t.id === id));
 const kartu = (t) => `<a class="tool-card" href="${url(t)}" data-search="${e([t.name, t.short, t.kata || '', t.id.replace(/-/g, ' ')].join(' ').toLowerCase())}">
   ${ubin(t)}<span class="tc-text"><b>${e(t.name)}</b><span>${e(t.short)}</span></span>
 </a>`;

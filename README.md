@@ -1,6 +1,6 @@
 # Alatku
 
-439 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+445 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -385,27 +385,33 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Kubikasi](https://urusanku.id/alatku/kalkulator-kubikasi.html): Kayu, log, pasir di truk, dan galian.
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 
-**Undian & Kelas**
+**Undian & Anak**
 
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
+- [Lembar Kerja Anak TK](https://urusanku.id/alatku/lembar-kerja-anak.html): Buat lembar latihan TK dan PAUD, langsung jadi PDF.
+- [Mewarnai Gambar](https://urusanku.id/alatku/mewarnai-gambar.html): Ratusan gambar untuk diwarnai di layar atau dicetak.
 - [Kocok Arisan Online](https://urusanku.id/alatku/kocok-arisan.html): Undi pemenang arisan dan urutan bulannya.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
 - [Angka Acak](https://urusanku.id/alatku/angka-acak.html): Undi nomor kupon atau pilih angka 1 sampai 100.
-- [Lempar Dadu](https://urusanku.id/alatku/lempar-dadu.html): Satu sampai enam dadu, juga dadu 4 sampai 100 sisi.
-- [Lempar Koin](https://urusanku.id/alatku/lempar-koin.html): Angka atau gambar, lengkap dengan hitungannya.
-- [Papan Skor](https://urusanku.id/alatku/papan-skor.html): Skor badminton, voli, futsal, dan lomba.
-- [Tasbih Digital](https://urusanku.id/alatku/tasbih-digital.html): Penghitung zikir 33, 99, atau 100 dengan getar.
 - [Soal Matematika SD](https://urusanku.id/alatku/soal-matematika-sd.html): Buat lembar soal acak dengan kunci jawaban, siap cetak.
 - [Tabel & Latihan Perkalian](https://urusanku.id/alatku/tabel-perkalian.html): Tabel perkalian 1-10 dan latihan cepat.
 - [Pembuat TTS](https://urusanku.id/alatku/teka-teki-silang.html): Buat teka-teki silang dari kata dan petunjukmu.
 - [Pembuat Cari Kata](https://urusanku.id/alatku/cari-kata.html): Kotak huruf untuk mencari kata tersembunyi.
 - [Sudoku](https://urusanku.id/alatku/sudoku.html): Main sudoku tiga tingkat atau cetak soalnya.
+- [Lempar Dadu](https://urusanku.id/alatku/lempar-dadu.html): Satu sampai enam dadu, juga dadu 4 sampai 100 sisi.
+- [Lempar Koin](https://urusanku.id/alatku/lempar-koin.html): Angka atau gambar, lengkap dengan hitungannya.
+- [Papan Skor](https://urusanku.id/alatku/papan-skor.html): Skor badminton, voli, futsal, dan lomba.
+- [Tasbih Digital](https://urusanku.id/alatku/tasbih-digital.html): Penghitung zikir 33, 99, atau 100 dengan getar.
 
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
+- [Tebak Kata](https://urusanku.id/alatku/tebak-kata.html): Temukan kata rahasia dalam enam tebakan, ada kata harian.
+- [Tebak Emoji](https://urusanku.id/alatku/tebak-emoji.html): Tebak kata, makanan, peribahasa, dan cerita dari gambar.
+- [Tebak Bendera Negara](https://urusanku.id/alatku/tebak-bendera.html): Kuis bendera, nama negara, dan ibu kota sedunia.
+- [Tebak-Tebakan Lucu](https://urusanku.id/alatku/tebak-tebakan.html): 150 tebakan receh, logika, dan gombal beserta jawabannya.
 - [Truth or Dare](https://urusanku.id/alatku/truth-or-dare.html): Botol putar dan 288 kartu truth or dare bahasa Indonesia.
 - [Main Catur](https://urusanku.id/alatku/catur.html): Lawan komputer lima tingkat atau main berdua.
 - [Gabung Angka 2048](https://urusanku.id/alatku/gabung-angka.html): Geser kotak dan gabungkan angka yang sama.
