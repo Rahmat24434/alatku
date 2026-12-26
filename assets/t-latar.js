@@ -15,6 +15,8 @@
       var data = function (k, W, H, isi) { var c = A.canvas(W, H), x = c.getContext('2d', { willReadFrequently: true }); x.imageSmoothingQuality = 'high'; isi(x); return x.getImageData(0, 0, W, H).data; };
       var kotakW = function (k) { var s = Math.min(320 / k.width, 240 / k.height); return { s: s, px: data(k, 320, 240, function (x) { x.drawImage(A.draw(k, k.width * s, k.height * s), 0, 0); }) }; };
       pk.wajah = async function (k) { var f = kotakW(k), h = await minta({ cara: 'wajah', wajah: f.px }, [f.px.buffer]); return h.map(function (z) { return { x: z.x1 / f.s, y: z.y1 / f.s, w: (z.x2 - z.x1) / f.s, h: (z.y2 - z.y1) / f.s }; }); };
+      // topeng orang yang cepat dan kecil, untuk bingkai video. sisi: panjang sisi pendek masukan model (kelipatan 32)
+      pk.topeng = function (k, sisi) { var s = sisi / Math.min(k.width, k.height), ow = Math.max(32, Math.round(k.width * s / 32) * 32), oh = Math.max(32, Math.round(k.height * s / 32) * 32), po = data(k, ow, oh, function (x) { x.drawImage(k, 0, 0, ow, oh); }); return minta({ cara: 'topeng', orang: { w: ow, h: oh, px: po } }, [po.buffer]); };
       pk.pisah = async function (k, jenis) {
         var kr = A.fit(k.width, k.height, 1600, 1.5e6), kc = A.draw(k, kr.w, kr.h), px = kc.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, kr.w, kr.h).data, s = 512 / Math.min(k.width, k.height), ow = Math.max(32, Math.round(k.width * s / 32) * 32), oh = Math.max(32, Math.round(k.height * s / 32) * 32);
         if (Math.max(ow, oh) > 1024) { s = 1024 / Math.max(k.width, k.height); ow = Math.max(32, Math.round(k.width * s / 32) * 32); oh = Math.max(32, Math.round(k.height * s / 32) * 32); }

@@ -68,6 +68,7 @@ onmessage = async (e) => {
   const d = e.data;
   try {
     if (d.cara === 'wajah') { postMessage({ id: d.id, hasil: await cariWajah(d.wajah) }); return; }
+    if (d.cara === 'topeng') { const m = await maskOrang(d.orang.px, d.orang.w, d.orang.h), o = new Uint8ClampedArray(m.length); for (let i = 0; i < o.length; i++) o[i] = m[i] * 255; postMessage({ id: d.id, hasil: { a: o, w: d.orang.w, h: d.orang.h } }, [o.buffer]); return; }
     let jenis = d.jenis, wj = null;
     if (jenis === 'auto') { wj = await cariWajah(d.wajah); jenis = wj.length ? 'orang' : 'benda'; }
     postMessage({ tahap: 'pisah', jenis });

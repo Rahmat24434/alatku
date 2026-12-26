@@ -1,6 +1,6 @@
 # Alatku
 
-392 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+402 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -193,6 +193,15 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Infografis APBDes](https://urusanku.id/alatku/infografis-apbdes.html): Pendapatan dan belanja desa jadi baliho yang mudah dibaca warga.
 - [Ucapan Hari Besar 2027](https://urusanku.id/alatku/ucapan-hari-besar.html): Kartu ucapan hari nasional untuk akun kantor dan sekolah.
 - [Kupon & Tiket Bernomor](https://urusanku.id/alatku/kupon-tiket.html): Kupon jalan sehat, doorprize, tiket acara, dengan nomor urut otomatis.
+- [Blur Wajah Video](https://urusanku.id/alatku/blur-wajah-video.html): Wajah dicari dan disamarkan otomatis.
+- [Sensor Video](https://urusanku.id/alatku/sensor-video.html): Tutup pelat nomor, tulisan, atau logo. Sensornya ikut bergerak.
+- [Hapus Background Video](https://urusanku.id/alatku/hapus-background-video.html): Pisahkan orang dari latarnya, tanpa kain hijau.
+- [Stabilizer Video](https://urusanku.id/alatku/stabilizer-video.html): Kurangi goyangan video yang direkam tanpa tripod.
+- [Velocity Edit](https://urusanku.id/alatku/velocity-edit.html): Kecepatan naik turun mengikuti kurva, seperti di TikTok.
+- [Slow Motion Video](https://urusanku.id/alatku/slow-motion-video.html): Lambatkan video dan haluskan supaya tidak patah-patah.
+- [Video Landscape ke Portrait](https://urusanku.id/alatku/video-landscape-ke-portrait.html): Jadikan video mendatar tegak 9:16, wajahnya tetap di tengah.
+- [Keyframe Video](https://urusanku.id/alatku/keyframe-video.html): Gerakkan video, teks, dan stiker dari titik ke titik.
+- [Hapus Jeda Video](https://urusanku.id/alatku/hapus-jeda-video.html): Bagian hening di video bicara dibuang otomatis.
 
 **Video & Audio**
 
@@ -217,6 +226,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Nada Dering](https://urusanku.id/alatku/nada-dering.html): Potong lagu jadi nada dering Android dan iPhone.
 - [Ubah Tempo dan Nada Lagu](https://urusanku.id/alatku/ubah-tempo-lagu.html): Percepat atau pelankan lagu, naik atau turunkan nadanya.
 - [Perbesar Volume MP3](https://urusanku.id/alatku/perbesar-volume-mp3.html): Keraskan rekaman yang pelan, tambah bas, tanpa pecah.
+- [Rekam Video](https://urusanku.id/alatku/rekam-video.html): Rekam lewat kamera laptop atau HP, simpan MP4.
 
 **Teks & Tulisan**
 
