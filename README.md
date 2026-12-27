@@ -1,6 +1,6 @@
 # Alatku
 
-770 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+780 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -47,6 +47,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Dokumen & Arsip**
 
 - [Proposal Kegiatan](https://urusanku.id/alatku/proposal-kegiatan.html): Isi data acaranya, proposal Word langsung jadi.
+- [Agenda Surat](https://urusanku.id/alatku/agenda-surat.html): Surat masuk, nomor surat keluar, dan lembar disposisi.
+- [Inventaris Ruangan (KIR)](https://urusanku.id/alatku/inventaris-ruangan.html): Daftar barang per ruang, kondisi, KIR, dan label QR.
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
 - [Teks AI ke Word](https://urusanku.id/alatku/markdown-ke-word.html): Rapikan jawaban ChatGPT dan Gemini jadi Word, lengkap tabel dan rumus.
 - [JPG ke Word](https://urusanku.id/alatku/jpg-ke-word.html): Foto atau scan jadi Word, susunannya ikut.
@@ -88,6 +90,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Usaha & Excel**
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
+- [Aplikasi Kos-kosan](https://urusanku.id/alatku/kelola-kos.html): Penghuni, sewa jatuh tempo, meteran listrik, dan kuitansi.
+- [Stok Barang](https://urusanku.id/alatku/stok-barang.html): Barang masuk, keluar, opname, dan kartu stok.
+- [Aplikasi Laundry](https://urusanku.id/alatku/aplikasi-laundry.html): Order kiloan, status cucian, nota, dan omzet.
 - [Hitung Uang Tunai](https://urusanku.id/alatku/hitung-uang-tunai.html): Jumlahkan lembar per pecahan, plus berita acara kas.
 - [Buku Utang Warung](https://urusanku.id/alatku/catatan-utang.html): Catat utang piutang, tagih lewat WhatsApp, cetak kartunya.
 - [Daftar Belanja](https://urusanku.id/alatku/daftar-belanja.html): Tulis bebas, langsung rapi per rak dengan totalnya.
@@ -508,6 +513,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator Kubikasi](https://urusanku.id/alatku/kalkulator-kubikasi.html): Kayu, log, pasir di truk, dan galian.
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 - [Kalkulator Cinta](https://urusanku.id/alatku/kalkulator-cinta.html): Permainan huruf dari dua nama, hanya untuk seru-seruan.
+- [Catatan Meteran Listrik dan Air](https://urusanku.id/alatku/catatan-meteran.html): Pemakaian per hari dan kapan token habis.
 - [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
 - [Menu Sahur dan Buka 30 Hari](https://urusanku.id/alatku/menu-buka-puasa.html): Menu sebulan tanpa mengulang, lengkap dengan belanjaannya.
 - [Masak Apa Hari Ini](https://urusanku.id/alatku/menu-masakan.html): Ide masakan rumahan, resep ringkas, dan daftar belanja.
@@ -564,6 +570,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Latihan TOEFL](https://urusanku.id/alatku/latihan-toefl.html): 91 soal Structure dan Reading dengan pembahasan.
 - [Latihan 16 Tenses](https://urusanku.id/alatku/latihan-tenses.html): Rumus, pembuat kalimat, dan soal tanpa habis.
 - [Kosakata Bahasa Inggris](https://urusanku.id/alatku/kosakata-bahasa-inggris.html): 859 kata dalam 26 tema, lengkap dengan suara dan kuis.
+- [Denah Tempat Duduk](https://urusanku.id/alatku/denah-tempat-duduk.html): Acak tempat duduk siswa dengan syarat, lalu cetak.
+- [Tabungan Siswa](https://urusanku.id/alatku/tabungan-siswa.html): Setoran harian satu kelas dan buku tabungannya.
+- [Aplikasi Perpustakaan](https://urusanku.id/alatku/aplikasi-perpustakaan.html): Peminjaman buku, denda, dan label punggung.
 - [Program Semester dan Pekan Efektif](https://urusanku.id/alatku/program-semester.html): Hitung pekan efektif, bagi JP materi, unduh Word dan Excel.
 - [Jurnal Mengajar Harian](https://urusanku.id/alatku/jurnal-mengajar.html): Catat materi dan kehadiran tiap pertemuan, unduh per bulan.
 - [Modul Ajar & RPP Mendalam](https://urusanku.id/alatku/modul-ajar.html): RPP atau modul ajar pembelajaran mendalam, langsung jadi file Word.
@@ -694,6 +703,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Waktu**
 
 - [Rencana Perjalanan](https://urusanku.id/alatku/rencana-perjalanan.html): Itinerary per hari dengan biaya per orang.
+- [Pengingat Masa Berlaku](https://urusanku.id/alatku/pengingat-dokumen.html): SIM, STNK, paspor, garansi, dan kontrak rumah.
 - [Catatan Servis Kendaraan](https://urusanku.id/alatku/catatan-servis-kendaraan.html): Kapan ganti oli, busi, dan kampas rem, dari kilometernya.
 - [Hitung Mundur Ramadhan 2027](https://urusanku.id/alatku/hitung-mundur-ramadhan.html): Puasa dan Lebaran 2027 tinggal berapa hari lagi.
 - [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.

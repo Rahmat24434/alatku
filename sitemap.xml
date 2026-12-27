@@ -12,8 +12,8 @@
   <url><loc>https://urusanku.id/alatku/pisah-pdf.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://urusanku.id/alatku/pdf-ke-excel.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/proposal-kegiatan.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/gambar-ke-teks.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/markdown-ke-word.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/agenda-surat.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/inventaris-ruangan.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hapus-background.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hapus-objek.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/gambar-ke-svg.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -121,6 +121,7 @@
   <url><loc>https://urusanku.id/alatku/jaring-jaring-bangun-ruang.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/spin-hukuman.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/rencana-perjalanan.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/pengingat-dokumen.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/catatan-servis-kendaraan.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hitung-mundur-ramadhan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hitung-mundur-tahun-baru.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -128,7 +129,6 @@
   <url><loc>https://urusanku.id/alatku/kalender-jawa-2027.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kalender-bali-2027.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/stopwatch.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/timer.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tes-kecepatan-internet.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/cermin-online.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kaca-pembesar.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -206,13 +206,13 @@
   <url><loc>https://urusanku.id/alatku/ocr-pdf.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hapus-halaman-pdf.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/putar-pdf.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/jpg-ke-word.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/word-ke-jpg.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/gambar-ke-teks.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/markdown-ke-word.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/atur-halaman-pdf.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://urusanku.id/alatku/nomor-halaman-pdf.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://urusanku.id/alatku/watermark-pdf.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/nomor-halaman-word.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/daftar-isi-word.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/jpg-ke-word.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/word-ke-jpg.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kompres-video.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/potong-video.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/video-ke-mp3.html</loc><lastmod>2026-12-25</lastmod></url>
@@ -299,9 +299,9 @@
   <url><loc>https://urusanku.id/alatku/cek-bpm-lagu.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kompres-mp3.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/cetak-huruf-besar.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/nomor-halaman-word.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/daftar-isi-word.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/gabung-word.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/foto-ke-excel.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/excel-ke-word.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kalkulator-emas.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tabel-periodik.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kalkulator-turunan.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -353,8 +353,10 @@
   <url><loc>https://urusanku.id/alatku/konversi-luas.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/konversi-kecepatan.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/konversi-waktu.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/word-ke-excel.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/foto-ke-excel.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/pdf-ke-teks.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/excel-ke-word.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/word-ke-excel.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/cetak-ktp.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/label-undangan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/gabung-excel.html</loc><lastmod>2026-12-25</lastmod></url>
@@ -365,8 +367,6 @@
   <url><loc>https://urusanku.id/alatku/ppt-ke-jpg.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/excel-ke-vcf.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/vcf-ke-excel.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/kompres-dokumen.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/kertas-bergaris.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/potong-pdf.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/ubah-ukuran-pdf.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/ambil-gambar-pdf.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -388,6 +388,8 @@
   <url><loc>https://urusanku.id/alatku/game-matematika.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tembak-gelembung.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/susun-warna-air.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/kompres-dokumen.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/kertas-bergaris.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kertas-milimeter-blok.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kertas-not-balok.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/arsip-zip.html</loc><lastmod>2026-12-11</lastmod></url>
@@ -395,8 +397,6 @@
   <url><loc>https://urusanku.id/alatku/csv-ke-excel.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/excel-ke-csv.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/struktur-organisasi.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/mind-map.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/flowchart.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/ucapan-ulang-tahun.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/label-produk.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/amplop-lebaran.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -429,6 +429,9 @@
   <url><loc>https://urusanku.id/alatku/ludo.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/solitaire.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kasir-gratis.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/kelola-kos.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/stok-barang.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/aplikasi-laundry.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hitung-uang-tunai.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/catatan-utang.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/daftar-belanja.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -436,11 +439,8 @@
   <url><loc>https://urusanku.id/alatku/bagi-hasil-usaha.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/jurnal-umum.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/label-harga.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/proposal-usaha.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/absensi-qr.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/buku-tamu.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/nama-bayi.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/jam-online.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/timer.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/gempa-terkini.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/matahari-terbit.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/koordinat-lokasi.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -502,19 +502,19 @@
   <url><loc>https://urusanku.id/alatku/kebutuhan-air-minum.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/detak-jantung-olahraga.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/prediksi-tinggi-anak.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/jam-online.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hitung-mundur.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/tanggal-hari-ini.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/mind-map.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/flowchart.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/pohon-keluarga.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/diagram-fishbone.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/gantt-chart.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/siapa-mata-mata.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/spin-ya-tidak.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/link-wa.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/garis-waktu.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/diagram-fishbone.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kosakata-bahasa-korea.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/nomor-antrian.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/catatan-keuangan.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/template-excel.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/proposal-usaha.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/absensi-qr.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/buku-tamu.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/resolusi-tahun-baru.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/ucapan-pernikahan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/ucapan-duka-cita.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -528,7 +528,7 @@
   <url><loc>https://urusanku.id/alatku/jam-tidur.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/diagram-lingkaran.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tebak-di-dahi.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/analisis-swot.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/gantt-chart.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/cek-operator.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/stabilizer-video.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/velocity-edit.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -536,7 +536,7 @@
   <url><loc>https://urusanku.id/alatku/diagram-batang.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/aksara-bali.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/aksara-sunda.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/template-keuangan-excel.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/nomor-antrian.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/diagram-garis.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/slow-motion-video.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kode-bank.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -610,13 +610,13 @@
   <url><loc>https://urusanku.id/alatku/tulisan-arab-masyaallah.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tulisan-arab-alhamdulillah.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kosakata-bahasa-inggris.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/denah-tempat-duduk.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/tabungan-siswa.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/aplikasi-perpustakaan.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/program-semester.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/jurnal-mengajar.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/modul-ajar.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/deskripsi-rapor.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/analisis-butir-soal.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/koreksi-ljk.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/buat-ljk.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/berat-besi.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kalkulator-kubikasi.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kebutuhan-atap.html</loc><lastmod>2026-12-26</lastmod></url>
@@ -627,9 +627,9 @@
   <url><loc>https://urusanku.id/alatku/nama-dalam-bahasa.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/nulis-online.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/daftar-pustaka.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/template-stok-barang.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/buat-soal.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/hitung-bersusun.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/catatan-keuangan.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/analisis-butir-soal.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/koreksi-ljk.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/hitung-kata.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://urusanku.id/alatku/alat-teks.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://urusanku.id/alatku/terbilang.html</loc><lastmod>2026-12-11</lastmod></url>
@@ -638,13 +638,13 @@
   <url><loc>https://urusanku.id/alatku/ubah-08-jadi-62.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/bandingkan-teks.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/lorem-ipsum.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/diagram-venn.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/template-slip-gaji.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/belajar-membaca-jam.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/tabel-kebenaran.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/belajar-hangul.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/garis-waktu.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/template-excel.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/buat-ljk.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/buat-soal.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/hitung-bersusun.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kode-telepon.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/catatan-wali-kelas.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/belajar-membaca-jam.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tulisan-arab-syafakallah.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/aku-belum-pernah.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/pilih-mana.html</loc><lastmod>2026-12-27</lastmod></url>
@@ -652,31 +652,41 @@
   <url><loc>https://urusanku.id/alatku/catur.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/gabung-angka.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/game-ular.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/template-absensi.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/alarm-online.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/template-keuangan-excel.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/tanggal-hari-ini.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/tabel-kebenaran.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/belajar-hangul.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/catatan-wali-kelas.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/jurnal-7-kebiasaan.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/sinonim-antonim.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/peta-buta.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-1.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-2.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-3.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-4.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/bacaan-sholat.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/dzikir-setelah-sholat.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/dzikir-pagi-petang.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/asmaul-husna.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/tasbih-digital.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kalkulator-cinta.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/template-jadwal-kerja.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/konversi-zona-waktu.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/template-stok-barang.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/alarm-online.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/layanan-resmi.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-5.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-6.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-2.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-3.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/timestamp-unix.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/sapu-ranjau.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-4.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-5.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/soal-matematika-kelas-6.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/template-slip-gaji.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/template-absensi.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/template-jadwal-kerja.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/soal-matematika-sd.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/analisis-swot.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/jadwal-pelajaran.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/kalkulator-snbp.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/diagram-venn.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/konversi-zona-waktu.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://urusanku.id/alatku/catatan-meteran.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://urusanku.id/alatku/sensor-pdf.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://urusanku.id/alatku/halaman-per-lembar.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://urusanku.id/alatku/buku-kecil-pdf.html</loc><lastmod>2026-12-25</lastmod></url>
