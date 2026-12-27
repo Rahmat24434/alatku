@@ -1,6 +1,6 @@
 # Alatku
 
-791 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+800 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -92,7 +92,14 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
 - [Aplikasi Kos-kosan](https://urusanku.id/alatku/kelola-kos.html): Penghuni, sewa jatuh tempo, meteran listrik, dan kuitansi.
 - [Stok Barang](https://urusanku.id/alatku/stok-barang.html): Barang masuk, keluar, opname, dan kartu stok.
+- [Catatan Pesanan](https://urusanku.id/alatku/catatan-pesanan.html): Pre-order kue, katering, dan jualan online.
+- [Aplikasi Servis](https://urusanku.id/alatku/aplikasi-servis.html): Servis HP, laptop, elektronik, dan bengkel.
 - [Aplikasi Laundry](https://urusanku.id/alatku/aplikasi-laundry.html): Order kiloan, status cucian, nota, dan omzet.
+- [Aplikasi Rental](https://urusanku.id/alatku/aplikasi-rental.html): Sewa barang: ketersediaan, jaminan, dan denda.
+- [Jadwal Booking](https://urusanku.id/alatku/jadwal-booking.html): Lapangan, salon, studio, dan ruang rapat.
+- [Absen dan Upah Tukang](https://urusanku.id/alatku/upah-tukang.html): Hadir, setengah hari, lembur, kasbon, dan slip.
+- [Simpan Pinjam](https://urusanku.id/alatku/simpan-pinjam.html): Koperasi kecil, PKK, RT, dan kelompok usaha.
+- [Catatan Ternak Ayam](https://urusanku.id/alatku/catatan-ternak-ayam.html): HDP, FCR, kematian, biaya, dan laba.
 - [Hitung Uang Tunai](https://urusanku.id/alatku/hitung-uang-tunai.html): Jumlahkan lembar per pecahan, plus berita acara kas.
 - [Buku Utang Warung](https://urusanku.id/alatku/catatan-utang.html): Catat utang piutang, tagih lewat WhatsApp, cetak kartunya.
 - [Daftar Belanja](https://urusanku.id/alatku/daftar-belanja.html): Tulis bebas, langsung rapi per rak dengan totalnya.
@@ -360,6 +367,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
 - [Mana Lebih Murah](https://urusanku.id/alatku/bandingkan-harga.html): Bandingkan harga barang yang isinya berbeda, termasuk promonya.
+- [Analisa Usaha Tani](https://urusanku.id/alatku/analisa-usaha-tani.html): Biaya, laba, R/C, dan titik impas panen.
 - [Olah data skripsi](https://urusanku.id/alatku/olah-data-skripsi.html): Uji statistik seperti SPSS, lengkap dengan kalimat Bab 4.
 - [Kalkulator Fisika](https://urusanku.id/alatku/kalkulator-fisika.html): 84 rumus fisika SMP dan SMA, lengkap dengan langkahnya.
 - [Uji normalitas](https://urusanku.id/alatku/uji-normalitas.html): Kolmogorov-Smirnov, Shapiro-Wilk, dan homogenitas.
@@ -745,6 +753,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Doa & Ibadah**
 
 - [Doa Harian](https://urusanku.id/alatku/doa-harian.html): 70 doa: Arab, latin, arti, dan sumbernya.
+- [Kas Masjid](https://urusanku.id/alatku/kas-masjid.html): Laporan pekan, pengumuman Jumat, dan layar.
 - [Niat Puasa Ramadan](https://urusanku.id/alatku/niat-puasa-ramadhan.html): Niat harian, niat sebulan, qadha, dan doa buka puasa.
 - [Niat Sholat Tarawih dan Witir](https://urusanku.id/alatku/niat-sholat-tarawih.html): Untuk imam, makmum, dan sendirian.
 - [Niat Zakat Fitrah](https://urusanku.id/alatku/niat-zakat-fitrah.html): Untuk diri, istri, anak, keluarga, dan yang diwakilkan.
