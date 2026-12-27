@@ -1,6 +1,6 @@
 # Alatku
 
-813 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+825 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -47,6 +47,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Dokumen & Arsip**
 
 - [Proposal Kegiatan](https://urusanku.id/alatku/proposal-kegiatan.html): Isi data acaranya, proposal Word langsung jadi.
+- [Buat Kop Surat](https://urusanku.id/alatku/kop-surat.html): Kop dengan logo, unduh Word yang bisa diedit atau PDF.
+- [Papan Tanda & Tulisan Tempel](https://urusanku.id/alatku/papan-tanda.html): Dilarang merokok, toilet, awas licin, buka tutup, WiFi, dan 50 lainnya.
+- [Tulisan Dilarang Merokok](https://urusanku.id/alatku/tulisan-dilarang-merokok.html): Poster larangan siap cetak, termasuk dilarang parkir dan memotret.
+- [Tulisan Toilet](https://urusanku.id/alatku/tulisan-toilet.html): Tanda toilet pria dan wanita, musala, tempat wudu, dan kasir.
+- [Harap Tenang Ada Ujian](https://urusanku.id/alatku/harap-tenang-ujian.html): Tulisan pintu untuk ujian, rapat, dan ruang kelas.
+- [Cetak Amplop](https://urusanku.id/alatku/cetak-amplop.html): Kop, nomor surat, dan alamat tujuan langsung di amplop.
+- [Papan Nama Meja](https://urusanku.id/alatku/papan-nama-meja.html): Nama dan jabatan untuk rapat, dilipat menjadi segitiga.
 - [Agenda Surat](https://urusanku.id/alatku/agenda-surat.html): Surat masuk, nomor surat keluar, dan lembar disposisi.
 - [Inventaris Ruangan (KIR)](https://urusanku.id/alatku/inventaris-ruangan.html): Daftar barang per ruang, kondisi, KIR, dan label QR.
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
@@ -92,6 +99,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
 - [Aplikasi Kos-kosan](https://urusanku.id/alatku/kelola-kos.html): Penghuni, sewa jatuh tempo, meteran listrik, dan kuitansi.
 - [Stok Barang](https://urusanku.id/alatku/stok-barang.html): Barang masuk, keluar, opname, dan kartu stok.
+- [Label Pengiriman Paket](https://urusanku.id/alatku/label-pengiriman.html): Tempel alamat dari WhatsApp, label siap cetak langsung jadi.
+- [Stiker Fragile & Jangan Dibanting](https://urusanku.id/alatku/stiker-fragile.html): Stiker paket: mudah pecah, sisi atas, jaga kering, isi makanan.
 - [Catatan Pesanan](https://urusanku.id/alatku/catatan-pesanan.html): Pre-order kue, katering, dan jualan online.
 - [Aplikasi Servis](https://urusanku.id/alatku/aplikasi-servis.html): Servis HP, laptop, elektronik, dan bengkel.
 - [Aplikasi Laundry](https://urusanku.id/alatku/aplikasi-laundry.html): Order kiloan, status cucian, nota, dan omzet.
@@ -549,6 +558,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Sekolah & Guru**
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Tulisan Tegak Bersambung](https://urusanku.id/alatku/tulisan-tegak-bersambung.html): Lembar latihan menulis halus untuk SD, siap cetak.
+- [Label Nama Anak](https://urusanku.id/alatku/label-nama-anak.html): Stiker nama bergambar untuk buku, kotak makan, dan botol.
 - [Rumus Matematika Lengkap](https://urusanku.id/alatku/rumus-matematika.html): 142 rumus SD, SMP, dan SMA dengan arti simbolnya.
 - [Rumus Fisika Lengkap](https://urusanku.id/alatku/rumus-fisika.html): 134 rumus SMP dan SMA dengan satuannya.
 - [Rumus Kimia Lengkap](https://urusanku.id/alatku/rumus-kimia.html): 57 rumus: mol, molaritas, pH, entalpi, sampai elektrokimia.
@@ -654,6 +665,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Spin Ya atau Tidak](https://urusanku.id/alatku/spin-ya-tidak.html): Roda keputusan: ya, tidak, atau mungkin.
 - [Spin Gambar untuk Anak](https://urusanku.id/alatku/spin-gambar.html): Roda hewan, buah, dan kendaraan dengan nama dan suaranya.
 - [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
+- [Nomor Dada Lomba](https://urusanku.id/alatku/nomor-dada.html): Nomor peserta lari, lomba, dan senam, siap cetak.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
 - [Angka Acak](https://urusanku.id/alatku/angka-acak.html): Undi nomor kupon atau pilih angka 1 sampai 100.

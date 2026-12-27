@@ -28,7 +28,7 @@ export default {
 <li>gifenc (lisensi MIT) untuk membuat GIF.</li>
 <li>Mediabunny (lisensi MPL 2.0) untuk membaca dan menulis video dan audio, dengan pengolah MP3 dari LAME dan AAC dari FFmpeg (lisensi GNU LGPL).</li>
 <li>Ikon Lucide (lisensi ISC).</li>
-<li>Huruf Hanken Grotesk, Bricolage Grotesque, Spline Sans Mono, Noto, serta huruf judul dan tulisan tangan di studio konten (SIL Open Font License dan Apache 2.0).</li>
+<li>Huruf Hanken Grotesk, Bricolage Grotesque, Spline Sans Mono, Noto, Playwrite Indonesia, serta huruf judul dan tulisan tangan di studio konten (SIL Open Font License dan Apache 2.0).</li>
 </ul>
 <p>Teks lisensi lengkapnya ada di <a href="assets/THIRD-PARTY-LICENSES.txt">daftar lisensi</a>.</p>
 <h2>Masukan dan laporan masalah</h2>
