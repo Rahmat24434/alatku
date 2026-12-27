@@ -1,6 +1,6 @@
 # Alatku
 
-756 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+759 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -312,6 +312,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Tulisan glitch](https://urusanku.id/alatku/teks-zalgo.html): Teks zalgo seram dengan tanda bertumpuk.
 - [ASCII art](https://urusanku.id/alatku/ascii-art.html): Gambar dari huruf, dari tulisan atau foto.
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
+- [Ucapan Isra Mikraj 1448 H](https://urusanku.id/alatku/ucapan-isra-miraj.html): Untuk grup WA, sekolah, kantor, dan tema spanduk.
+- [Ucapan Imlek 2027](https://urusanku.id/alatku/ucapan-imlek.html): Gong Xi Fa Cai, Mandarin dan artinya, untuk siapa saja.
+- [Ucapan Ramadan 1448 H](https://urusanku.id/alatku/ucapan-ramadan.html): Marhaban ya Ramadan, minta maaf, sahur, dan berbuka.
 - [Kumpulan Ucapan](https://urusanku.id/alatku/kumpulan-ucapan.html): Wisuda, kelahiran, terima kasih, maaf, dan semangat.
 - [Ucapan Ulang Tahun](https://urusanku.id/alatku/ucapan-ulang-tahun.html): Untuk teman, pacar, orang tua, anak, dan atasan.
 - [Nama Bayi dan Artinya](https://urusanku.id/alatku/nama-bayi.html): Cari, rangkai, dan periksa nama dari 403 nama beserta artinya.
