@@ -1,6 +1,6 @@
 # Alatku
 
-597 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+627 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -101,6 +101,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Template RAB Excel](https://urusanku.id/alatku/template-rab.html): Rencana anggaran biaya untuk bangunan dan acara.
 - [Template Nilai Siswa Excel](https://urusanku.id/alatku/template-nilai-siswa.html): Daftar nilai, absensi, dan jadwal untuk guru.
 - [Rumus Excel Lengkap](https://urusanku.id/alatku/rumus-excel.html): 72 rumus dengan contoh yang bisa langsung disalin.
+- [Iuran Warga RT](https://urusanku.id/alatku/iuran-warga.html): Siapa sudah bayar, siapa menunggak, dan saldo kas.
+- [SHU Koperasi](https://urusanku.id/alatku/shu-koperasi.html): Sisa hasil usaha dari jasa modal dan jasa usaha.
 
 **Foto & Gambar**
 
@@ -268,6 +270,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Nada Dering](https://urusanku.id/alatku/nada-dering.html): Potong lagu jadi nada dering Android dan iPhone.
 - [Ubah Tempo dan Nada Lagu](https://urusanku.id/alatku/ubah-tempo-lagu.html): Percepat atau pelankan lagu, naik atau turunkan nadanya.
 - [Perbesar Volume MP3](https://urusanku.id/alatku/perbesar-volume-mp3.html): Keraskan rekaman yang pelan, tambah bas, tanpa pecah.
+- [Suara Hujan](https://urusanku.id/alatku/suara-hujan.html): Hujan, petir, ombak, dan kipas untuk tidur dan belajar.
 
 **Teks & Tulisan**
 
@@ -451,6 +454,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
 - [Menu Sahur dan Buka 30 Hari](https://urusanku.id/alatku/menu-buka-puasa.html): Menu sebulan tanpa mengulang, lengkap dengan belanjaannya.
 - [Masak Apa Hari Ini](https://urusanku.id/alatku/menu-masakan.html): Ide masakan rumahan, resep ringkas, dan daftar belanja.
+- [Catatan Tensi](https://urusanku.id/alatku/catatan-tensi.html): Catat tekanan darah, lihat grafiknya, dan cetak untuk dokter.
+- [Catatan Gula Darah](https://urusanku.id/alatku/catatan-gula-darah.html): Gula darah puasa dan sesudah makan, lengkap dengan grafik.
+- [Biaya Bangun Rumah](https://urusanku.id/alatku/biaya-bangun-rumah.html): Perkiraan biaya bangun rumah per meter dan per tahap.
+- [Panen Sawit](https://urusanku.id/alatku/panen-sawit.html): Hasil bersih TBS setelah potongan, upah, dan angkut.
+- [Kebutuhan Pupuk](https://urusanku.id/alatku/kebutuhan-pupuk.html): Dosis per hektare menjadi kilogram untuk lahanmu.
+- [Gaji Prorata](https://urusanku.id/alatku/gaji-prorata.html): Gaji karyawan yang masuk atau keluar di tengah bulan.
+- [Cuti Melahirkan](https://urusanku.id/alatku/cuti-melahirkan.html): Tanggal mulai cuti, masuk kerja lagi, dan upahnya.
 
 **Sekolah & Guru**
 
@@ -489,6 +499,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
 - [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
 - [Buku Kegiatan Ramadan](https://urusanku.id/alatku/buku-ramadan.html): Catatan ibadah, tadarus, dan ceramah untuk siswa TK sampai SMA.
+- [Kas Kelas](https://urusanku.id/alatku/kas-kelas.html): Kas mingguan kelas, siapa belum bayar, dan laporannya.
+- [Kartu Ujian](https://urusanku.id/alatku/kartu-ujian.html): Kartu peserta satu kelas dari satu daftar nama.
+- [Nomor Meja Ujian](https://urusanku.id/alatku/nomor-meja-ujian.html): Label nomor meja dan daftar hadir per ruang.
+- [Nilai PG dan Esai](https://urusanku.id/alatku/nilai-ujian.html): Gabungkan nilai pilihan ganda dan esai satu kelas.
 
 **Undian & Acak**
 
@@ -514,6 +528,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lempar Dadu](https://urusanku.id/alatku/lempar-dadu.html): Satu sampai enam dadu, juga dadu 4 sampai 100 sisi.
 - [Lempar Koin](https://urusanku.id/alatku/lempar-koin.html): Angka atau gambar, lengkap dengan hitungannya.
 - [Papan Skor](https://urusanku.id/alatku/papan-skor.html): Skor badminton, voli, futsal, dan lomba.
+- [Pemilihan Ketua](https://urusanku.id/alatku/pemilihan-ketua.html): Pemungutan suara rahasia dengan satu laptop atau HP.
 
 **Game & Kuis**
 
@@ -579,6 +594,21 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Pomodoro Timer](https://urusanku.id/alatku/pomodoro.html): Fokus 25 menit, istirahat 5 menit.
 - [Metronom Online](https://urusanku.id/alatku/metronom.html): Ketukan 20 sampai 300 BPM untuk latihan musik.
 - [Jadwal Ronda](https://urusanku.id/alatku/jadwal-ronda.html): Regu ronda tetap tiap hari atau bergilir tiap malam.
+- [Daftar Tas Persalinan](https://urusanku.id/alatku/tas-persalinan.html): Barang ibu, bayi, dan pendamping untuk dibawa ke rumah sakit.
+- [Daftar Perlengkapan Bayi](https://urusanku.id/alatku/perlengkapan-bayi.html): Belanjaan bayi baru lahir, lengkap dengan jumlah dan anggarannya.
+- [Daftar Bawaan Mudik](https://urusanku.id/alatku/barang-bawaan-mudik.html): Barang, cek kendaraan, dan urusan rumah sebelum mudik.
+- [Perlengkapan Naik Gunung](https://urusanku.id/alatku/perlengkapan-naik-gunung.html): Daftar bawaan pendaki dan perkiraan berat tasnya.
+- [Barang Bawaan Umrah dan Haji](https://urusanku.id/alatku/barang-bawaan-umrah.html): Daftar koper pria dan wanita, dengan perkiraan beratnya.
+- [Perlengkapan Kemah Pramuka](https://urusanku.id/alatku/perlengkapan-kemah-pramuka.html): Bawaan pribadi dan regu untuk Persami dan perkemahan.
+- [Packing List Liburan](https://urusanku.id/alatku/packing-list-liburan.html): Isi koper menurut tujuan, hari, dan anak yang ikut.
+- [Perlengkapan Anak Kos](https://urusanku.id/alatku/perlengkapan-anak-kos.html): Barang untuk kos, asrama, atau pesantren beserta anggarannya.
+- [Tas Siaga Bencana](https://urusanku.id/alatku/tas-siaga-bencana.html): Isi tas darurat untuk tiga hari pertama setelah bencana.
+- [Timer Kontraksi](https://urusanku.id/alatku/timer-kontraksi.html): Hitung lama dan jarak kontraksi menjelang persalinan.
+- [Catatan Bayi](https://urusanku.id/alatku/catatan-bayi.html): Menyusui kiri kanan, botol, popok, dan tidur dalam satu layar.
+- [Jadwal Minum Obat](https://urusanku.id/alatku/jadwal-minum-obat.html): Pengingat minum obat, lembar centang, dan perkiraan habis.
+- [Hari Penting](https://urusanku.id/alatku/hari-penting.html): Hari ini memperingati hari apa? Nasional dan dunia.
+- [Habit Tracker](https://urusanku.id/alatku/habit-tracker.html): Centang kebiasaan tiap hari dan lihat sebulan penuh.
+- [Daftar Tugas](https://urusanku.id/alatku/daftar-tugas.html): To do list yang membaca “besok” dan “12/3” sendiri.
 
 **Doa & Ibadah**
 
