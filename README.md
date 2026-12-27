@@ -1,6 +1,6 @@
 # Alatku
 
-759 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+770 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -88,6 +88,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Usaha & Excel**
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
+- [Hitung Uang Tunai](https://urusanku.id/alatku/hitung-uang-tunai.html): Jumlahkan lembar per pecahan, plus berita acara kas.
 - [Buku Utang Warung](https://urusanku.id/alatku/catatan-utang.html): Catat utang piutang, tagih lewat WhatsApp, cetak kartunya.
 - [Daftar Belanja](https://urusanku.id/alatku/daftar-belanja.html): Tulis bebas, langsung rapi per rak dengan totalnya.
 - [Jadwal Shift Karyawan](https://urusanku.id/alatku/jadwal-shift.html): Pilih polanya, jadwal sebulan langsung jadi.
@@ -353,6 +354,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Kalkulator**
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
+- [Mana Lebih Murah](https://urusanku.id/alatku/bandingkan-harga.html): Bandingkan harga barang yang isinya berbeda, termasuk promonya.
 - [Olah data skripsi](https://urusanku.id/alatku/olah-data-skripsi.html): Uji statistik seperti SPSS, lengkap dengan kalimat Bab 4.
 - [Kalkulator Fisika](https://urusanku.id/alatku/kalkulator-fisika.html): 84 rumus fisika SMP dan SMA, lengkap dengan langkahnya.
 - [Uji normalitas](https://urusanku.id/alatku/uji-normalitas.html): Kolmogorov-Smirnov, Shapiro-Wilk, dan homogenitas.
@@ -520,6 +522,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Sekolah & Guru**
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Rumus Matematika Lengkap](https://urusanku.id/alatku/rumus-matematika.html): 142 rumus SD, SMP, dan SMA dengan arti simbolnya.
+- [Rumus Fisika Lengkap](https://urusanku.id/alatku/rumus-fisika.html): 134 rumus SMP dan SMA dengan satuannya.
+- [Rumus Kimia Lengkap](https://urusanku.id/alatku/rumus-kimia.html): 57 rumus: mol, molaritas, pH, entalpi, sampai elektrokimia.
+- [Jaring-Jaring Bangun Ruang](https://urusanku.id/alatku/jaring-jaring-bangun-ruang.html): Kubus, balok, limas, prisma, tabung, kerucut. Cetak lalu lipat.
+- [Bel Cerdas Cermat](https://urusanku.id/alatku/bel-cerdas-cermat.html): Regu tercepat terkunci, ada waktu jawab dan papan nilai.
 - [Buat Flashcard](https://urusanku.id/alatku/buat-flashcard.html): Kartu hafalan dari daftarmu sendiri, dengan ulangan berjarak.
 - [Kisi-Kisi Soal](https://urusanku.id/alatku/kisi-kisi-soal.html): Susun kisi-kisi dan kartu soal, unduh Word atau Excel.
 - [Kata Baku dan Tidak Baku](https://urusanku.id/alatku/kata-baku.html): 352 pasang kata dengan pencarian dan kuis.
@@ -643,6 +650,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Game Motor Selap-Selip](https://urusanku.id/alatku/game-motor.html): Lewati jalan macet dengan motor sebelum telat kerja.
 - [Lari Kancil](https://urusanku.id/alatku/lari-kancil.html): Lompati kayu dan buaya, pungut timun.
 - [Pecah Bata](https://urusanku.id/alatku/pecah-bata.html): Pantulkan bola, hancurkan bata, tangkap bonus.
+- [Gaple (Domino)](https://urusanku.id/alatku/gaple.html): Main kartu domino lawan komputer, tanpa koin.
 - [Cangkulan (Kartu Remi)](https://urusanku.id/alatku/cangkulan.html): Permainan kartu remi keluarga, lawan komputer.
 - [Balap Bebek Matematika](https://urusanku.id/alatku/balap-bebek-matematika.html): Jawab soal, bebekmu maju. 1 sampai 4 pemain.
 - [Pukul Tikus dan Hitungan](https://urusanku.id/alatku/pukul-tikus.html): Cepat-cepatan, atau pukul jawaban yang benar.
@@ -686,6 +694,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Waktu**
 
 - [Rencana Perjalanan](https://urusanku.id/alatku/rencana-perjalanan.html): Itinerary per hari dengan biaya per orang.
+- [Catatan Servis Kendaraan](https://urusanku.id/alatku/catatan-servis-kendaraan.html): Kapan ganti oli, busi, dan kampas rem, dari kilometernya.
 - [Hitung Mundur Ramadhan 2027](https://urusanku.id/alatku/hitung-mundur-ramadhan.html): Puasa dan Lebaran 2027 tinggal berapa hari lagi.
 - [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.
 - [Fase Bulan dan Kalender Purnama](https://urusanku.id/alatku/fase-bulan.html): Bentuk bulan malam ini dan purnama sepanjang tahun.
@@ -784,6 +793,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Info & Layanan**
 
 - [Shortcut Keyboard](https://urusanku.id/alatku/shortcut-keyboard.html): 190 pintasan Windows, Word, Excel, PowerPoint, dan Chrome.
+- [Alfabet Fonetik](https://urusanku.id/alatku/alfabet-fonetik.html): Alfa, Bravo, Charlie. Eja nama lewat radio atau telepon.
 - [38 Provinsi & Ibu Kotanya](https://urusanku.id/alatku/daftar-provinsi.html): Peta, ibu kota, luas, penduduk, dan jumlah kabupatennya.
 - [Jarak antar kota](https://urusanku.id/alatku/jarak-antar-kota.html): 514 kabupaten dan kota, arah, dan beda waktu.
 - [Cuaca Hari Ini](https://urusanku.id/alatku/cuaca-hari-ini.html): Prakiraan per jam dan sembilan hari untuk 514 kota.
@@ -799,6 +809,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Keamanan & Pengembang**
 
+- [Editor HTML Online](https://urusanku.id/alatku/editor-html.html): Tulis HTML, CSS, dan JavaScript, hasilnya langsung tampil.
 - [Cek Pesan dan Link Penipuan](https://urusanku.id/alatku/cek-pesan-penipuan.html): Tempel pesannya, tanda penipuannya ditunjukkan.
 - [Cek Kata Sandi Bocor](https://urusanku.id/alatku/cek-sandi-bocor.html): Periksa apakah sandimu ada di data kebocoran.
 - [Pembuat Kata Sandi](https://urusanku.id/alatku/buat-sandi.html): Kata sandi acak yang kuat, dibuat di perangkatmu.

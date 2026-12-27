@@ -1,0 +1,65 @@
+# Mol dan massa
+Mol dari massa ;; n = {m|Mr} ;; n = mol, m = massa (gram), Mr = massa molekul relatif ;; SMA ;; massa-molar
+Mol dari jumlah partikel ;; n = {N|6,02 × 10^23} ;; N = jumlah partikel ;; SMA
+Mol gas pada keadaan standar ;; n = {V|22,4} ;; V = volume (liter), 0 °C dan 1 atm ;; SMA
+Mol gas pada suhu ruang ;; n = {V|24} ;; V = volume (liter), 25 °C dan 1 atm ;; SMA
+Mol gas pada keadaan lain ;; n = {P × V|R × T} ;; P (atm), V (liter), R = 0,082, T (kelvin) ;; SMA
+Mol zat terlarut ;; n = M × V ;; M = molaritas, V = volume (liter) ;; SMA ;; kalkulator-molaritas
+Perbandingan koefisien ;; {mol A|mol B} = {koefisien A|koefisien B} ;; dari persamaan reaksi yang sudah setara ;; SMA ;; penyetaraan-reaksi
+Kadar unsur dalam senyawa ;; % X = {banyak atom X × Ar X|Mr} × 100% ;; Ar = massa atom relatif, Mr = massa molekul relatif ;; SMA ;; massa-molar
+Persen hasil ;; {hasil nyata|hasil teori} × 100% ;; hasil teori dihitung dari persamaan reaksi ;; SMA
+# Kadar larutan
+Molaritas ;; M = {n|V} = {m|Mr} × {1.000|V mL} ;; satuannya mol per liter ;; SMA ;; kalkulator-molaritas
+Molaritas dari kadar ;; M = {10 × % × ρ|Mr} ;; % = persen massa, ρ = massa jenis (g/mL) ;; SMA ;; kalkulator-molaritas
+Pengenceran ;; M_1 × V_1 = M_2 × V_2 ;; 1 = sebelum diencerkan, 2 = sesudahnya ;; SMA ;; kalkulator-molaritas
+Campuran larutan sejenis ;; M = {M_1 V_1 + M_2 V_2|V_1 + V_2} ;; M = molaritas, V = volume ;; SMA ;; kalkulator-molaritas
+Molalitas ;; m = {n|massa pelarut (kg)} ;; n = mol zat terlarut ;; SMA ;; kalkulator-molaritas
+Fraksi mol ;; X_A = {n_A|n_A + n_B} ;; jumlah semua fraksi mol = 1 ;; SMA ;; kalkulator-molaritas
+Persen massa ;; {massa zat terlarut|massa larutan} × 100% ;; ;; SMA
+Bagian per sejuta (bpj atau ppm) ;; {massa zat|massa campuran} × 10^6 ;; ;; SMA
+# Struktur atom
+Nomor massa ;; A = p + n ;; p = proton, n = neutron ;; SMP
+Muatan ion ;; muatan = proton − elektron ;; ;; SMP
+Banyak elektron maksimum di kulit ke-n ;; 2n^2 ;; n = nomor kulit: K = 1, L = 2, M = 3 ;; SMA
+Massa atom relatif dari isotop ;; Ar = {(% × massa)_1 + (% × massa)_2|100} ;; % = kelimpahan tiap isotop ;; SMA
+# Asam dan basa
+pH ;; pH = −log [H^+] ;; [H^+] = konsentrasi ion hidrogen ;; SMA ;; kalkulator-molaritas
+pOH ;; pOH = −log [OH^−] ;; [OH^−] = konsentrasi ion hidroksida ;; SMA ;; kalkulator-molaritas
+Hubungan pH dan pOH ;; pH + pOH = 14 ;; pada 25 °C ;; SMA
+Asam kuat ;; [H^+] = a × M ;; a = banyak H^+ yang dilepas ;; SMA
+Basa kuat ;; [OH^−] = b × M ;; b = banyak OH^− yang dilepas ;; SMA
+Asam lemah ;; [H^+] = √[K_a × M] ;; K_a = tetapan ionisasi asam ;; SMA
+Basa lemah ;; [OH^−] = √[K_b × M] ;; K_b = tetapan ionisasi basa ;; SMA
+Derajat ionisasi ;; α = √[{K_a|M}] ;; K_a = tetapan ionisasi asam, M = molaritas ;; SMA
+Tetapan air ;; K_w = [H^+] × [OH^−] = 10^(−14) ;; pada 25 °C ;; SMA
+Titrasi (penetralan) ;; a × M_a × V_a = b × M_b × V_b ;; a dan b = valensi asam dan basa ;; SMA ;; kalkulator-molaritas
+Penyangga asam ;; [H^+] = K_a × {mol asam lemah|mol basa konjugasi} ;; K_a = tetapan ionisasi asam ;; SMA
+Penyangga basa ;; [OH^−] = K_b × {mol basa lemah|mol asam konjugasi} ;; K_b = tetapan ionisasi basa ;; SMA
+Hidrolisis garam dari basa kuat ;; [OH^−] = √[{K_w|K_a} × M] ;; asamnya lemah, K_w = 10^−14, M = molaritas garam ;; SMA
+Hidrolisis garam dari asam kuat ;; [H^+] = √[{K_w|K_b} × M] ;; basanya lemah, K_w = 10^−14, M = molaritas garam ;; SMA
+Kelarutan garam AB ;; K_(sp) = s^2 ;; s = kelarutan (mol/L), misalnya AgCl ;; SMA
+Kelarutan garam AB₂ ;; K_(sp) = 4s^3 ;; misalnya CaF₂ ;; SMA
+# Kalor reaksi
+Kalor yang diserap larutan ;; q = m × c × ΔT ;; m = massa larutan, c = kalor jenis, ΔT = kenaikan suhu ;; SMA
+Entalpi reaksi ;; ΔH = −{q|n} ;; tanda minus karena kalornya dilepas ke larutan ;; SMA
+Entalpi dari entalpi pembentukan ;; ΔH = Σ ΔH_f hasil − Σ ΔH_f pereaksi ;; ΔH_f = entalpi pembentukan, dikalikan koefisiennya ;; SMA
+Entalpi dari energi ikatan ;; ΔH = Σ E ikatan pereaksi − Σ E ikatan hasil ;; E = energi ikatan ;; SMA
+# Laju reaksi dan kesetimbangan
+Laju reaksi ;; v = −{Δ[pereaksi]|Δt} = {Δ[hasil]|Δt} ;; [ ] = konsentrasi, Δt = selang waktu ;; SMA
+Persamaan laju ;; v = k × [A]^x × [B]^y ;; x dan y = orde reaksi ;; SMA
+Laju pada suhu lebih tinggi ;; v_2 = v_1 × n^(ΔT/a) ;; laju menjadi n kali setiap naik a derajat ;; SMA
+Tetapan kesetimbangan ;; K_c = {[C]^c × [D]^d|[A]^a × [B]^b} ;; untuk aA + bB menjadi cC + dD ;; SMA
+Hubungan Kp dan Kc ;; K_p = K_c × (R T)^(Δn) ;; Δn = selisih mol gas hasil dan pereaksi ;; SMA
+Derajat disosiasi ;; α = {mol terurai|mol awal} ;; nilainya antara 0 dan 1 ;; SMA
+# Sifat koligatif
+Penurunan tekanan uap ;; ΔP = X_t × P° ;; X_t = fraksi mol terlarut ;; SMA
+Kenaikan titik didih ;; ΔT_b = m × K_b × i ;; m = molalitas, i = faktor van 't Hoff ;; SMA
+Penurunan titik beku ;; ΔT_f = m × K_f × i ;; m = molalitas, K_f = tetapan penurunan titik beku, i = faktor van’t Hoff ;; SMA
+Tekanan osmotik ;; π = M × R × T × i ;; M = molaritas, R = 0,082, T = suhu (K), i = faktor van’t Hoff ;; SMA
+Faktor van 't Hoff ;; i = 1 + (n − 1)α ;; n = banyak ion, α = derajat ionisasi ;; SMA
+# Elektrokimia
+Potensial sel ;; E° sel = E° katoda − E° anoda ;; reaksi berjalan sendiri kalau hasilnya positif ;; SMA
+Hukum I Faraday ;; w = {e × i × t|96.500} ;; w = massa (gram), i = arus (A), t = waktu (s) ;; SMA
+Massa ekuivalen ;; e = {Ar|n} ;; n = banyak elektron yang berpindah ;; SMA
+Hukum II Faraday ;; {w_1|e_1} = {w_2|e_2} ;; arus dan waktunya sama ;; SMA
+Mol elektron ;; F = {i × t|96.500} ;; i = kuat arus, t = waktu (detik) ;; SMA

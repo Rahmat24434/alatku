@@ -1,0 +1,148 @@
+# Besaran dan suhu
+Massa jenis ;; ρ = {m|V} ;; ρ = massa jenis (kg/m³), m = massa (kg), V = volume (m³) ;; SMP ;; kalkulator-fisika
+Celsius ke Fahrenheit ;; t_F = {9|5} t_C + 32 ;; t_C = suhu Celsius, t_F = suhu Fahrenheit ;; SMP ;; konversi-suhu
+Celsius ke Reamur ;; t_R = {4|5} t_C ;; t_C = suhu Celsius, t_R = suhu Reamur ;; SMP ;; konversi-suhu
+Celsius ke Kelvin ;; T = t_C + 273 ;; T = suhu Kelvin, t_C = suhu Celsius ;; SMP ;; konversi-suhu
+# Gerak
+Kecepatan ;; v = {s|t} ;; v = kecepatan (m/s), s = perpindahan (m), t = waktu (s) ;; SMP ;; jarak-kecepatan-waktu
+Kelajuan rata-rata ;; v = {jarak total|waktu total} ;; satuannya m/s atau km/jam ;; SMP ;; jarak-kecepatan-waktu
+Percepatan ;; a = {v_t − v_0|t} ;; a = percepatan (m/s²), v_0 = kecepatan awal, v_t = kecepatan akhir ;; SMP ;; kalkulator-fisika
+GLBB, kecepatan akhir ;; v_t = v_0 + a × t ;; v_0 = kecepatan awal, a = percepatan, t = waktu ;; SMP ;; kalkulator-fisika
+GLBB, jarak ;; s = v_0 × t + {1|2} a t^2 ;; v_0 = kecepatan awal, a = percepatan, t = waktu ;; SMP ;; kalkulator-fisika
+GLBB, tanpa waktu ;; v_t^2 = v_0^2 + 2 × a × s ;; a = percepatan, s = jarak ;; SMA ;; kalkulator-fisika
+Jatuh bebas, waktu ;; t = √[{2h|g}] ;; h = tinggi (m), g = 9,8 atau 10 m/s² ;; SMA ;; kalkulator-fisika
+Jatuh bebas, kecepatan sampai tanah ;; v = √[2gh] ;; g = percepatan gravitasi, h = ketinggian ;; SMA ;; kalkulator-fisika
+Gerak vertikal ke atas, tinggi maksimum ;; h = {v_0^2|2g} ;; v_0 = kecepatan awal, g = percepatan gravitasi ;; SMA ;; kalkulator-fisika
+Gerak parabola, tinggi maksimum ;; h = {v_0^2 sin^2 α|2g} ;; α = sudut lemparan ;; SMA
+Gerak parabola, jarak terjauh ;; x = {v_0^2 sin 2α|g} ;; terjauh kalau α = 45° ;; SMA
+# Gerak melingkar
+Kecepatan sudut ;; ω = {2π|T} = 2πf ;; ω = kecepatan sudut (rad/s), T = periode, f = frekuensi ;; SMA
+Kecepatan linear ;; v = ω × r ;; r = jari-jari (m) ;; SMA
+Percepatan sentripetal ;; a_s = {v^2|r} = ω^2 r ;; v = kelajuan, r = jari-jari, ω = kecepatan sudut ;; SMA
+Gaya sentripetal ;; F_s = {m v^2|r} ;; m = massa, v = kelajuan, r = jari-jari ;; SMA
+Dua roda dihubungkan tali ;; v_1 = v_2 ;; kecepatan linearnya sama ;; SMA
+Dua roda satu poros ;; ω_1 = ω_2 ;; kecepatan sudutnya sama ;; SMA
+# Gaya
+Hukum II Newton ;; ΣF = m × a ;; F = gaya (N), m = massa (kg), a = percepatan (m/s²) ;; SMP ;; kalkulator-fisika
+Berat benda ;; w = m × g ;; g = 9,8 atau 10 m/s² ;; SMP ;; kalkulator-fisika
+Hukum III Newton ;; F aksi = −F reaksi ;; sama besar, arahnya berlawanan ;; SMP
+Gaya gesek ;; f = μ × N ;; μ = koefisien gesek, N = gaya normal ;; SMA
+Berat di bidang miring ;; w_x = m × g × sin θ // w_y = m × g × cos θ ;; θ = kemiringan bidang ;; SMA
+Gaya gravitasi ;; F = G × {m_1 m_2|r^2} ;; r = jarak antarpusat benda ;; SMA
+Percepatan gravitasi ;; g = G × {M|r^2} ;; M = massa planet ;; SMA
+Hukum III Kepler ;; {T_1^2|T_2^2} = {r_1^3|r_2^3} ;; T = periode revolusi, r = jarak ke Matahari ;; SMA
+Hukum Hooke ;; F = k × Δx ;; k = konstanta pegas (N/m), Δx = pertambahan panjang ;; SMA
+Pegas disusun seri ;; {1|k_s} = {1|k_1} + {1|k_2} ;; k_s = konstanta gabungan ;; SMA
+Pegas disusun paralel ;; k_p = k_1 + k_2 ;; k_p = konstanta gabungan ;; SMA
+Modulus Young ;; E = {F × L_0|A × ΔL} ;; L_0 = panjang awal, A = luas penampang ;; SMA
+Momen gaya (torsi) ;; τ = F × r × sin θ ;; r = jarak ke poros ;; SMA
+Momen inersia partikel ;; I = m × r^2 ;; m = massa, r = jarak ke sumbu putar ;; SMA
+Momentum sudut ;; L = I × ω ;; I = momen inersia, ω = kecepatan sudut ;; SMA
+# Pesawat sederhana
+Tuas ;; w × l_b = F × l_k ;; w = beban, F = kuasa, l_b = lengan beban, l_k = lengan kuasa ;; SMP
+Keuntungan mekanis tuas ;; KM = {w|F} = {l_k|l_b} ;; w = beban, F = kuasa, l = panjang lengan ;; SMP
+Keuntungan mekanis bidang miring ;; KM = {s|h} ;; s = panjang bidang, h = tinggi ;; SMP
+Katrol tetap dan katrol bergerak ;; KM tetap = 1 // KM bergerak = 2 ;; KM = keuntungan mekanis ;; SMP
+# Usaha, energi, dan momentum
+Usaha ;; W = F × s × cos θ ;; W = usaha (J), θ = sudut antara gaya dan perpindahan ;; SMP ;; kalkulator-fisika
+Energi kinetik ;; Ek = {1|2} m v^2 ;; m = massa (kg), v = kecepatan (m/s) ;; SMP ;; kalkulator-fisika
+Energi potensial ;; Ep = m × g × h ;; m = massa (kg), h = ketinggian (m) ;; SMP ;; kalkulator-fisika
+Energi potensial pegas ;; Ep = {1|2} k (Δx)^2 ;; k = konstanta pegas, Δx = perubahan panjang ;; SMA
+Energi mekanik ;; Em = Ek + Ep ;; nilainya tetap kalau tidak ada gesekan ;; SMP
+Usaha dan energi kinetik ;; W = Ek akhir − Ek awal ;; W = usaha, Ek = energi kinetik ;; SMA
+Daya ;; P = {W|t} = F × v ;; P = daya (watt) ;; SMP ;; kalkulator-fisika
+Efisiensi ;; η = {energi keluar|energi masuk} × 100% ;; η = efisiensi ;; SMP
+Momentum ;; p = m × v ;; m = massa, v = kecepatan ;; SMA ;; kalkulator-fisika
+Impuls ;; I = F × Δt = m × (v_2 − v_1) ;; F = gaya, Δt = lama gaya bekerja ;; SMA
+Kekekalan momentum ;; m_1 v_1 + m_2 v_2 = m_1 v_1′ + m_2 v_2′ ;; tanda aksen = sesudah tumbukan ;; SMA
+Koefisien restitusi ;; e = −{v_1′ − v_2′|v_1 − v_2} ;; lenting sempurna e = 1, tidak lenting e = 0 ;; SMA
+# Tekanan dan fluida
+Tekanan ;; p = {F|A} ;; p = tekanan (Pa), A = luas bidang tekan (m²) ;; SMP ;; kalkulator-fisika
+Tekanan hidrostatis ;; p = ρ × g × h ;; h = kedalaman ;; SMP ;; kalkulator-fisika
+Hukum Pascal ;; {F_1|A_1} = {F_2|A_2} ;; dipakai pada dongkrak hidrolik ;; SMP
+Hukum Archimedes ;; F_a = ρ × g × V ;; ρ = massa jenis zat cair, V = volume benda yang tercelup ;; SMP
+Kontinuitas ;; A_1 × v_1 = A_2 × v_2 ;; A = luas penampang, v = kecepatan aliran ;; SMA
+Debit ;; Q = {V|t} = A × v ;; V = volume, A = luas penampang, v = kecepatan aliran ;; SMA ;; debit-air
+Hukum Bernoulli ;; p + {1|2} ρ v^2 + ρgh = tetap ;; p = tekanan, ρ = massa jenis, h = ketinggian ;; SMA
+Kecepatan air dari lubang tangki ;; v = √[2gh] ;; h = kedalaman lubang dari permukaan ;; SMA
+Kapilaritas ;; h = {2γ cos θ|ρ g r} ;; γ = tegangan permukaan, r = jari-jari pipa ;; SMA
+# Kalor dan pemuaian
+Kalor untuk menaikkan suhu ;; Q = m × c × ΔT ;; Q = kalor (J), c = kalor jenis, ΔT = perubahan suhu ;; SMP ;; kalkulator-fisika
+Kapasitas kalor ;; C = m × c ;; m = massa, c = kalor jenis ;; SMA
+Kalor lebur dan kalor uap ;; Q = m × L ;; L = kalor lebur atau kalor uap ;; SMP
+Asas Black ;; Q lepas = Q terima ;; kalor yang dilepas sama dengan kalor yang diterima ;; SMP
+Muai panjang ;; ΔL = L_0 × α × ΔT ;; α = koefisien muai panjang ;; SMP
+Muai luas ;; ΔA = A_0 × 2α × ΔT ;; A_0 = luas awal, α = koefisien muai panjang ;; SMP
+Muai volume ;; ΔV = V_0 × γ × ΔT ;; γ = 3α untuk zat padat ;; SMP
+Hantaran kalor (konduksi) ;; {Q|t} = {k × A × ΔT|L} ;; k = konduktivitas, L = tebal bahan ;; SMA
+Pancaran kalor (radiasi) ;; P = e × σ × A × T^4 ;; e = emisivitas, T dalam kelvin ;; SMA
+# Gas dan termodinamika
+Gas ideal ;; P × V = n × R × T ;; n = mol, R = 8,314 J/mol K, T dalam kelvin ;; SMA
+Hukum Boyle ;; P_1 × V_1 = P_2 × V_2 ;; suhu tetap ;; SMA
+Hukum Charles ;; {V_1|T_1} = {V_2|T_2} ;; tekanan tetap ;; SMA
+Hukum Gay-Lussac ;; {P_1|T_1} = {P_2|T_2} ;; volume tetap ;; SMA
+Hukum gabungan gas ;; {P_1 V_1|T_1} = {P_2 V_2|T_2} ;; P = tekanan, V = volume, T = suhu (K) ;; SMA
+Energi kinetik rata-rata gas ;; Ek = {3|2} k T ;; k = tetapan Boltzmann ;; SMA
+Hukum I termodinamika ;; ΔU = Q − W ;; W = usaha yang dilakukan gas ;; SMA
+Usaha pada tekanan tetap ;; W = P × ΔV ;; P = tekanan, ΔV = perubahan volume ;; SMA
+Efisiensi mesin Carnot ;; η = (1 − {T_2|T_1}) × 100% ;; T_1 = suhu tinggi, T_2 = suhu rendah, dalam kelvin ;; SMA
+# Getaran, gelombang, dan bunyi
+Frekuensi ;; f = {n|t} = {1|T} ;; f = frekuensi (Hz), n = banyak getaran ;; SMP ;; kalkulator-fisika
+Periode ;; T = {t|n} = {1|f} ;; T = waktu satu getaran (s) ;; SMP ;; kalkulator-fisika
+Periode bandul ;; T = 2π × √[{l|g}] ;; l = panjang tali ;; SMA
+Periode pegas ;; T = 2π × √[{m|k}] ;; m = massa beban, k = konstanta pegas ;; SMA
+Cepat rambat gelombang ;; v = λ × f = {λ|T} ;; λ = panjang gelombang (m) ;; SMP ;; kalkulator-fisika
+Cepat rambat pada dawai ;; v = √[{F × l|m}] ;; F = tegangan dawai, l = panjang, m = massa ;; SMA
+Kedalaman laut dari pantulan bunyi ;; s = {v × t|2} ;; dibagi dua karena bunyinya pergi dan kembali ;; SMP
+Efek Doppler ;; f_p = {v ± v_p|v ± v_s} × f_s ;; p = pendengar, s = sumber. Saling mendekat membuat bunyi terdengar lebih tinggi ;; SMA
+Intensitas bunyi ;; I = {P|4π r^2} ;; P = daya sumber, r = jarak ;; SMA
+Taraf intensitas ;; TI = 10 log {I|I_0} ;; I_0 = 10^(−12) W/m², hasilnya dalam desibel ;; SMA
+# Cahaya dan optik
+Jarak fokus cermin ;; f = {R|2} ;; R = jari-jari kelengkungan ;; SMP
+Cermin dan lensa ;; {1|f} = {1|s} + {1|s′} ;; s = jarak benda, s′ = jarak bayangan ;; SMP
+Perbesaran ;; M = ǀ{s′|s}ǀ = ǀ{h′|h}ǀ ;; h = tinggi benda, h′ = tinggi bayangan ;; SMP
+Kekuatan lensa ;; P = {1|f} ;; f dalam meter, P dalam dioptri ;; SMP
+Indeks bias ;; n = {c|v} ;; c = cepat rambat cahaya di ruang hampa ;; SMP
+Hukum Snellius ;; n_1 sin θ_1 = n_2 sin θ_2 ;; n = indeks bias, θ = sudut terhadap garis normal ;; SMA
+Perbesaran lup, mata santai ;; M = {25|f} ;; f dalam cm ;; SMP
+Perbesaran lup, mata berakomodasi penuh ;; M = {25|f} + 1 ;; f dalam cm ;; SMP
+Celah ganda, garis terang ;; {y d|L} = m λ ;; y = jarak ke terang pusat, d = jarak celah, L = jarak layar ;; SMA
+Kisi difraksi, garis terang ;; d sin θ = n λ ;; d = jarak antargoresan ;; SMA
+# Listrik
+Hukum Coulomb ;; F = k × {q_1 q_2|r^2} ;; k = 9 × 10^9 N m²/C² ;; SMP
+Medan listrik ;; E = {F|q} = k × {Q|r^2} ;; q = muatan uji, Q = muatan sumber, r = jarak ;; SMA
+Beda potensial ;; V = {W|q} ;; W = energi, q = muatan ;; SMP
+Kuat arus ;; I = {Q|t} ;; I = arus (A), Q = muatan (C) ;; SMP ;; kalkulator-fisika
+Hukum Ohm ;; V = I × R ;; V = tegangan (volt), R = hambatan (ohm) ;; SMP ;; kalkulator-fisika
+Hambatan kawat ;; R = ρ × {L|A} ;; ρ = hambatan jenis, L = panjang, A = luas penampang ;; SMP
+Hambatan seri ;; R_s = R_1 + R_2 + R_3 ;; R_s = hambatan gabungan ;; SMP
+Hambatan paralel ;; {1|R_p} = {1|R_1} + {1|R_2} + {1|R_3} ;; R_p = hambatan gabungan ;; SMP
+Hukum I Kirchhoff ;; jumlah arus masuk = jumlah arus keluar ;; ;; SMP
+Energi listrik ;; W = V × I × t = I^2 × R × t ;; V = tegangan, I = kuat arus, t = waktu (detik) ;; SMP
+Daya listrik ;; P = V × I = I^2 × R = {V^2|R} ;; P = daya (watt), V = tegangan, I = kuat arus ;; SMP ;; kalkulator-fisika
+Pemakaian listrik dalam kWh ;; kWh = {watt × jam|1.000} ;; jam = lama alat menyala ;; SMP ;; biaya-listrik-alat
+Kapasitas kapasitor ;; C = {Q|V} ;; Q = muatan, V = tegangan ;; SMA
+Kapasitor keping sejajar ;; C = {ε_0 × A|d} ;; d = jarak kedua keping ;; SMA
+Energi kapasitor ;; W = {1|2} C V^2 ;; C = kapasitas, V = tegangan ;; SMA
+# Magnet dan induksi
+Medan magnet kawat lurus ;; B = {μ_0 I|2π a} ;; a = jarak dari kawat ;; SMA
+Medan magnet di pusat solenoida ;; B = {μ_0 N I|L} ;; N = banyak lilitan, L = panjang solenoida ;; SMA
+Gaya Lorentz pada kawat ;; F = B × I × L × sin θ ;; B = medan magnet, I = kuat arus, L = panjang kawat ;; SMA
+Gaya Lorentz pada muatan ;; F = q × v × B × sin θ ;; q = muatan, v = kecepatan, B = medan magnet ;; SMA
+Fluks magnet ;; Φ = B × A × cos θ ;; B = medan magnet, A = luas bidang ;; SMA
+Hukum Faraday ;; ε = −N × {ΔΦ|Δt} ;; ε = GGL induksi ;; SMA
+GGL pada kawat yang bergerak ;; ε = B × L × v ;; B = medan magnet, L = panjang kawat, v = kecepatan ;; SMA
+Trafo ;; {V_p|V_s} = {N_p|N_s} = {I_s|I_p} ;; p = primer, s = sekunder ;; SMP
+Efisiensi trafo ;; η = {P_s|P_p} × 100% ;; P_s = daya sekunder, P_p = daya primer ;; SMP
+Tegangan efektif ;; V_(ef) = {V_m|√[2]} ;; V_m = tegangan maksimum ;; SMA
+Reaktansi induktif dan kapasitif ;; X_L = 2πfL // X_C = {1|2πfC} ;; f = frekuensi, L = induktansi, C = kapasitas ;; SMA
+Impedansi rangkaian RLC ;; Z = √[R^2 + (X_L − X_C)^2] ;; R = hambatan, X = reaktansi ;; SMA
+# Fisika modern
+Kesetaraan massa dan energi ;; E = m c^2 ;; c = 3 × 10^8 m/s ;; SMA
+Pemuluran waktu ;; Δt = {Δt_0|√[1 − {v^2|c^2}]} ;; Δt_0 = selang waktu menurut benda itu sendiri, c = kecepatan cahaya ;; SMA
+Penyusutan panjang ;; L = L_0 × √[1 − {v^2|c^2}] ;; L_0 = panjang benda saat diam, c = kecepatan cahaya ;; SMA
+Energi foton ;; E = h f = {h c|λ} ;; h = tetapan Planck ;; SMA
+Efek fotolistrik ;; Ek = h f − W_0 ;; W_0 = energi ambang logam ;; SMA
+Panjang gelombang de Broglie ;; λ = {h|m v} ;; h = tetapan Planck, m = massa, v = kecepatan ;; SMA
+Pergeseran Wien ;; λ_m × T = 2,898 × 10^(−3) "m K" ;; λ_m = panjang gelombang dengan intensitas terbesar ;; SMA
+Peluruhan radioaktif ;; N = N_0 × ({1|2})^(t/T) ;; T = waktu paruh ;; SMA

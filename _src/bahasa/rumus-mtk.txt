@@ -1,0 +1,154 @@
+# Bangun datar
+Keliling persegi ;; K = 4 × s ;; s = panjang sisi ;; SD ;; luas-bangun-datar
+Luas persegi ;; L = s^2 ;; s = panjang sisi ;; SD ;; luas-bangun-datar
+Keliling persegi panjang ;; K = 2 × (p + l) ;; p = panjang, l = lebar ;; SD ;; luas-bangun-datar
+Luas persegi panjang ;; L = p × l ;; p = panjang, l = lebar ;; SD ;; luas-bangun-datar
+Keliling segitiga ;; K = a + b + c ;; a, b, c = panjang ketiga sisinya ;; SD ;; luas-bangun-datar
+Luas segitiga ;; L = {1|2} × a × t ;; a = alas, t = tinggi ;; SD ;; luas-bangun-datar
+Luas segitiga sama sisi ;; L = {a^2|4} × √[3] ;; a = panjang sisi ;; SMP
+Luas segitiga dari tiga sisi (Heron) ;; L = √[s(s − a)(s − b)(s − c)] ;; s = setengah keliling ;; SMA
+Luas jajargenjang ;; L = a × t ;; a = alas, t = tinggi ;; SD ;; luas-bangun-datar
+Luas belah ketupat ;; L = {1|2} × d_1 × d_2 ;; d_1 dan d_2 = kedua diagonal ;; SD ;; luas-bangun-datar
+Luas layang-layang ;; L = {1|2} × d_1 × d_2 ;; d_1 dan d_2 = kedua diagonal ;; SD ;; luas-bangun-datar
+Luas trapesium ;; L = {1|2} × (a + b) × t ;; a dan b = dua sisi sejajar, t = tinggi ;; SD ;; luas-bangun-datar
+Keliling lingkaran ;; K = 2 × π × r = π × d ;; r = jari-jari, d = diameter, π = 3,14 atau 22/7 ;; SD ;; luas-bangun-datar
+Luas lingkaran ;; L = π × r^2 ;; r = jari-jari ;; SD ;; luas-bangun-datar
+Panjang busur ;; PB = {α|360°} × 2 × π × r ;; α = sudut pusat ;; SMP
+Luas juring ;; L = {α|360°} × π × r^2 ;; α = sudut pusat ;; SMP
+Teorema Pythagoras ;; c^2 = a^2 + b^2 ;; c = sisi miring, a dan b = sisi siku-siku ;; SMP ;; pythagoras
+Jumlah sudut dalam segi-n ;; S = (n − 2) × 180° ;; n = banyak sisi ;; SMP
+Banyak diagonal segi-n ;; D = {n(n − 3)|2} ;; n = banyak sisi ;; SMP
+# Bangun ruang
+Volume kubus ;; V = s^3 ;; s = panjang rusuk ;; SD ;; volume-bangun-ruang
+Luas permukaan kubus ;; L = 6 × s^2 ;; s = panjang rusuk ;; SD ;; volume-bangun-ruang
+Volume balok ;; V = p × l × t ;; p = panjang, l = lebar, t = tinggi ;; SD ;; volume-bangun-ruang
+Luas permukaan balok ;; L = 2 × (p × l + p × t + l × t) ;; p = panjang, l = lebar, t = tinggi ;; SD ;; volume-bangun-ruang
+Diagonal ruang balok ;; d = √[p^2 + l^2 + t^2] ;; p = panjang, l = lebar, t = tinggi ;; SMP
+Volume prisma ;; V = luas alas × t ;; t = tinggi prisma ;; SD ;; volume-bangun-ruang
+Luas permukaan prisma ;; L = 2 × luas alas + keliling alas × t ;; t = tinggi prisma ;; SMP
+Volume limas ;; V = {1|3} × luas alas × t ;; t = tinggi limas ;; SD ;; volume-bangun-ruang
+Luas permukaan limas ;; L = luas alas + jumlah luas sisi tegak ;; sisi tegaknya berbentuk segitiga ;; SMP
+Volume tabung ;; V = π × r^2 × t ;; r = jari-jari, t = tinggi ;; SD ;; volume-bangun-ruang
+Luas selimut tabung ;; L = 2 × π × r × t ;; r = jari-jari, t = tinggi ;; SMP ;; volume-bangun-ruang
+Luas permukaan tabung ;; L = 2 × π × r × (r + t) ;; r = jari-jari, t = tinggi ;; SMP ;; volume-bangun-ruang
+Garis pelukis kerucut ;; s = √[r^2 + t^2] ;; r = jari-jari, t = tinggi ;; SMP
+Volume kerucut ;; V = {1|3} × π × r^2 × t ;; r = jari-jari, t = tinggi ;; SD ;; volume-bangun-ruang
+Luas permukaan kerucut ;; L = π × r × (r + s) ;; r = jari-jari, s = garis pelukis ;; SMP ;; volume-bangun-ruang
+Volume bola ;; V = {4|3} × π × r^3 ;; r = jari-jari ;; SD ;; volume-bangun-ruang
+Luas permukaan bola ;; L = 4 × π × r^2 ;; r = jari-jari ;; SMP ;; volume-bangun-ruang
+Luas permukaan setengah bola padat ;; L = 3 × π × r^2 ;; r = jari-jari, termasuk lingkaran alasnya ;; SMP
+# Perbandingan dan jual beli
+Jarak, kecepatan, waktu ;; s = v × t ;; s = jarak, v = kecepatan, t = waktu ;; SD ;; jarak-kecepatan-waktu
+Debit ;; D = {V|t} ;; V = volume, t = waktu ;; SD ;; debit-air
+Skala peta ;; skala = {jarak pada peta|jarak sebenarnya} ;; kedua jarak memakai satuan yang sama ;; SD ;; skala-peta
+Perbandingan senilai ;; {a_1|b_1} = {a_2|b_2} ;; keduanya naik atau turun bersama ;; SMP ;; kalkulator-perbandingan
+Perbandingan berbalik nilai ;; a_1 × b_1 = a_2 × b_2 ;; yang satu naik, yang lain turun ;; SMP ;; kalkulator-perbandingan
+Persentase untung ;; {untung|harga beli} × 100% ;; untung = harga jual − harga beli ;; SMP ;; kalkulator-persen
+Persentase rugi ;; {rugi|harga beli} × 100% ;; rugi = harga beli − harga jual ;; SMP ;; kalkulator-persen
+Harga setelah diskon ;; H = harga awal × {100 − d|100} ;; d = diskon dalam persen ;; SMP ;; kalkulator-diskon
+Bruto, neto, dan tara ;; bruto = neto + tara ;; tara = berat kemasan ;; SMP
+Bunga tunggal ;; B = M × i × t ;; M = modal, i = bunga per tahun, t = lama dalam tahun ;; SMP ;; kalkulator-deposito
+Bunga majemuk ;; M_n = M_0 × (1 + i)^n ;; M_0 = modal awal, i = bunga per periode, n = banyak periode ;; SMA ;; kalkulator-investasi
+# Aljabar
+Kuadrat jumlah ;; (a + b)^2 = a^2 + 2ab + b^2 ;; ;; SMP
+Kuadrat selisih ;; (a − b)^2 = a^2 − 2ab + b^2 ;; ;; SMP
+Selisih dua kuadrat ;; a^2 − b^2 = (a + b)(a − b) ;; ;; SMP
+Jumlah pangkat tiga ;; a^3 + b^3 = (a + b)(a^2 − ab + b^2) ;; ;; SMA
+Selisih pangkat tiga ;; a^3 − b^3 = (a − b)(a^2 + ab + b^2) ;; ;; SMA
+Rumus kuadrat (rumus abc) ;; x = {−b ± √[b^2 − 4ac]|2a} ;; untuk ax^2 + bx + c = 0 ;; SMP ;; persamaan-kuadrat
+Diskriminan ;; D = b^2 − 4ac ;; D > 0 dua akar, D = 0 akar kembar, D < 0 tidak ada akar real ;; SMP ;; persamaan-kuadrat
+Jumlah akar persamaan kuadrat ;; x_1 + x_2 = −{b|a} ;; x_1 dan x_2 = akar dari ax^2 + bx + c = 0 ;; SMP ;; persamaan-kuadrat
+Hasil kali akar persamaan kuadrat ;; x_1 × x_2 = {c|a} ;; x_1 dan x_2 = akar dari ax^2 + bx + c = 0 ;; SMP ;; persamaan-kuadrat
+Sumbu simetri parabola ;; x = −{b|2a} ;; untuk y = ax^2 + bx + c ;; SMP ;; grafik-fungsi
+Nilai puncak parabola ;; y = −{D|4a} ;; D = diskriminan ;; SMP ;; grafik-fungsi
+# Persamaan garis
+Gradien dari dua titik ;; m = {y_2 − y_1|x_2 − x_1} ;; m = kemiringan garis ;; SMP
+Persamaan garis dari titik dan gradien ;; y − y_1 = m(x − x_1) ;; m = gradien, (x_1, y_1) = titik yang dilalui ;; SMP
+Persamaan garis dari dua titik ;; {y − y_1|y_2 − y_1} = {x − x_1|x_2 − x_1} ;; (x_1, y_1) dan (x_2, y_2) = titik yang dilalui ;; SMP
+Dua garis sejajar ;; m_1 = m_2 ;; gradiennya sama ;; SMP
+Dua garis tegak lurus ;; m_1 × m_2 = −1 ;; m = gradien ;; SMP
+Jarak dua titik ;; d = √[(x_2 − x_1)^2 + (y_2 − y_1)^2] ;; (x_1, y_1) dan (x_2, y_2) = kedua titik ;; SMP
+Titik tengah ;; ({x_1 + x_2|2}, {y_1 + y_2|2}) ;; ;; SMP
+Jarak titik ke garis ;; d = {ǀax_1 + by_1 + cǀ|√[a^2 + b^2]} ;; garisnya ax + by + c = 0 ;; SMA
+# Pangkat, akar, dan logaritma
+Perkalian pangkat ;; a^m × a^n = a^(m + n) ;; ;; SMP ;; akar-pangkat
+Pembagian pangkat ;; {a^m|a^n} = a^(m − n) ;; a bukan nol ;; SMP ;; akar-pangkat
+Pangkat dipangkatkan ;; (a^m)^n = a^(m × n) ;; ;; SMP ;; akar-pangkat
+Pangkat nol ;; a^0 = 1 ;; a bukan nol ;; SMP
+Pangkat negatif ;; a^(−n) = {1|a^n} ;; a bukan nol ;; SMP
+Pangkat pecahan ;; a^(m/n) = ^n√[a^m] ;; ;; SMP ;; akar-pangkat
+Perkalian akar ;; √[a] × √[b] = √[a × b] ;; ;; SMP
+Arti logaritma ;; ^a log b = c jika a^c = b ;; a = bilangan pokok ;; SMA ;; kalkulator-logaritma
+Logaritma perkalian ;; ^a log (b × c) = ^a log b + ^a log c ;; ;; SMA ;; kalkulator-logaritma
+Logaritma pembagian ;; ^a log {b|c} = ^a log b − ^a log c ;; ;; SMA ;; kalkulator-logaritma
+Logaritma pangkat ;; ^a log b^n = n × ^a log b ;; ;; SMA ;; kalkulator-logaritma
+Mengganti bilangan pokok ;; ^a log b = {^c log b|^c log a} ;; ;; SMA ;; kalkulator-logaritma
+Logaritma berantai ;; ^a log b × ^b log c = ^a log c ;; ;; SMA
+# Barisan dan deret
+Suku ke-n aritmetika ;; U_n = a + (n − 1)b ;; a = suku pertama, b = beda ;; SMP ;; deret-aritmetika-geometri
+Jumlah n suku aritmetika ;; S_n = {n|2}(a + U_n) = {n|2}(2a + (n − 1)b) ;; a = suku pertama, b = beda, U_n = suku ke-n ;; SMP ;; deret-aritmetika-geometri
+Suku ke-n geometri ;; U_n = a × r^(n − 1) ;; a = suku pertama, r = rasio ;; SMP ;; deret-aritmetika-geometri
+Jumlah n suku geometri ;; S_n = {a(r^n − 1)|r − 1} ;; r tidak sama dengan 1 ;; SMP ;; deret-aritmetika-geometri
+Deret geometri tak hingga ;; S_∞ = {a|1 − r} ;; berlaku kalau r di antara −1 dan 1 ;; SMA ;; deret-aritmetika-geometri
+Suku dari jumlah ;; U_n = S_n − S_(n − 1) ;; S_n = jumlah n suku pertama ;; SMA
+# Trigonometri
+Sinus ;; sin α = {depan|miring} ;; pada segitiga siku-siku ;; SMA ;; kalkulator-trigonometri
+Kosinus ;; cos α = {samping|miring} ;; pada segitiga siku-siku ;; SMA ;; kalkulator-trigonometri
+Tangen ;; tan α = {depan|samping} = {sin α|cos α} ;; pada segitiga siku-siku ;; SMA ;; kalkulator-trigonometri
+Identitas dasar ;; sin^2 α + cos^2 α = 1 ;; ;; SMA
+Identitas tangen ;; 1 + tan^2 α = sec^2 α ;; ;; SMA
+Aturan sinus ;; {a|sin A} = {b|sin B} = {c|sin C} ;; a, b, c = sisi di depan sudut A, B, C ;; SMA ;; kalkulator-trigonometri
+Aturan kosinus ;; a^2 = b^2 + c^2 − 2bc cos A ;; A = sudut di depan sisi a ;; SMA ;; kalkulator-trigonometri
+Luas segitiga dengan sudut ;; L = {1|2}ab sin C ;; C = sudut yang diapit sisi a dan b ;; SMA
+Sinus jumlah sudut ;; sin (A + B) = sin A cos B + cos A sin B ;; ;; SMA
+Sinus selisih sudut ;; sin (A − B) = sin A cos B − cos A sin B ;; ;; SMA
+Kosinus jumlah sudut ;; cos (A + B) = cos A cos B − sin A sin B ;; ;; SMA
+Kosinus selisih sudut ;; cos (A − B) = cos A cos B + sin A sin B ;; ;; SMA
+Tangen jumlah sudut ;; tan (A + B) = {tan A + tan B|1 − tan A tan B} ;; ;; SMA
+Sinus sudut rangkap ;; sin 2A = 2 sin A cos A ;; ;; SMA
+Kosinus sudut rangkap ;; cos 2A = cos^2 A − sin^2 A = 1 − 2 sin^2 A ;; ;; SMA
+Tangen sudut rangkap ;; tan 2A = {2 tan A|1 − tan^2 A} ;; ;; SMA
+# Lingkaran, vektor, dan matriks
+Persamaan lingkaran di titik asal ;; x^2 + y^2 = r^2 ;; pusat (0, 0) ;; SMA
+Persamaan lingkaran di pusat (a, b) ;; (x − a)^2 + (y − b)^2 = r^2 ;; r = jari-jari ;; SMA
+Panjang vektor ;; ǀaǀ = √[x^2 + y^2 + z^2] ;; a = (x, y, z) ;; SMA
+Hasil kali titik ;; a · b = x_1x_2 + y_1y_2 + z_1z_2 = ǀaǀǀbǀ cos θ ;; θ = sudut antara kedua vektor ;; SMA
+Determinan matriks 2 × 2 ;; det A = ad − bc ;; baris pertama a dan b, baris kedua c dan d ;; SMA ;; kalkulator-matriks
+# Limit, turunan, dan integral
+Limit dasar sinus ;; lim_(x→0) {sin x|x} = 1 ;; ;; SMA ;; kalkulator-limit
+Definisi turunan ;; f ′(x) = lim_(h→0) {f(x + h) − f(x)|h} ;; ;; SMA ;; kalkulator-turunan
+Turunan pangkat ;; y = ax^n, maka y′ = n × a × x^(n − 1) ;; a dan n = bilangan tetap ;; SMA ;; kalkulator-turunan
+Turunan perkalian ;; y = uv, maka y′ = u′v + uv′ ;; u dan v = fungsi x ;; SMA ;; kalkulator-turunan
+Turunan pembagian ;; y = {u|v}, maka y′ = {u′v − uv′|v^2} ;; u dan v = fungsi x ;; SMA ;; kalkulator-turunan
+Aturan rantai ;; {dy|dx} = {dy|du} × {du|dx} ;; ;; SMA ;; kalkulator-turunan
+Turunan sinus dan kosinus ;; y = sin x, y′ = cos x // y = cos x, y′ = −sin x ;; ;; SMA ;; kalkulator-turunan
+Turunan eksponen dan logaritma ;; y = e^x, y′ = e^x // y = ln x, y′ = {1|x} ;; ;; SMA ;; kalkulator-turunan
+Integral pangkat ;; ∫ ax^n dx = {a|n + 1}x^(n + 1) + C ;; n bukan −1 ;; SMA ;; kalkulator-integral
+Integral 1/x ;; ∫ {1|x} dx = ln ǀxǀ + C ;; ;; SMA ;; kalkulator-integral
+Integral sinus dan kosinus ;; ∫ sin x dx = −cos x + C // ∫ cos x dx = sin x + C ;; ;; SMA ;; kalkulator-integral
+Integral tentu ;; ∫_a^b f(x) dx = F(b) − F(a) ;; F = antiturunan dari f ;; SMA ;; kalkulator-integral
+Luas daerah di antara dua kurva ;; L = ∫_a^b (f(x) − g(x)) dx ;; f berada di atas g ;; SMA ;; kalkulator-integral
+Volume benda putar ;; V = π ∫_a^b (f(x))^2 dx ;; diputar mengelilingi sumbu x ;; SMA ;; kalkulator-integral
+# Statistika
+Rata-rata ;; x̄ = {jumlah semua data|banyak data} ;; ;; SD ;; kalkulator-rata-rata
+Rata-rata berbobot ;; x̄ = {Σ(f × x)|Σf} ;; f = frekuensi, x = nilai ;; SMP ;; kalkulator-rata-rata
+Jangkauan ;; J = nilai terbesar − nilai terkecil ;; ;; SMP ;; kalkulator-rata-rata
+Letak kuartil ;; letak Q_i = {i(n + 1)|4} ;; i = 1, 2, atau 3 ;; SMP
+Median data kelompok ;; Me = T_b + ({{1|2}n − F|f}) × p ;; T_b = tepi bawah, F = frekuensi kumulatif sebelumnya, f = frekuensi kelas, p = panjang kelas ;; SMA ;; distribusi-frekuensi
+Modus data kelompok ;; Mo = T_b + ({d_1|d_1 + d_2}) × p ;; d_1 dan d_2 = selisih frekuensi dengan kelas sebelum dan sesudahnya ;; SMA ;; distribusi-frekuensi
+Simpangan baku populasi ;; σ = √[{Σ(x − x̄)^2|n}] ;; x̄ = rata-rata, n = banyak data ;; SMA ;; kalkulator-rata-rata
+Simpangan baku sampel ;; s = √[{Σ(x − x̄)^2|n − 1}] ;; dipakai kalau datanya hanya sampel ;; SMA ;; kalkulator-rata-rata
+# Himpunan dan peluang
+Gabungan dua himpunan ;; n(A ∪ B) = n(A) + n(B) − n(A ∩ B) ;; n(A) = banyak anggota himpunan A ;; SMP ;; diagram-venn
+Banyak himpunan bagian ;; 2^n ;; n = banyak anggota ;; SMP
+Peluang kejadian ;; P(A) = {n(A)|n(S)} ;; n(S) = banyak semua kemungkinan ;; SMP
+Peluang tidak terjadi ;; P(A′) = 1 − P(A) ;; P(A) = peluang A terjadi ;; SMP
+Frekuensi harapan ;; F_h = P(A) × n ;; n = banyak percobaan ;; SMP
+Peluang gabungan ;; P(A ∪ B) = P(A) + P(B) − P(A ∩ B) ;; ;; SMA
+Peluang kejadian saling bebas ;; P(A ∩ B) = P(A) × P(B) ;; ;; SMA
+Peluang bersyarat ;; P(AǀB) = {P(A ∩ B)|P(B)} ;; peluang A kalau B sudah terjadi ;; SMA
+Faktorial ;; n! = n × (n − 1) × ... × 2 × 1 ;; 0! = 1 ;; SMA ;; permutasi-kombinasi
+Permutasi ;; P(n, r) = {n!|(n − r)!} ;; urutan diperhatikan ;; SMA ;; permutasi-kombinasi
+Permutasi dengan unsur sama ;; P = {n!|k! × l! × m!} ;; k, l, m = banyak unsur yang sama ;; SMA ;; permutasi-kombinasi
+Permutasi melingkar ;; P = (n − 1)! ;; duduk mengelilingi meja ;; SMA ;; permutasi-kombinasi
+Kombinasi ;; C(n, r) = {n!|r!(n − r)!} ;; urutan tidak diperhatikan ;; SMA ;; permutasi-kombinasi
