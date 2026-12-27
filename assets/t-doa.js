@@ -48,6 +48,8 @@
     root._suka = function () { K.forEach(function (o) { var b = o.k.querySelector('[data-aksi=suka]'), y = S.suka.indexOf(o.k.id) >= 0; b.setAttribute('aria-pressed', String(y)); b.querySelector('span').textContent = y ? 'Tersimpan' : 'Simpan'; o.k.classList.toggle('do-suka', y); }); if (kel === '*') saring(); }; root._suka();
     function tuju() { var k = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (k && k.classList.contains('do-kartu')) { k.hidden = false; k.open = true; setTimeout(function () { k.scrollIntoView({ block: 'start' }); }, 60); } } window.addEventListener('hashchange', tuju); tuju();
   });
+  // halaman niat dan takbiran: pilihan peran (imam, makmum, sendiri) memakai data-when, nama orang mengisi titik-titiknya
+  ['niat-puasa-ramadhan', 'niat-puasa-sunah', 'niat-sholat-tarawih', 'niat-zakat-fitrah', 'takbiran-idul-fitri'].forEach(function (id) { A.register(id, function (root) { dasar(root); [].forEach.call(root.querySelectorAll('[data-seg]'), function (s) { A.seg(root, s.dataset.seg); }); var n = root.querySelector('[data-namaorang]'); if (n) n.addEventListener('input', function () { [].forEach.call(root.querySelectorAll('[data-nm]'), function (x) { x.textContent = n.value.trim() || '(sebutkan namanya)'; }); }); }); });
   A.register('bacaan-sholat', function (root) { dasar(root); A.seg(root, 'niat', function (v) { [].forEach.call(root.querySelectorAll('[data-niat]'), function (x) { x.hidden = x.dataset.niat !== v; }); }); });
 
   // ---------- dzikir dengan penghitung ----------

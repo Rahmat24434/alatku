@@ -1,0 +1,30 @@
+# angka|Angka untuk menghitung benda
+하나|hana|satu;둘|dul|dua;셋|set|tiga;넷|net|empat;다섯|daseot|lima;여섯|yeoseot|enam;일곱|ilgop|tujuh;여덟|yeodeol|delapan;아홉|ahop|sembilan;열|yeol|sepuluh
+# angka2|Angka untuk uang dan tanggal
+일|il|satu;이|i|dua;삼|sam|tiga;사|sa|empat;오|o|lima;육|yuk|enam;칠|chil|tujuh;팔|pal|delapan;구|gu|sembilan;십|sip|sepuluh;백|baek|seratus;천|cheon|seribu;만|man|sepuluh ribu
+# waktu|Hari dan waktu
+월요일|woryoil|Senin;화요일|hwayoil|Selasa;수요일|suyoil|Rabu;목요일|mogyoil|Kamis;금요일|geumyoil|Jumat;토요일|toyoil|Sabtu;일요일|iryoil|Minggu;오늘|oneul|hari ini;어제|eoje|kemarin;내일|naeil|besok;지금|jigeum|sekarang;아침|achim|pagi;점심|jeomsim|siang, makan siang;저녁|jeonyeok|sore, makan malam;밤|bam|malam;시간|sigan|waktu;분|bun|menit;주|ju|minggu (pekan);달|dal|bulan;년|nyeon|tahun
+# warna|Warna
+빨간색|ppalgansaek|merah;파란색|paransaek|biru;노란색|noransaek|kuning;초록색|choroksaek|hijau;하얀색|hayansaek|putih;검은색|geomeunsaek|hitam;갈색|galsaek|cokelat;회색|hoesaek|abu-abu;보라색|borasaek|ungu;분홍색|bunhongsaek|merah muda;주황색|juhwangsaek|oranye
+# keluarga|Keluarga
+가족|gajok|keluarga;아버지|abeoji|ayah;어머니|eomeoni|ibu;아빠|appa|papa;엄마|eomma|mama;오빠|oppa|kakak laki-laki, dipanggil adik perempuan;형|hyeong|kakak laki-laki, dipanggil adik laki-laki;언니|eonni|kakak perempuan, dipanggil adik perempuan;누나|nuna|kakak perempuan, dipanggil adik laki-laki;동생|dongsaeng|adik;할아버지|harabeoji|kakek;할머니|halmeoni|nenek;삼촌|samchon|paman;이모|imo|bibi dari ibu;고모|gomo|bibi dari ayah;아기|agi|bayi;남편|nampyeon|suami;아내|anae|istri;친구|chingu|teman
+# tubuh|Anggota tubuh
+머리|meori|kepala, rambut;얼굴|eolgul|wajah;눈|nun|mata;코|ko|hidung;입|ip|mulut;귀|gwi|telinga;치아|chia|gigi;혀|hyeo|lidah;목|mok|leher;어깨|eokkae|bahu;팔|pal|lengan;손|son|tangan;손가락|songarak|jari tangan;가슴|gaseum|dada;배|bae|perut;등|deung|punggung;다리|dari|kaki;무릎|mureup|lutut;발|bal|telapak kaki;심장|simjang|jantung
+# rumah|Di rumah
+집|jip|rumah;방|bang|kamar;문|mun|pintu;창문|changmun|jendela;부엌|bueok|dapur;화장실|hwajangsil|toilet;의자|uija|kursi;책상|chaeksang|meja belajar;침대|chimdae|tempat tidur;시계|sigye|jam;거울|geoul|cermin;열쇠|yeolsoe|kunci;컵|keop|gelas;접시|jeopsi|piring;숟가락|sutgarak|sendok;젓가락|jeotgarak|sumpit;텔레비전|tellebijeon|televisi;냉장고|naengjanggo|kulkas;우산|usan|payung;비누|binu|sabun
+# sekolah|Di sekolah
+학교|hakgyo|sekolah;선생님|seonsaengnim|guru;학생|haksaeng|siswa;교실|gyosil|ruang kelas;책|chaek|buku;공책|gongchaek|buku tulis;연필|yeonpil|pensil;볼펜|bolpen|pulpen;지우개|jiugae|penghapus;가방|gabang|tas;종이|jongi|kertas;사전|sajeon|kamus;숙제|sukje|pekerjaan rumah;시험|siheom|ujian;질문|jilmun|pertanyaan;대답|daedap|jawaban;도서관|doseogwan|perpustakaan
+# makanan|Makanan dan minuman
+밥|bap|nasi;빵|ppang|roti;고기|gogi|daging;닭고기|dakgogi|daging ayam;생선|saengseon|ikan (makanan);계란|gyeran|telur;채소|chaeso|sayur;과일|gwail|buah;국|guk|sup;라면|ramyeon|mi instan;김치|gimchi|kimci;떡|tteok|kue beras;물|mul|air;차|cha|teh;커피|keopi|kopi;우유|uyu|susu;주스|juseu|jus;설탕|seoltang|gula;소금|sogeum|garam;사과|sagwa|apel;바나나|banana|pisang;포도|podo|anggur;딸기|ttalgi|stroberi;수박|subak|semangka;귤|gyul|jeruk
+# hewan|Hewan
+고양이|goyangi|kucing;개|gae|anjing;새|sae|burung;물고기|mulgogi|ikan;말|mal|kuda;소|so|sapi;닭|dak|ayam;오리|ori|bebek;토끼|tokki|kelinci;원숭이|wonsungi|monyet;코끼리|kokkiri|gajah;사자|saja|singa;호랑이|horangi|harimau;곰|gom|beruang;쥐|jwi|tikus;뱀|baem|ular;거북이|geobugi|kura-kura;나비|nabi|kupu-kupu;개미|gaemi|semut;모기|mogi|nyamuk
+# pekerjaan|Pekerjaan
+의사|uisa|dokter;간호사|ganhosa|perawat;경찰|gyeongchal|polisi;군인|gunin|tentara;회사원|hoesawon|pegawai kantor;요리사|yorisa|juru masak;운전기사|unjeon gisa|sopir;가수|gasu|penyanyi;배우|baeu|pemeran film;농부|nongbu|petani;변호사|byeonhosa|pengacara;기자|gija|wartawan;소방관|sobanggwan|pemadam kebakaran
+# tempat|Tempat
+병원|byeongwon|rumah sakit;시장|sijang|pasar;가게|gage|toko;편의점|pyeonuijeom|minimarket;식당|sikdang|rumah makan;카페|kape|kafe;은행|eunhaeng|bank;우체국|ucheguk|kantor pos;역|yeok|stasiun;공항|gonghang|bandara;공원|gongwon|taman;호텔|hotel|hotel;회사|hoesa|perusahaan;바다|bada|laut;산|san|gunung;강|gang|sungai;길|gil|jalan;도시|dosi|kota;나라|nara|negara
+# kerja|Kata kerja
+먹다|meokda|makan;마시다|masida|minum;자다|jada|tidur;일어나다|ireonada|bangun;가다|gada|pergi;오다|oda|datang;보다|boda|melihat;듣다|deutda|mendengar;말하다|malhada|berbicara;읽다|ikda|membaca;쓰다|sseuda|menulis;사다|sada|membeli;팔다|palda|menjual;일하다|ilhada|bekerja;놀다|nolda|bermain;공부하다|gongbuhada|belajar;기다리다|gidarida|menunggu;앉다|anda|duduk;서다|seoda|berdiri;걷다|geotda|berjalan;달리다|dallida|berlari;열다|yeolda|membuka;닫다|datda|menutup;씻다|ssitda|mencuci;만들다|mandeulda|membuat
+# sifat|Kata sifat
+크다|keuda|besar;작다|jakda|kecil;많다|manta|banyak;적다|jeokda|sedikit;길다|gilda|panjang;짧다|jjalda|pendek;높다|nopda|tinggi;낮다|natda|rendah;비싸다|bissada|mahal;싸다|ssada|murah;좋다|jota|bagus;나쁘다|nappeuda|buruk;예쁘다|yeppeuda|cantik;맛있다|masitda|enak;맵다|maepda|pedas;덥다|deopda|panas (cuaca);춥다|chupda|dingin (cuaca);쉽다|swipda|mudah;어렵다|eoryeopda|sulit;빠르다|ppareuda|cepat;느리다|neurida|lambat;바쁘다|bappeuda|sibuk;슬프다|seulpeuda|sedih;행복하다|haengbokhada|bahagia;아프다|apeuda|sakit
+# percakapan|Percakapan
+안녕하세요|annyeonghaseyo|halo;안녕히 가세요|annyeonghi gaseyo|selamat jalan;안녕히 계세요|annyeonghi gyeseyo|selamat tinggal;만나서 반갑습니다|mannaseo bangapseumnida|senang bertemu denganmu;이름이 뭐예요?|ireumi mwoyeyo?|siapa namamu?;저는 인도네시아 사람이에요|jeoneun indonesia saramieyo|saya orang Indonesia;잘 지냈어요?|jal jinaesseoyo?|apa kabar?;감사합니다|gamsahamnida|terima kasih;고마워요|gomawoyo|terima kasih (akrab);천만에요|cheonmaneyo|sama-sama;죄송합니다|joesonghamnida|maaf;미안해요|mianhaeyo|maaf (akrab);괜찮아요|gwaenchanayo|tidak apa-apa;네|ne|ya;아니요|aniyo|tidak;몰라요|mollayo|saya tidak tahu;얼마예요?|eolmayeyo?|berapa harganya?;어디예요?|eodiyeyo?|di mana?;도와주세요|dowajuseyo|tolong bantu saya;맛있게 드세요|masitge deuseyo|selamat makan;잘 자요|jal jayo|selamat tidur;여보세요|yeoboseyo|halo (di telepon);화이팅|hwaiting|semangat;사랑해요|saranghaeyo|aku sayang kamu;생일 축하합니다|saengil chukahamnida|selamat ulang tahun

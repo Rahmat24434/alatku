@@ -1,6 +1,6 @@
 # Alatku
 
-744 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+756 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -517,10 +517,17 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Sekolah & Guru**
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Buat Flashcard](https://urusanku.id/alatku/buat-flashcard.html): Kartu hafalan dari daftarmu sendiri, dengan ulangan berjarak.
+- [Kisi-Kisi Soal](https://urusanku.id/alatku/kisi-kisi-soal.html): Susun kisi-kisi dan kartu soal, unduh Word atau Excel.
+- [Kata Baku dan Tidak Baku](https://urusanku.id/alatku/kata-baku.html): 352 pasang kata dengan pencarian dan kuis.
 - [Peribahasa Indonesia](https://urusanku.id/alatku/peribahasa.html): 231 peribahasa dengan arti dan kuisnya.
 - [Macam-Macam Majas](https://urusanku.id/alatku/majas.html): 39 gaya bahasa dengan contoh kalimat dan kuis.
 - [Ungkapan dan Idiom](https://urusanku.id/alatku/ungkapan.html): 146 ungkapan bahasa Indonesia dan artinya.
 - [Kata Kerja Operasional](https://urusanku.id/alatku/kata-kerja-operasional.html): KKO Bloom C1 sampai C6, penyusun dan pemeriksa tujuan pembelajaran.
+- [Kosakata Bahasa Arab](https://urusanku.id/alatku/kosakata-bahasa-arab.html): 294 kata dan kalimat sehari-hari, bersuara, dengan kuis.
+- [Kosakata Bahasa Jepang](https://urusanku.id/alatku/kosakata-bahasa-jepang.html): 260 kata dan kalimat sehari-hari, bersuara, dengan kuis.
+- [Kosakata Bahasa Korea](https://urusanku.id/alatku/kosakata-bahasa-korea.html): 282 kata dan kalimat sehari-hari, bersuara, dengan kuis.
+- [Kosakata Bahasa Mandarin](https://urusanku.id/alatku/kosakata-bahasa-mandarin.html): 278 kata dan kalimat sehari-hari, bersuara, dengan kuis.
 - [Buat grafik](https://urusanku.id/alatku/buat-grafik.html): Batang, garis, lingkaran, dan donat dari data Excel.
 - [Diagram lingkaran](https://urusanku.id/alatku/diagram-lingkaran.html): Persen dan derajatnya dihitung otomatis.
 - [Diagram batang](https://urusanku.id/alatku/diagram-batang.html): Tegak, mendatar, atau bertumpuk.
@@ -710,6 +717,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Doa & Ibadah**
 
 - [Doa Harian](https://urusanku.id/alatku/doa-harian.html): 70 doa: Arab, latin, arti, dan sumbernya.
+- [Niat Puasa Ramadan](https://urusanku.id/alatku/niat-puasa-ramadhan.html): Niat harian, niat sebulan, qadha, dan doa buka puasa.
+- [Niat Sholat Tarawih dan Witir](https://urusanku.id/alatku/niat-sholat-tarawih.html): Untuk imam, makmum, dan sendirian.
+- [Niat Zakat Fitrah](https://urusanku.id/alatku/niat-zakat-fitrah.html): Untuk diri, istri, anak, keluarga, dan yang diwakilkan.
+- [Takbiran dan Sholat Id](https://urusanku.id/alatku/takbiran-idul-fitri.html): Lafal takbir pendek dan panjang, niat, dan tata caranya.
+- [Niat Puasa Sunah](https://urusanku.id/alatku/niat-puasa-sunah.html): Senin Kamis, Rajab, Syakban, Syawal, Arafah, dan lainnya.
 - [Huruf Hijaiyah](https://urusanku.id/alatku/huruf-hijaiyah.html): 28 huruf dengan bentuk sambung, harakat, kuis, dan poster A4.
 - [Tulisan Arab](https://urusanku.id/alatku/tulisan-arab.html): 72 ucapan Islami, tinggal salin.
 - [Tulisan Arab bismillah](https://urusanku.id/alatku/tulisan-arab-bismillah.html): Basmalah berharakat, satu huruf ﷽, dan PNG.

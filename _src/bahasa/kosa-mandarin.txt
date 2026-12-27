@@ -1,0 +1,28 @@
+# angka|Angka
+零|líng|nol;一|yī|satu;二|èr|dua;三|sān|tiga;四|sì|empat;五|wǔ|lima;六|liù|enam;七|qī|tujuh;八|bā|delapan;九|jiǔ|sembilan;十|shí|sepuluh;十一|shíyī|sebelas;二十|èrshí|dua puluh;一百|yìbǎi|seratus;一千|yìqiān|seribu;一万|yíwàn|sepuluh ribu
+# waktu|Hari dan waktu
+星期一|xīngqīyī|Senin;星期二|xīngqī'èr|Selasa;星期三|xīngqīsān|Rabu;星期四|xīngqīsì|Kamis;星期五|xīngqīwǔ|Jumat;星期六|xīngqīliù|Sabtu;星期天|xīngqītiān|Minggu;今天|jīntiān|hari ini;昨天|zuótiān|kemarin;明天|míngtiān|besok;现在|xiànzài|sekarang;早上|zǎoshang|pagi;中午|zhōngwǔ|siang;下午|xiàwǔ|sore;晚上|wǎnshang|malam;小时|xiǎoshí|jam;分钟|fēnzhōng|menit;星期|xīngqī|minggu (pekan);月|yuè|bulan;年|nián|tahun
+# warna|Warna
+红色|hóngsè|merah;黄色|huángsè|kuning;蓝色|lánsè|biru;绿色|lǜsè|hijau;白色|báisè|putih;黑色|hēisè|hitam;棕色|zōngsè|cokelat;灰色|huīsè|abu-abu;紫色|zǐsè|ungu;粉红色|fěnhóngsè|merah muda;橙色|chéngsè|oranye;金色|jīnsè|emas
+# keluarga|Keluarga
+家人|jiārén|keluarga;爸爸|bàba|ayah;妈妈|māma|ibu;哥哥|gēge|kakak laki-laki;姐姐|jiějie|kakak perempuan;弟弟|dìdi|adik laki-laki;妹妹|mèimei|adik perempuan;爷爷|yéye|kakek dari ayah;奶奶|nǎinai|nenek dari ayah;外公|wàigōng|kakek dari ibu;外婆|wàipó|nenek dari ibu;叔叔|shūshu|paman;阿姨|āyí|bibi;丈夫|zhàngfu|suami;妻子|qīzi|istri;儿子|érzi|anak laki-laki;女儿|nǚ'ér|anak perempuan;朋友|péngyou|teman
+# tubuh|Anggota tubuh
+头|tóu|kepala;头发|tóufa|rambut;脸|liǎn|wajah;眼睛|yǎnjing|mata;耳朵|ěrduo|telinga;鼻子|bízi|hidung;嘴|zuǐ|mulut;牙齿|yáchǐ|gigi;舌头|shétou|lidah;脖子|bózi|leher;手|shǒu|tangan;手指|shǒuzhǐ|jari tangan;肚子|dùzi|perut;背|bèi|punggung;腿|tuǐ|kaki;脚|jiǎo|telapak kaki;心|xīn|hati, jantung;身体|shēntǐ|tubuh
+# rumah|Di rumah
+家|jiā|rumah;房间|fángjiān|kamar;门|mén|pintu;窗户|chuānghu|jendela;厨房|chúfáng|dapur;洗手间|xǐshǒujiān|toilet;椅子|yǐzi|kursi;桌子|zhuōzi|meja;床|chuáng|tempat tidur;灯|dēng|lampu;钥匙|yàoshi|kunci;镜子|jìngzi|cermin;杯子|bēizi|gelas;盘子|pánzi|piring;勺子|sháozi|sendok;筷子|kuàizi|sumpit;电视|diànshì|televisi;冰箱|bīngxiāng|kulkas;手机|shǒujī|ponsel;雨伞|yǔsǎn|payung
+# sekolah|Di sekolah
+学校|xuéxiào|sekolah;老师|lǎoshī|guru;学生|xuésheng|siswa;教室|jiàoshì|ruang kelas;黑板|hēibǎn|papan tulis;书|shū|buku;本子|běnzi|buku tulis;铅笔|qiānbǐ|pensil;笔|bǐ|pena;橡皮|xiàngpí|penghapus;书包|shūbāo|tas sekolah;纸|zhǐ|kertas;词典|cídiǎn|kamus;作业|zuòyè|pekerjaan rumah;考试|kǎoshì|ujian;问题|wèntí|pertanyaan;图书馆|túshūguǎn|perpustakaan
+# makanan|Makanan dan minuman
+米饭|mǐfàn|nasi;面包|miànbāo|roti;面条|miàntiáo|mi;肉|ròu|daging;鸡肉|jīròu|daging ayam;鱼|yú|ikan;鸡蛋|jīdàn|telur;豆腐|dòufu|tahu;蔬菜|shūcài|sayur;汤|tāng|sup;水|shuǐ|air;茶|chá|teh;咖啡|kāfēi|kopi;牛奶|niúnǎi|susu;果汁|guǒzhī|jus;糖|táng|gula, permen;盐|yán|garam;水果|shuǐguǒ|buah;苹果|píngguǒ|apel;香蕉|xiāngjiāo|pisang;橙子|chéngzi|jeruk;葡萄|pútao|anggur;西瓜|xīguā|semangka;草莓|cǎoméi|stroberi
+# hewan|Hewan
+猫|māo|kucing;狗|gǒu|anjing;鸟|niǎo|burung;鸡|jī|ayam;鸭子|yāzi|bebek;牛|niú|sapi;羊|yáng|kambing;马|mǎ|kuda;兔子|tùzi|kelinci;猴子|hóuzi|monyet;大象|dàxiàng|gajah;狮子|shīzi|singa;老虎|lǎohǔ|harimau;熊猫|xióngmāo|panda;老鼠|lǎoshǔ|tikus;蛇|shé|ular;龙|lóng|naga;青蛙|qīngwā|katak;蝴蝶|húdié|kupu-kupu;蚂蚁|mǎyǐ|semut
+# pekerjaan|Pekerjaan
+医生|yīshēng|dokter;护士|hùshi|perawat;警察|jǐngchá|polisi;司机|sījī|sopir;厨师|chúshī|juru masak;农民|nóngmín|petani;商人|shāngrén|pedagang;经理|jīnglǐ|manajer;服务员|fúwùyuán|pelayan;工程师|gōngchéngshī|insinyur;律师|lǜshī|pengacara;记者|jìzhě|wartawan;歌手|gēshǒu|penyanyi
+# tempat|Tempat
+医院|yīyuàn|rumah sakit;商店|shāngdiàn|toko;超市|chāoshì|supermarket;市场|shìchǎng|pasar;饭馆|fànguǎn|rumah makan;银行|yínháng|bank;火车站|huǒchēzhàn|stasiun kereta;机场|jīchǎng|bandara;酒店|jiǔdiàn|hotel;公园|gōngyuán|taman;公司|gōngsī|perusahaan;海|hǎi|laut;山|shān|gunung;河|hé|sungai;路|lù|jalan;城市|chéngshì|kota;国家|guójiā|negara;印度尼西亚|Yìndùníxīyà|Indonesia;中国|Zhōngguó|Tiongkok
+# kerja|Kata kerja
+吃|chī|makan;喝|hē|minum;睡觉|shuìjiào|tidur;起床|qǐchuáng|bangun;去|qù|pergi;来|lái|datang;回家|huíjiā|pulang ke rumah;看|kàn|melihat;听|tīng|mendengar;说|shuō|berbicara;读|dú|membaca;写|xiě|menulis;买|mǎi|membeli;卖|mài|menjual;工作|gōngzuò|bekerja;学习|xuéxí|belajar;玩|wán|bermain;等|děng|menunggu;坐|zuò|duduk;站|zhàn|berdiri;走|zǒu|berjalan;跑|pǎo|berlari;开|kāi|membuka;关|guān|menutup;洗|xǐ|mencuci;给|gěi|memberi;喜欢|xǐhuan|menyukai
+# sifat|Kata sifat
+大|dà|besar;小|xiǎo|kecil;多|duō|banyak;少|shǎo|sedikit;高|gāo|tinggi;长|cháng|panjang;短|duǎn|pendek;新|xīn|baru;旧|jiù|lama;热|rè|panas;冷|lěng|dingin;好|hǎo|bagus;坏|huài|rusak, buruk;漂亮|piàoliang|cantik;贵|guì|mahal;便宜|piányi|murah;快|kuài|cepat;慢|màn|lambat;容易|róngyì|mudah;难|nán|sulit;高兴|gāoxìng|senang;累|lèi|lelah;饿|è|lapar;渴|kě|haus;好吃|hǎochī|enak
+# percakapan|Percakapan
+你好|nǐ hǎo|halo;您好|nín hǎo|halo (sopan);早上好|zǎoshang hǎo|selamat pagi;晚上好|wǎnshang hǎo|selamat malam;晚安|wǎn'ān|selamat tidur;你好吗？|nǐ hǎo ma?|apa kabar?;我很好|wǒ hěn hǎo|saya baik-baik saja;谢谢|xièxie|terima kasih;不客气|bú kèqi|sama-sama;对不起|duìbuqǐ|maaf;没关系|méi guānxi|tidak apa-apa;请|qǐng|silakan;再见|zàijiàn|sampai jumpa;明天见|míngtiān jiàn|sampai besok;你叫什么名字？|nǐ jiào shénme míngzi?|siapa namamu?;我是印度尼西亚人|wǒ shì Yìndùníxīyà rén|saya orang Indonesia;很高兴认识你|hěn gāoxìng rènshi nǐ|senang berkenalan denganmu;是|shì|ya, adalah;不是|bú shì|bukan;有|yǒu|ada;没有|méiyǒu|tidak ada;多少钱？|duōshao qián?|berapa harganya?;在哪里？|zài nǎlǐ?|di mana?;我不知道|wǒ bù zhīdào|saya tidak tahu;我听不懂|wǒ tīng bu dǒng|saya tidak mengerti;加油|jiāyóu|semangat;生日快乐|shēngrì kuàilè|selamat ulang tahun;新年快乐|xīnnián kuàilè|selamat tahun baru;恭喜发财|gōngxǐ fācái|semoga makmur
