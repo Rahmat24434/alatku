@@ -1,6 +1,6 @@
 # Alatku
 
-627 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+640 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -275,10 +275,14 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Teks & Tulisan**
 
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
+- [Kata-Kata Hari Ini](https://urusanku.id/alatku/kata-kata-hari-ini.html): 235 kalimat asli untuk status, caption, dan ucapan.
+- [Arti Bahasa Gaul](https://urusanku.id/alatku/arti-bahasa-gaul.html): 248 kata gaul dan singkatan, plus pengubah ke bahasa baku.
 - [Teks MC](https://urusanku.id/alatku/teks-mc.html): Naskah pembawa acara formal, pengajian, pernikahan, dan upacara.
 - [Teks Pidato](https://urusanku.id/alatku/teks-pidato.html): 25 topik pidato dan sambutan, bisa singkat atau lengkap.
 - [Susunan Acara](https://urusanku.id/alatku/susunan-acara.html): Rundown 21 jenis acara dengan jam otomatis, plus naskah MC.
 - [Kamus Jawa Krama](https://urusanku.id/alatku/kamus-krama.html): 370 kata: ngoko, krama, krama inggil, plus pengubah kalimat.
+- [Kamus Sunda Halus](https://urusanku.id/alatku/kamus-sunda.html): 293 kata loma dan lemes, plus pengubah kalimat.
+- [Kamus Bahasa Banjar](https://urusanku.id/alatku/kamus-banjar.html): 373 kata sehari-hari, plus pengubah kalimat dan latihan.
 - [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
 - [Kumpulan Prompt ChatGPT](https://urusanku.id/alatku/prompt-chatgpt.html): 34 prompt siap isi untuk guru, skripsi, jualan, dan kerja.
 - [Kumpulan & Pembuat Pantun](https://urusanku.id/alatku/kumpulan-pantun.html): Lucu, nasihat, gombal, pembuka acara, dan buatan sendiri.
@@ -466,10 +470,19 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
 - [Latihan UTBK SNBT](https://urusanku.id/alatku/latihan-snbt.html): 7 subtes sesuai susunan 2027, dengan pembahasan dan simulasi waktu asli.
+- [Latihan TOEFL](https://urusanku.id/alatku/latihan-toefl.html): 91 soal Structure dan Reading dengan pembahasan.
+- [Latihan 16 Tenses](https://urusanku.id/alatku/latihan-tenses.html): Rumus, pembuat kalimat, dan soal tanpa habis.
+- [Kosakata Bahasa Inggris](https://urusanku.id/alatku/kosakata-bahasa-inggris.html): 859 kata dalam 26 tema, lengkap dengan suara dan kuis.
+- [Program Semester dan Pekan Efektif](https://urusanku.id/alatku/program-semester.html): Hitung pekan efektif, bagi JP materi, unduh Word dan Excel.
+- [Jurnal Mengajar Harian](https://urusanku.id/alatku/jurnal-mengajar.html): Catat materi dan kehadiran tiap pertemuan, unduh per bulan.
+- [Modul Ajar & RPP Mendalam](https://urusanku.id/alatku/modul-ajar.html): RPP atau modul ajar pembelajaran mendalam, langsung jadi file Word.
 - [Koreksi LJK Online](https://urusanku.id/alatku/koreksi-ljk.html): Pindai lembar jawaban dengan kamera HP, nilai langsung keluar.
 - [Buat LJK](https://urusanku.id/alatku/buat-ljk.html): Lembar jawaban 5 sampai 100 soal, siap cetak dan bisa dipindai.
 - [Buat & Acak Soal Ujian](https://urusanku.id/alatku/buat-soal.html): Acak soal Word menjadi paket A sampai E, lengkap dengan kuncinya.
-- [Modul Ajar & RPP Mendalam](https://urusanku.id/alatku/modul-ajar.html): RPP atau modul ajar pembelajaran mendalam, langsung jadi file Word.
+- [Hitung Bersusun dan Porogapit](https://urusanku.id/alatku/hitung-bersusun.html): Tambah, kurang, kali, bagi, lengkap dengan langkahnya.
+- [Belajar Membaca Jam](https://urusanku.id/alatku/belajar-membaca-jam.html): Putar jarumnya, baca waktunya, lalu coba kuisnya.
+- [Tabel Kebenaran](https://urusanku.id/alatku/tabel-kebenaran.html): Tulis kalimat logikanya, tabelnya langsung jadi.
+- [Belajar Hangul (Huruf Korea)](https://urusanku.id/alatku/belajar-hangul.html): Huruf, cara baca, penyusun suku kata, dan kuis.
 - [Catatan Wali Kelas](https://urusanku.id/alatku/catatan-wali-kelas.html): Catatan rapor untuk satu kelas sekaligus, bisa ke Excel.
 - [Jurnal 7 Kebiasaan Anak Hebat](https://urusanku.id/alatku/jurnal-7-kebiasaan.html): Cetak jurnal bulanan, mingguan, harian, atau isi langsung di HP.
 - [Persamaan & Lawan Kata](https://urusanku.id/alatku/sinonim-antonim.html): 378 kata dengan sinonim dan antonimnya, plus latihan soal.
