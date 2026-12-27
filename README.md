@@ -1,6 +1,6 @@
 # Alatku
 
-825 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+856 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -389,6 +389,25 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
 - [Mana Lebih Murah](https://urusanku.id/alatku/bandingkan-harga.html): Bandingkan harga barang yang isinya berbeda, termasuk promonya.
+- [Hitung Kebutuhan Plafon](https://urusanku.id/alatku/kebutuhan-plafon.html): Gypsum, GRC, atau PVC, lengkap dengan hollownya.
+- [Hitung Kebutuhan Paving Block](https://urusanku.id/alatku/kebutuhan-paving.html): Jumlah paving, abu batu, dan kanstin.
+- [Hitung Plester dan Acian](https://urusanku.id/alatku/kebutuhan-plester.html): Semen dan pasir untuk dinding, atau mortar instan.
+- [Hitung Pondasi Batu Kali](https://urusanku.id/alatku/kebutuhan-pondasi.html): Volume, batu, semen, dan pasir untuk pondasi rumah.
+- [Hitung Tanah Urug](https://urusanku.id/alatku/urugan-tanah.html): Berapa kubik dan berapa truk.
+- [Hitung Kebutuhan Lampu Ruangan](https://urusanku.id/alatku/kebutuhan-lampu.html): Berapa lampu dan berapa watt supaya cukup terang.
+- [Hitung Potongan Besi dan Kayu](https://urusanku.id/alatku/potong-besi-kayu.html): Pola potong paling hemat dari batang 6 meter.
+- [Pola Potong Triplek](https://urusanku.id/alatku/potong-triplek.html): Susun potongan di lembaran supaya sedikit sisa.
+- [Hitung Potong Kertas Plano](https://urusanku.id/alatku/potong-kertas.html): Satu plano jadi berapa lembar, dengan polanya.
+- [Volume Tandon dan Tangki](https://urusanku.id/alatku/volume-tandon.html): Isi tandon, sumur, bak, dan tangki tidur dalam liter.
+- [Hitung Kapasitas Genset](https://urusanku.id/alatku/kapasitas-genset.html): Berapa kVA untuk alat di rumah atau acara.
+- [Ukuran TV dan Jarak Nonton](https://urusanku.id/alatku/ukuran-tv.html): TV 32 sampai 85 inci berapa cm, dan duduk sejauh apa.
+- [Hitung Berat Volumetrik Paket](https://urusanku.id/alatku/berat-volumetrik.html): Cek apakah paketmu ditagih menurut ukurannya.
+- [Kalkulator Komisi Penjualan](https://urusanku.id/alatku/kalkulator-komisi.html): Persen tetap, bertingkat, atau per barang.
+- [Tebal Punggung Buku](https://urusanku.id/alatku/tebal-punggung-buku.html): Ukuran punggung dan kanvas sampul siap desain.
+- [Hitung Kapasitas Hardisk CCTV](https://urusanku.id/alatku/penyimpanan-cctv.html): Rekaman tahan berapa hari, hardisk berapa TB.
+- [Kalkulator Waktu Unduh](https://urusanku.id/alatku/waktu-unduh.html): Berkas sebesar ini selesai berapa lama.
+- [Hitung Kebutuhan Kuota Internet](https://urusanku.id/alatku/kuota-internet.html): Berapa GB sebulan untuk kebiasaanmu.
+- [Hitung Pakan dan Untung Budidaya Ikan](https://urusanku.id/alatku/pakan-ikan.html): Kebutuhan pakan, panen, dan modal untuk lele, nila, dan gurame.
 - [Analisa Usaha Tani](https://urusanku.id/alatku/analisa-usaha-tani.html): Biaya, laba, R/C, dan titik impas panen.
 - [Olah data skripsi](https://urusanku.id/alatku/olah-data-skripsi.html): Uji statistik seperti SPSS, lengkap dengan kalimat Bab 4.
 - [Kalkulator Fisika](https://urusanku.id/alatku/kalkulator-fisika.html): 84 rumus fisika SMP dan SMA, lengkap dengan langkahnya.
@@ -558,6 +577,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Sekolah & Guru**
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Soal Cerdas Cermat](https://urusanku.id/alatku/soal-cerdas-cermat.html): Tampil di layar dengan papan nilai regu, atau unduh Word.
 - [Tulisan Tegak Bersambung](https://urusanku.id/alatku/tulisan-tegak-bersambung.html): Lembar latihan menulis halus untuk SD, siap cetak.
 - [Label Nama Anak](https://urusanku.id/alatku/label-nama-anak.html): Stiker nama bergambar untuk buku, kotak makan, dan botol.
 - [Rumus Matematika Lengkap](https://urusanku.id/alatku/rumus-matematika.html): 142 rumus SD, SMP, dan SMA dengan arti simbolnya.
@@ -681,6 +701,16 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
+- [Kuis Pengetahuan Umum](https://urusanku.id/alatku/kuis-pengetahuan-umum.html): 280 soal dalam 12 topik, lengkap dengan penjelasannya.
+- [Parkir Mobil](https://urusanku.id/alatku/parkir-mobil.html): 240 teka-teki mengeluarkan mobil merah dari parkiran.
+- [Sambung Warna](https://urusanku.id/alatku/sambung-warna.html): Tarik garis antar bulatan sewarna sampai papan penuh.
+- [Nonogram](https://urusanku.id/alatku/nonogram.html): Teka-teki angka yang membentuk gambar.
+- [Lima Sejajar](https://urusanku.id/alatku/lima-sejajar.html): Gomoku lawan komputer atau berdua.
+- [Halma](https://urusanku.id/alatku/halma.html): Papan bintang, pindahkan semua biji ke seberang.
+- [Dam-Daman](https://urusanku.id/alatku/dam-daman.html): Permainan rakyat dengan 16 biji, wajib makan.
+- [Game SOS](https://urusanku.id/alatku/game-sos.html): Permainan kertas: buat kata SOS sebanyak-banyaknya.
+- [Puzzle Angka](https://urusanku.id/alatku/puzzle-angka.html): Geser angka sampai urut 1 sampai 15.
+- [Menara Hanoi](https://urusanku.id/alatku/menara-hanoi.html): Pindahkan cakram, belajar algoritma rekursif.
 - [Balap Mobil](https://urusanku.id/alatku/game-mobil-balap.html): Lawan tujuh mobil di pantai, sawah, gunung, dan kota malam.
 - [Billiard 8 Bola](https://urusanku.id/alatku/billiard.html): Lawan komputer, berdua, atau latihan sendiri.
 - [Game 2 Pemain](https://urusanku.id/alatku/game-2-pemain.html): Duel berdua di satu layar, plus 14 game berdua lainnya.
@@ -778,6 +808,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Doa & Ibadah**
 
 - [Doa Harian](https://urusanku.id/alatku/doa-harian.html): 70 doa: Arab, latin, arti, dan sumbernya.
+- [Soal Cerdas Cermat Agama Islam](https://urusanku.id/alatku/soal-cerdas-cermat-islam.html): Untuk TPA, pesantren kilat, dan lomba Ramadan.
 - [Kas Masjid](https://urusanku.id/alatku/kas-masjid.html): Laporan pekan, pengumuman Jumat, dan layar.
 - [Niat Puasa Ramadan](https://urusanku.id/alatku/niat-puasa-ramadhan.html): Niat harian, niat sebulan, qadha, dan doa buka puasa.
 - [Niat Sholat Tarawih dan Witir](https://urusanku.id/alatku/niat-sholat-tarawih.html): Untuk imam, makmum, dan sendirian.
