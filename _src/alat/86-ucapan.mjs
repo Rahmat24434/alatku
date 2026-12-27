@@ -56,10 +56,10 @@ ${F('Pesan', `<textarea id="${K}--pesan" rows="6" maxlength="1500" placeholder="
     terkait: ['hitung-mundur-tahun-baru', 'ucapan-ulang-tahun', 'ucapan-tahun-baru', 'video-ucapan', 'kartu-ucapan', 'buat-undangan'],
   },
   halaman({
-    id: 'ucapan-tahun-baru', ikon: 'party-popper', name: `Ucapan Tahun Baru ${T.t}`, short: 'Siap salin untuk keluarga, teman, pacar, dan pelanggan.', grup: UCAPAN.tahunbaru, atur: { tema: 'tahunbaru' }, kata: 'ucapan selamat tahun baru 2027 bahasa inggris singkat islami lucu untuk pacar keluarga atasan pelanggan toko kata kata tahun baru gambar kartu happy new year',
-    title: `Ucapan Tahun Baru ${T.t}: Singkat, Islami, Lucu, Inggris`, desc: `Kumpulan ucapan selamat tahun baru ${T.t} yang siap disalin: singkat, untuk keluarga, pacar, atasan, pelanggan, islami, lucu, dan bahasa Inggris. Bisa jadi gambar.`,
+    id: 'ucapan-tahun-baru', ikon: 'party-popper', name: `Ucapan Tahun Baru ${T.t}`, short: 'Siap salin untuk keluarga, teman, pacar, dan pelanggan.', grup: UCAPAN.tahunbaru, atur: { tema: 'tahunbaru' }, kata: 'ucapan selamat tahun baru 2027 bahasa inggris singkat islami lucu untuk pacar keluarga atasan pelanggan toko kata kata tahun baru gambar kartu happy new year kata kata akhir tahun 2026 penutup tahun refleksi akhir tahun',
+    title: `Ucapan Tahun Baru ${T.t}: Singkat, Islami, Lucu, Inggris`, desc: `Kumpulan ucapan selamat tahun baru ${T.t} yang siap disalin: singkat, untuk keluarga, pacar, atasan, pelanggan, islami, lucu, Inggris, dan kata-kata akhir tahun.`,
     faq: [['Kapan waktu yang tepat mengirimnya?', 'Malam 31 Desember atau pagi 1 Januari. Untuk atasan dan pelanggan, pagi hari lebih sopan.'], ['Bisa dijadikan gambar untuk status?', 'Bisa. Klik <strong>Jadikan gambar</strong> di bawah ucapannya, lalu pilih ukuran status.'], PRIV],
-    terkait: ['hitung-mundur-tahun-baru', K, 'video-tahun-baru', 'resolusi-tahun-baru', 'kartu-ucapan', 'hitung-mundur'],
+    terkait: ['twibbon-tahun-baru', 'hitung-mundur-tahun-baru', K, 'video-tahun-baru', 'resolusi-tahun-baru', 'kalender-foto'],
   }),
   halaman({
     id: 'ucapan-ulang-tahun', ikon: 'cake', name: 'Ucapan Ulang Tahun', short: 'Untuk teman, pacar, orang tua, anak, dan atasan.', grup: UCAPAN.ulangtahun, atur: { tema: 'ulangtahun' }, kata: 'ucapan selamat ulang tahun untuk teman pacar islami barakallah fii umrik ibu ayah anak suami istri atasan bahasa inggris lucu singkat happy birthday',

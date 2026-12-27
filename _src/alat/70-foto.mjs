@@ -193,20 +193,6 @@ ${LARI('Simpan sketsa')}${P}`,
     terkait: ['crop-foto', 'foto-tanpa-crop', 'hapus-background', 'twibbon'],
   },
   {
-    id: 'twibbon', cat: 'img', ikon: 'frame', name: 'Buat & Pasang Twibbon', short: 'Pasang fotomu di bingkai acara, tanpa aplikasi.', kata: 'twibbon twibbonize bingkai foto frame kampanye hut ri ramadan idulfitri ospek mpls gratis',
-    title: 'Twibbon Online: Pasang Bingkai Foto Tanpa Aplikasi', desc: 'Pasang twibbon PNG ke fotomu, atau buat bingkai sendiri dengan tulisan dan warna pilihan. Geser, perbesar, lalu unduh. Tanpa watermark.',
-    js: ['lapis.js', 'foto.js', 't-fototeks.js'],
-    panel: `<div><span class="label">1. Pilih bingkai</span><div class="bingkai-pilih" data-bingkai></div><div class="tbtns">${TAMBAH_BERKAS('twibbon', 'bingkai', 'Pakai file twibbon sendiri (PNG)', I.gambar, 'data-berkas')}</div></div>
-<div class="opts" data-atur-bingkai>${fIsi('twibbon', 'ta', 'Tulisan atas', '', { maks: 40 })}${fIsi('twibbon', 'tb', 'Tulisan bawah', '', { maks: 40 })}${fWarna('w1', 'Warna bingkai', { pilihan: ['#c0392b', '#0f766e', '#1d4ed8', '#166534', '#7c2d12', '#be185d', '#111827', '#7c3aed'] })}${fWarna('w2', 'Warna hiasan', { pilihan: ['#ffffff', '#fbbf24', '#fde047', '#fcd34d', '#fff1f2', '#111827'] })}</div>
-${DROP('twibbon', { judul: '2. Pilih fotomu' })}
-${STAGE('Foto dan bingkai. Seret foto untuk menggeser.')}
-<div class="opts">${fGeser('twibbon', 'zoom', 'Perbesar foto', 40, 300, 100)}${fGeser('twibbon', 'miring', 'Putar foto', -180, 180, 0)}</div>
-${LARI('Simpan hasil')}${P}`,
-    how: ['Pilih bingkai bawaan lalu ganti tulisannya, atau pakai file twibbon PNG dari panitia.', 'Pilih fotomu, lalu geser dan perbesar sampai pas.', 'Klik <strong>Simpan hasil</strong>.'],
-    faq: [['Panitia hanya memberi tautan twibbon, bagaimana?', 'Minta file PNG bingkainya ke panitia, atau buka tautan mereka. Alat ini memakai file bingkai yang bagian tengahnya transparan.'], ['Bagaimana membuat twibbon untuk acara sendiri?', 'Pilih bingkai bawaan, tulis nama acara, dan pilih warnanya. Teman-temanmu tinggal memakai tulisan yang sama.'], PRIV],
-    terkait: ['foto-tanpa-crop', 'crop-foto-bulat', 'teks-di-foto', 'hapus-background'],
-  },
-  {
     id: 'buat-meme', cat: 'img', ikon: 'laugh', name: 'Buat Meme', short: 'Teks atas bawah gaya meme di gambar apa pun.', kata: 'meme generator indonesia bikin meme lucu teks putih', tool: 'teks-di-foto', atur: { meme: true },
     title: 'Buat Meme Online: Teks Atas Bawah, Tanpa Watermark', desc: 'Buat meme dari gambar apa pun dengan teks putih bergaris hitam. Ukuran, posisi, dan warna bisa diatur. Tanpa watermark dan tanpa daftar.',
     js: ['lapis.js', 'foto.js', 't-fototeks.js'],

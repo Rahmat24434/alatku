@@ -80,6 +80,18 @@ export const UCAPAN = {
       'Dear valued customer, thank you for your trust this year. We look forward to serving you in {t}. Happy New Year!',
       'Cheers to a fresh start. Happy New Year {t}[, {n}]!',
     ]],
+    ['Kata-kata akhir tahun', [
+      'Terima kasih, tahun ini. Tidak semuanya manis, tetapi semuanya mengajari sesuatu.',
+      'Hari-hari terakhir tahun ini kupakai untuk memaafkan, termasuk memaafkan diri sendiri.',
+      'Yang belum selesai tahun ini bukan kegagalan. Itu hanya bagian yang pindah ke {t}.',
+      'Tutup tahun ini dengan syukur, buka {t} dengan niat baik.',
+      'Kalau kamu masih di sini sampai penghujung tahun, itu sudah pencapaian. Istirahatlah sebentar.',
+      'Dua belas bulan berlalu, dan aku belajar bahwa pelan tidak sama dengan berhenti.',
+      'Untuk semua yang pernah kusakiti tahun ini, aku minta maaf. Untuk semua yang pernah menolongku, terima kasih banyak.',
+      'Tahun ini mengambil beberapa hal dariku, lalu menggantinya dengan pelajaran yang tidak bisa dibeli.',
+      'Kalender lama boleh diturunkan, kenangan baiknya tetap digantung.',
+      'Akhir tahun bukan garis finis. Ini tempat menarik napas sebelum berjalan lagi di {t}.',
+    ]],
   ],
   ulangtahun: [
     ['Singkat', [

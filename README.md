@@ -1,6 +1,6 @@
 # Alatku
 
-800 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+813 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -151,7 +151,15 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [SVG ke PNG](https://urusanku.id/alatku/svg-ke-png.html): Ubah gambar vektor jadi PNG ukuran berapa pun.
 - [SVG ke PDF, EPS, DXF](https://urusanku.id/alatku/svg-ke-pdf.html): Berkas vektor untuk percetakan, bordir, dan mesin laser.
 - [Foto Kotak Tanpa Crop](https://urusanku.id/alatku/foto-tanpa-crop.html): Pas untuk foto profil WA, feed, dan story tanpa terpotong.
-- [Buat & Pasang Twibbon](https://urusanku.id/alatku/twibbon.html): Pasang fotomu di bingkai acara, tanpa aplikasi.
+- [Buat & Pasang Twibbon](https://urusanku.id/alatku/twibbon.html): Pasang fotomu di 38 bingkai acara, atau bagikan bingkai buatanmu.
+- [Twibbon Tahun Baru 2027](https://urusanku.id/alatku/twibbon-tahun-baru.html): Kembang api, balon, angka raksasa, dan ucapan instansi.
+- [Twibbon Isra Mikraj](https://urusanku.id/alatku/twibbon-isra-miraj.html): Bingkai gapura masjid dan bulan sabit, 27 Rajab 1448 H.
+- [Twibbon Imlek 2027](https://urusanku.id/alatku/twibbon-imlek.html): Lampion, bunga, dan awan emas untuk Imlek 2578.
+- [Twibbon Ramadan 2027](https://urusanku.id/alatku/twibbon-ramadan.html): Lentera, bulan sabit, dan gapura untuk Ramadan 1448 H.
+- [Twibbon Idulfitri 2027](https://urusanku.id/alatku/twibbon-idul-fitri.html): Ketupat, malam takbiran, dan kartu keluarga 1448 H.
+- [Twibbon Ulang Tahun](https://urusanku.id/alatku/twibbon-ulang-tahun.html): Balon, lampu pesta, nama, dan umur di foto.
+- [Twibbon Wisuda](https://urusanku.id/alatku/twibbon-wisuda.html): Toga, pita nama, dan gelar untuk foto kelulusan.
+- [Twibbon Acara dan MPLS](https://urusanku.id/alatku/twibbon-acara.html): Buat bingkai kegiatan, lalu bagikan tautannya ke peserta.
 - [Sensor Foto & Blur Wajah](https://urusanku.id/alatku/sensor-foto.html): Tutup wajah, plat nomor, atau nomor di tangkapan layar.
 - [Watermark Foto & KTP](https://urusanku.id/alatku/watermark-foto.html): Beri tanda di foto, dokumen, atau KTP sebelum dikirim.
 - [Pembuat Barcode](https://urusanku.id/alatku/buat-barcode.html): EAN-13, Code 128, dan label A4 siap cetak.
@@ -221,6 +229,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Mockup Kaus, Mug, dan HP](https://urusanku.id/alatku/mockup-desain.html): Tempel desainmu ke kaus, mug, tas, HP, poster, dan baliho.
 - [Template Dokumen](https://urusanku.id/alatku/template-dokumen.html): Proposal, laporan, invoice, penawaran, notulen, SOP, brosur, dan CV.
 - [Planner dan Kalender 2027](https://urusanku.id/alatku/buat-planner.html): Kalender 2027, planner mingguan, jadwal pelajaran, dan jurnal Ramadan.
+- [Kalender Foto 2027](https://urusanku.id/alatku/kalender-foto.html): Kalender dinding dari foto sendiri, lengkap dengan Hijriah dan pasaran.
+- [Kalender Toko 1 Lembar](https://urusanku.id/alatku/kalender-toko.html): Setahun dalam satu lembar, dengan logo, alamat, dan nomor WhatsApp.
+- [Kalender Meja 2027](https://urusanku.id/alatku/kalender-meja.html): Foto di kiri, tanggal di kanan, ukuran A5 mendatar.
+- [Kalender Saku 2027](https://urusanku.id/alatku/kalender-saku.html): Seukuran kartu nama, sepuluh kartu dalam satu A4.
+- [Wallpaper Kalender 2027](https://urusanku.id/alatku/wallpaper-kalender.html): Latar layar HP dengan kalender bulan berjalan.
 - [Thumbnail YouTube](https://urusanku.id/alatku/thumbnail-youtube.html): Template sampul video yang tulisannya terbaca di HP.
 - [Buat Quotes Gambar](https://urusanku.id/alatku/buat-quotes.html): Kata-kata bijak jadi gambar yang siap diposting.
 - [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
