@@ -1,0 +1,401 @@
+# Kosakata tujuh bahasa daerah. Kolom: Indonesia | Minang | Batak Toba | Bali (biasa~halus) | Madura (biasa~halus) | Aceh | Bugis | Dayak Ngaju
+# Garis miring = pilihan lain. Tanda minus = tidak dicantumkan untuk bahasa itu.
+# Disusun dan dicocokkan dengan leksikon serta kalimat paralel NusaX (IndoNLP), CC BY-SA 4.0. Berkas ini dibagikan dengan lisensi yang sama.
+## Kata ganti dan orang
+saya/aku | ambo/awak/den | ahu/au | tiang/icang~titiang | engko'/sengko'~abdhina/kaula | lon/kee | iya' | aku
+kamu/anda | awak/sanak/ang/kau | ho/hamu | cai/nyai~ragane | ba'na~sampeyan/panjennengan | droeneuh/gata/kah | iko/idi' | ikau
+dia/beliau | inyo/baliau | ibana | ia~ida/dane | aba'na | jih/gobnyan | alena | iye
+kami | kami | hami | iraga | engko' kabbhi~abdhina sadaja | kamoe | idi'/ikkeng | ikei
+kita | awak/kito | hita | iraga | engko' kabbhi~abdhina sadaja | tanyoe/geutanyoe | idi' | itah
+mereka | urang tu | nasida/halaki | - | - | awaknyan | alena maneng | ewen
+kalian | - | hamu | - | - | - | iko maneng | ketun
+sendiri/sendirian | surang | sandiri | padidi~praragan | dhibi' | keudroe | cadiddi/ale-ale | kabuat
+orang | urang | jolma/halak | anak/jlema~jadma | oreng | ureueng | tau | uluh
+laki-laki/pria | laki-laki | baoa | muani~lanang | lake' | agam | oroane/worowane | hatue
+perempuan/wanita | padusi | borua/boru | luh~istri | bine' | inong | makkunrai | bawi
+anak kecil | anak ketek/paja ketek | dakdanak | anak cenik~anak alit | na'-kana' | aneuk miet | ana'-ana' | anak kurik
+teman/kawan | kawan/konco | dongan | timpal | kanca | rakan/ngon | sibawang | kawal
+nama | namo | goar | adan~wastan/parab | nyama~asma | nan | aseng | aran
+umur/usia | umua | umur | tuuh~yusa | omor | umu | umuru' | umur
+tamu | tamu | - | tamiu | tamoy | jamee | toana | tamu
+semua/seluruh | sado/sadonyo | sude/saluhutna | makejang~sami | kabbhi | mandum/bandum | maneng/sininna | uras
+## Keluarga
+ayah/bapak | apak/abak/ayah | amang/among | bapa~aji | eppa' | ayah/abu | ambo'/etta | bapa/apang
+ibu/mama | amak/mande/bundo | inang/inong | meme~biang | embu'/emma' | ma/mak | indo' | indu
+kakek | inyiak/atuak | ompung doli | pekak~kakiang | embah | abusyik/nektu | lato'/nene' | bue
+nenek | anduang/uwo | ompung boru | dadong~odah | nyae/embah | misyik/nek | nene' | tambi
+kakak laki-laki/kakak/abang | uda/ajo | angkang/abang | beli~raka | kaka' | bang/aduen | kaka/daeng | aka
+kakak perempuan | uni | - | embok | - | cutkak | - | -
+adik | adiak | anggi | adi~rai | ale' | adoe/adek | anri | andi
+anak | anak | anak/ianakhon | panak/pianak~oka | ana'~potra | aneuk | ana' | anak
+cucu | cucu | pahompu | cucu | kompoy | cuco | eppo | esu
+keponakan | kamanakan | bere | keponakan | ponakan | keumuen | anaure | aken
+suami | laki | sinonduk | kurenan/somah~rabi | lake | lakoe | lakkai | bana
+istri | bini/urang rumah | pardijabu | kurenan/somah~rabi | bine | binoe/peurumoh | bene | sawe
+mertua | mintuo | simatua | matua | mattowa | - | matua | -
+menantu | minantu | hela/parumaen | mantu | manto | meulintee | manettu | manantu
+paman | mamak/pak etek | tulang/bapauda | iwa | paman/anom | apa/pakcut | amure | mama
+bibi/tante | etek | namboru/inanguda | bibi | bibbi' | makcut | inure | mina
+saudara | dunsanak | tinodohon | nyama~semeton | taretan | syedara | silessureng | pahari
+keluarga | kaluarga | sisolhot | kulawarga | bhala/taretan | keuluarga/kawom | sumpulolo | kula
+## Bertanya dan menjawab
+apa | apo | aha | apa~napi | apa~ponapa | peue | aga | narai
+siapa | sia | ise | nyen~sira/sapasira | sapa~pasera | soe | iga/niga | eweh
+di mana | dima | didia | dija~ring dija | e dimma~e ka'dimma | dipat | kegi | hong kueh
+ke mana | kama | tu dia | kija~ka dija | dha'emma | ho/u ho | lao kega | kan kueh
+dari mana | dari ma | sian dia | uli dija~saking dija | deri dimma | di pane | pole kega | bara kueh
+kapan | bilo/pabilo | andigan | pidan | bila | pajan | uppanna | hamparea
+kenapa/mengapa | dek apo/mangapo/baa | boasa | adi/kenapa~kenapi | arapa | pakon | magi | buhen
+bagaimana | baa | songon dia/boha | kenken/engken~sapunapi | baramma~kadhi ponapa | pakriban/kiban | pekkoga | kilen
+berapa | bara | sadia/piga | kuda/akuda~kudang | berempa~saponapa | padum/padup | siaga | pire
+yang mana | nan ma | na dia | ane cen~sane encen | se dimma | nyang toh | iya kega | je kueh
+ya/iya | iyo/yo | olo/ido | ae~inggih | iya~engghi | nyo/ya | iye'/iya | iyoh
+tidak/nggak | indak/ndak | ndang/daong | sing/tusing~nenten | ta'/enja'~bhunten | hana/han | de' | dia
+tidak ada | indak ado | ndang adong | sing ada~nenten wenten | tadha'~sobung | hana | de' gaga | jatun
+bukan | bukan | ndang | boya | benne~sanes | kon | tennia | beken
+belum | alun | dang dope | konden/tonden~durung | ghi' ta'~ghi' bhunten | goh lom/goh | de'pa | hindai
+sudah/telah | alah/lah | nunga | suba~sampun | la/ella~ampon | ka | purani | jadi
+jangan | jan/ijan | unang | eda~sampunang | ja' | bek | aja' | ela
+bisa/dapat | bisa/dapek | boi | bisa/nyidang~prasida | bisa | jeuet | wedding | tau
+boleh | buliah | boi | dadi~dados | olle | jeuet | wedding | tau
+harus | harus/musti | ingkon | musti | kodu | harus/wajeb | - | musti/harus
+mau/ingin | nio/nak | naeng | nyak/dot | terro/endha' | tem/keuneuk | melo' | handak
+tahu/mengetahui | tau | mamboto | nawang~uning | tao~oneng | teupeu | misseng | katawan
+suka | suko/katuju | lomo roha | demen~seneng | lebur/senneng | galak | poji | rajin/katuju
+perlu/butuh | paralu | porlu/ringkot | perlu | parlo | peureulee | parellu | perlu
+## Kata penghubung dan keterangan
+dan | jo | dohot/jala | lan~miwah | ban~sareng | ngon | sibawa/na | tuntang
+dengan/bersama | jo | dohot | ajak~sareng | bi'/ban~sareng | ngon | sibawa | dengan/hayak
+yang | nan | na | ane~sane | se | nyang | iya | je/ije
+untuk | untuak | tu/laho | anggon | ghabay/kaangguy | keu | - | akan
+dari | dari | sian | uli~saking | deri | dari | pole | bara
+ke | ka | tu | ka | ka/dha' | u | lao/ri | kan
+di | di | di | di~ring | e | di/bak | okko/ri | hong
+ini | iko/ko | on | ene/ne~niki/puniki | reya/riya~paneka | nyoe | iyae/iye | jetuh/tuh
+itu | itu/tu | i/an | ento/nto~nika/punika | rowa | nyan | iyaro/ero | jite/te
+di sini/sini | siko/di siko | dison | dini~driki | diya/e diya~e ka'dinto | hinoe/disinoe | okkoe | hetuh
+di situ/situ | sinan/di situ | disi | ditu~irika | dhissa' | hinan/disinan | okkoro | hete
+di sana/sana | sinan/di sinan | disan | ditu~drika | dhissa' | hideh/keudeh | okkoro | kanih
+karena/sebab | karano/dek | alana/ala ni | krana~santukan | polana/sabab | sabab/keureuna | nasaba' | awi
+tetapi/tapi | tapi | alai | nanging | tape | tapi | naekiya | tapi/baya
+kalau/jika | kalau/jikok/kok | molo | yen~yening | mon/mun | meunyo | narekko | amun
+seperti | mode/bantuak | songon | care~sekadi | akanta/padana | lagee | pada | kilau
+juga | juo/lo | pe | masih~taler | kiya | cit/pih | to | kea
+saja/cuma/hanya | se/sajo/hanyo | holan | dogen~wantah | bhai/pera' | mantong/cuma | bawang | ih/baya
+lagi/kembali | liak/baliak | muse | buin~malih | pole | lom | paimeng | tinai/hindai
+masih | masih | dope | enu~kantun | ghi' | mantong | mopa | magun/masih
+sangat/sekali/banget | bana | hian/mansai | sajan/gati~pisan | sarah/ongghu | that | ladde' | tutu
+lebih | labiah | lobi | lebih | lebbi | leubeh | lebbi | labih
+kurang | kurang | hurang | kuang~kirang | korang | kureueng | kurang | kurang
+atau | atau | manang | utawi | otaba | atawa | iyare'ga | atawa
+begini | mode ko | songon on | kene~sapuniki | - | meunoe | makkoe | kalotuh
+begitu | mode tu/baitu | songon i | keto~sapunika | - | meunan | makkoro | kalote
+semoga | samoga | anggiat | dumogi | mandhar | beu | tennapodo | mudahan
+setelah/sesudah | siap/sasudah | dung | disubane | marena/samarena | lheueh | purana | limbah
+sebelum | sabalun | andorang | sadurung | sabellun | sigohlom | - | sahindai
+sambil | sambia | huhut | sambilang | sambi | sira | - | -
+sedang | sadang | - | sedek/sedeng | ghi' | teungoh | mattengngang | metuh/lagi
+ketika/saat/waktu | katiko/wakatu | tingki | dugas | bakto | watee | wettu | katika
+terlalu | talampau/talalu | pola | bes | pate | leupah | - | lalau
+semakin/makin | makin/samakin | lam | sayan/ngancan | sajen/sajan | maken | pede' | sasar
+cukup | cukuik | - | cukup | cokop | cukop/sep | genne' | sukup
+hampir | ampia | hampir | das | para' | karap | - | -
+memang | emang | - | mula | jhet | memang | - | puna
+tetap | tatap | tong | tetep | pagghun | teutap | tette' | tatap
+ternyata | kironyo | hape | - | - | rupajih | pale' | -
+beberapa | babarapo | piga-piga | makudang-kudang | barampa | padum boh | - | pire-pire
+lain | lain | asing | lianan | laen | laen | laing | beken
+## Waktu
+sekarang | kini | nuaeng/saonari | jani~mangkin | satiya | jinoe | makkokkoe | wayah tuh
+nanti | beko | annon | nyanan | dagghi' | eunteuk | matu' | kareh
+tadi | cako | nangkin | tuni/ibusan | ghella' | bunoe | denre/nangnge | endau
+lama | lamo | leleng | makelo/sue | abit | trep | maitta | tahi
+sebentar | sabanta | satongkin | kejep/akejep | sakejjha' | siat | cinampe' | -
+besok | bisuak | marsogot | mani~benjang | lagghuna | singoh | baja | jewu
+kemarin | patang/kapatang | nantoari | ibi/dibi | bari' | baroe | iwenni | male
+dulu/zaman dulu | dulu/saisuak | najolo | pidan/malu~dumun | lamba' | dilee/jameun | riolo | huran
+hari | hari/ari | ari | dina/wai~rahina | are | uroe | esso | andau
+hari ini | hari ko | sadari on | - | - | uroe nyoe | essoe | andau tuh
+pagi | pagi | manogot | semeng/semengan | lagghu | beungoh | ele | hanjewu
+siang | siang | arian/tonga ari | tengai/tengari | aben | uroe/leuho | tengngasso | bentuk andau
+sore | patang hari | botari | sanja | sore | seupot | araweng | halemei
+malam | malam | borngin | peteng/petengan~wengi | malem | malam | wenni | hamalem
+bulan | bulan | bulan | bulan~sasih | bulan | buleuen | uleng | bulan
+tahun | taun | taon | tiban/taun~warsa | taon | thon | taung | nyelu
+minggu | minggu | minggu | minggu/redite | minggu | aleuhad | aha' | minggu
+selalu | taruih | tongtong/torus | setata/sesai | malolo | sabe | tuli/turi | salalu
+sering | acok | jotjot | sai/pepes | segghut | kayem | marepe' | rancak
+setiap hari | satiok hari | ganup ari | sabilang wai~nyabran | saban are | tiep uroe | esso-esso | genep andau
+baru | baru | imbaru | mara/anyar | anyar/bhuru | baro | baru/nappai | haru/taheta
+cepat | capek/lakeh | hatop | enggal/gelis | lekkas | bagah | masija' | capat
+lambat/pelan | lambek | - | adeng | laon | - | matengnge' | -
+## Tempat dan arah
+rumah | rumah | jabu/bagas | umah~jero | bengko/roma~dhalem | rumoh | bola | huma
+tempat | tampek | inganan | tongos~genah | kennengngan | teumpat | onroang | eka
+kampung/desa | kampuang/nagari | huta | desa | disa/kampong | gampong | wanua/kampong | lewu
+sungai | batang aia | aek | tukad | songay | krueng | salo' | batang danum
+laut | lauik | laut | pasih~segara | tase' | laot | tasi' | tasik
+gunung | gunuang | dolok | gunung | gunong | gunong/glee | bulu | bukit
+hutan | rimbo | harangan/tombak | alas | alas | uteuen | ale' | himba
+sawah | sawah | hauma/saba | carik/uma | saba | blang/umong | galung | sawah
+kebun | parak/kabun | porlak/kobun | abian/tegal | kebbhun | lampoh | dare' | kabun
+pasar | pasa/balai | onan | peken | pasar | peukan | pasa' | pasar
+jalan | labuah/jalan | dalan | jalan~margi | jhalan/lorong | jalan | laleng | jalan
+atas | ateh | ginjang | duur~luhur | attas | ateuh | yase' | hunjun
+bawah | bawah | toru | beten | baba | miyup | yawa | penda
+dalam | dalam | bagasan | tengah/jero | dhalem | dalam/lam | ilaleng | huang
+luar | lua | ruar | sisi | lowar | lua | saliweng | luar
+depan | muko | jolo/adopan | arep | adha' | keue | yolo | baun
+belakang | balakang | pudi | duri | budi | likot | monri | likut
+kiri | kida | hambirang | kebot~kiwa | kacer | wie | abio | sambil
+kanan | suok | siamun | tengawan~tengen | kangan | uneun | atau | gantau
+tengah | tangah | tonga | tengah | tengnga | teungoh | tengnga | bentuk
+dekat | dakek | jonok | paek~nampek | semma' | toe | macawe' | tukep
+jauh | jauah | dao | joh/ejoh~doh | jhau | jioh | mabela | kejau
+## Angka dan jumlah
+satu | ciek/satu | sada | besik/abesik~siki | settong | sa/saboh | seddi | ije
+dua | duo | dua | dua~kalih | dhuwa' | dua | dua | due
+tiga | tigo | tolu | telu~tiga | tello' | lhee | tellu | telu
+empat | ampek | opat | papat | empa' | peuet | eppa' | epat
+lima | limo | lima | lima | lema' | limong | lima | lime
+enam | anam | onom | enem | ennem | nam | enneng | jahawen
+tujuh | tujuah | pitu | pitu | petto' | tujoh | pitu | uju
+delapan | salapan | ualu | kutus | ballu' | lapan | arua | hanya
+sembilan | sambilan | sia | sia | sanga' | sikureueng | asera | jalatien
+sepuluh | sapuluah | sampulu | dasa | sapolo | siploh | seppulo | sapuluh
+sebelas | sabaleh | sampulu sada | solas | sabellas | siblah | seppulo seddi | sawalas
+dua puluh | duo puluah | dua pulu | duang dasa | dhupolo | dua ploh | duappulo | due puluh
+seratus | saratuih | saratus | satus | saratos | sireutoh | siratu' | saratus
+seribu | saribu | saribu | siu | saebu | siribee | sisebbu | saribu
+setengah | satangah | satonga | atenga | satengnga | siteungoh | sitengnga | setengah
+sedikit | saketek | saotik/otik | abedik/bedik~akidik | sakone'/sakunni' | bacut | cedde' | isut
+banyak | banyak | godang/torop | liu~akeh | bannya' | le/jai | maega | are
+## Anggota badan
+badan/tubuh | badan | daging/pamatang | awak~angga | badan | badan | watakkale | biti
+kepala | kapalo | ulu | duur/tendas~sirah | cetak | ulee | ulu | takuluk
+wajah/muka | muko | bohi | mua~prarai | mowa | muka | rupa | baun
+rambut | abuak | obuk | bok~rambut | obu' | ok | gemme' | balau
+mata | mato | mata | mata~paningalan | mata~socca | mata | mata | mata/mate
+hidung | iduang | igung | cunguh~ungasan | elong | idong | inge' | urung
+telinga | talingo | pinggol | kuping~karna | kopeng | geulinyueng | dauccuping | pinding
+mulut | muluik | baba/pamangan | bungut~cangkem | colo' | babah | timu | nyama
+gigi | gigi | ipon | gigi~untu | gigi | gigoe | isi | kasinga
+lidah | lidah | dila | layah~lidah | jhila | lidah/dilah | lila | jela
+leher | lihia | rungkung | baong | le'er | takue | ellong | uyat
+tangan | tangan | tangan | lima~tangan | tanang~asta | jaroe | lima | lenge
+jari | jari | jari-jari | jeriji | garigi' | aneuk jaroe | karemeng | tunjuk
+perut | paruik | butuha | basang~waduk | tabu' | pruet | babua/wettang | kenai
+kaki | kaki | pat | batis~suku/cokor | soko | gaki | aje | pai
+lutut | lutuik | tot | entud | to'ot | teuot | uttu | utut
+punggung | pungguang | tanggurung | tundun | - | rueng | alekke' | likut
+darah | darah | mudar | getih~rah | dhara | darah | dara | daha
+hati | ati | roha/ate-ate | keneh/ati~manah | ate | ate/hate | ati | atei
+air mata | aia mato | ilu | yeh mata | aeng mata | ie mata | uae mata | danum mata
+## Makanan dan dapur
+makan | makan | mangan | madaar~ngajeng | ngakan~dha'ar | pajoh/makeun | manre | kuman
+minum | minum | minum/manginum | nginem~nginum | ngenom | jep | minung | mihup
+nasi | nasi | indahan | nasi~ajengan | nase' | bu | nanre | bari
+beras | bareh | boras | baas~beras | berras | breueh | berre' | behas
+padi | padi | eme | padi~pantun | padhi | pade | ase | parei
+air | aia | aek | yeh~toya | aeng | ie | wae/uwae | danum
+ikan | lauak/ikan | dengke | be~ulam | jhuko' | eungkot | bale | lauk
+daging | dagiang | juhut/jagal | be~ulam | dhaging | sie | juku' | daging
+ayam | ayam | manuk | siap~ayam | ajam | manok | manu' | manuk
+telur | talua | pira/tolor | taluh | tellor | boh manok | tello' | tanteluh
+sayur | sayua | - | jukut | ghangan | gule | kaju | juhu
+cabai/lombok | lado | lasiak | tabia | cabbhi | campli | ladang | lombok
+garam | garam | sira | uyah~tasik | buja | sira | pejje | uyah
+gula | gulo | gula | gula | ghula | saka/gula | golla | gula
+bawang merah | bawang sirah | pia | bawang barak | bhabang mera | bawang mirah | lasuna cella' | -
+minyak goreng/minyak | minyak | miak | lengis | mennya' | minyeuk | minnya' | undus
+kelapa | karambia | harambiri | nyuh | nyeor | u/boh u | kaluku | enyuh
+pisang | pisang | gaol | biu | geddhang | pisang | loka/otti | pisang
+kue | kue | - | jaja | jhajhan | kueh | beppa | wadai
+dapur | dapua | dapur | paon | dapor | dapu | dapureng | dapur
+memasak/masak | mamasak/batanak | mangaloppa | ngratengang | amassa' | taguen | mannasu | barapi
+enak | lamak | tabo | jaen/jaan | nyaman | mangat | malunra' | mangat
+manis | manih | tonggi | manis | manes | mameh | macenning | manis
+asin | asin/masin | ansim | pakeh | accen | masen | mapejje | bekahing
+asam | asam | asom | masem | accem | masam | makecci' | masem
+pahit | paik | paet | pait | pae' | phet | mapai' | pait
+pedas | padeh | siak | lalah | peddhis | keueung | mapesse | bahari
+rasa | raso | dai | rasa | rassa | rasa | peneddingeng | angat
+bau | baun | bau | bo | bau | bee | bau | ewau
+lapar | litak/lapa | male | seduk | lapar | deuk | malupu' | balau
+kenyang | kanyang | butong | betek~wareg | kennyang | troe | messo | besuh
+haus | auih | mauas | bedak | - | grah | madekka | -
+## Kegiatan sehari-hari
+tidur | lalok | modom | pules~sirep | tedhung~asaren | eh | matinro | batiruh
+bangun | jago | dungo/hehe | bangun~matangi | jhaga | beudoh | moto' | misik
+mandi | mandi | maridi | manjus~masiram | mandhi | manoe | cemme | mandui
+duduk | duduak | hundul | negak~malinggih | toju' | duek | tudang | munduk
+berdiri | tagak | jongjong | majujuk~ngadeg | manjheng | dong | tettong | mendeng
+berjalan | bajalan | mardalan | majalan~mamargi | ajhalan | jak | joppa | mananjung
+lari/berlari | balari | marlojong | malaib | berka' | plueng | lari | hadari
+pergi | pai | lao | luas~lunga | entar~meyos | jak | lao/jokka | haguet/tulak
+datang | tibo/datang | ro | teka~rauh | deteng~rabu | trok/teuka | pole | dumah
+pulang | pulang | mulak | mulih~budal | mole | woe | lisu | buli
+masuk | masuak | masuk/bongot | macelep~ngranjing | maso' | tamong | muttama' | tame
+keluar | kalua | haruar | pesu~medal | kaluar | teubiet | massu' | balua
+ikut | ikuik | mangihut/dohot | milu~nyarengin | norok | seutot | maccoe | umba
+menunggu/tunggu | nanti/tunggu | paima | ngantiang~ngantosang | anante' | preh | mattajeng | mentai/menunggu
+mencari/cari | mancari/cari | mangalului | ngalih~ngrereh | nyare | mita | sappa | manggau
+bertemu | basuo/basobok | pajumpang | matepuk~kacunduk | atemmo/katemmo | meureumpok | siruntu' | hasupa
+membantu/bantu/menolong | tolong/bantu | mangurupi | nulungin | nolonge/abhanto | tulong/bantu | tulung | mandohop
+mengambil/ambil | ambiak | mambuat | nyemak~ngambil | ngala' | cok | mala | manduan
+membawa/bawa | baok/mambaok | mamboan | ngaba~makta | nyambi/ghiba | ba | tiwi | mimbit
+membuat/bikin/buat | mambuek/buek | mambahen | ngae~ngaryanin | aghabay | peugot | mebbu' | mawi/manampa
+memberi/kasih/memberikan | agiah/maagiah | mangalehon | ngemaang~ngicen | aberri' | jok/bri | mabbere | menenga
+membeli/beli | bali/mambali | manuhor | meli~numbas | melle | bloe | melli | mamili
+menjual/jual | manjua/jua | manggadis | ngadep~ngadol | ajhuwal | publoe/meukat | mabbalu' | manjual
+bekerja/kerja | karajo/bakarajo | mangula/karejo | magae~makarya | alako | keurija | majjama | bagawi
+belajar | baraja | marsiajar | malajah | ajhar | meurunoe | magguru | -
+menulis/tulis | manulih | manurat | nulis~nyurat | noles | tuleh | maroki' | -
+membaca/baca | mambaco/baco | manjaha | maca~ngwacen | maca | baca/beuet | mabbaca | mambasa
+bermain/main | bamain/main | marmeam | macanda/maplalianan | amaen | meu'en | maccule | busik
+memakai/pakai | pakai | mamangke | nganggo | ngangghuy | ngui/pakek | mappake | mahapan
+mencuci/cuci | manyasah/cuci | manussi | ngumbah | nyassa | srah/rhah | massessa | -
+jatuh | jatuah | madabu | ulung | labu | rhot | mabuang | manjatu
+berhenti | baranti | sohot | suud | ambu | teudong/piyoh | paja | tende
+selesai | salasai/sudah | sae/simpul | suud~puput | mare | lheuh | - | jadi
+sampai | sampai | sahat | teked~rauh | depa' | trok | lettu' | sampai
+tinggal/menetap | tingga | maringanan | nongos~jenek | neng-enneng | tinggai | monro | melai
+jadi/menjadi | jadi | gabe | dadi~dados | daddi | jeuet | mancaji | jadi
+punya/memiliki | punyo | - | ngelah~madue | andi'/endi' | na | punna | tempu
+minta/meminta | mintak | mangido | ngidih/nagih~nunas | minta | lakee | mellau | balaku
+memilih/pilih | mamiliah/piliah | mamillit | milih | mele | pileh | - | mamintih
+memesan/pesan | mamasan/pasan | - | mesen | messen | peusan | massuro | mameteh
+naik | naiak | nangkok | menek | ongghe | ek | menre' | mandai
+turun | turun | tuat | tuun | toron | tron | nonno' | muhun
+lewat | lewat | bolus/lewat | liwat | lebat | lewat | lalo | mahalau
+membuka/buka | bukak | bungka | mabuka/ampakang | bukka' | buka/peuhah | timpa' | buka
+menutup/tutup | tutuik | tutup | nutup/tekep | totop | top | tongko' | tutup
+membayar/bayar | bayia | garar | mayah | majar | bayeue | waja' | bayar
+## Berbicara dan indera
+berbicara/bicara | mangecek/kecek | marhata | ngomong~mabaos | acaca | marit/peugah haba | mabbicara | hapander/pander
+berkata/bilang | kecek | mandok | ngorahang~ngandika | ngoca' | peugah | makkeda | -
+bertanya/tanya | batanyo | manungkun | matakon | atanya | tanyong | makkutana | misek
+menjawab/jawab | manjawek/jawek | mangalusi | nyautin | ajawab | jaweueb | mabbali | tumbah
+memanggil/panggil | imbau/maimbau | manjou | ngaukin | ngolok | hei | mobbi | mantehau
+melihat/lihat | caliak/mancaliak | mamereng/mangida | ningalin~nyingakin | ngabas/nangale | kalon/ngieng | mita | mite/nampayah
+mendengar/dengar | danga/mandanga | mambege/manangihon | ningeh~mireng | ngeding | deungo | engkalinga | mahining
+ingat | ingek/takana | ingot | inget~eling | enga' | ingat | engngerang | mingat
+lupa | lupo | lupa | engsap~lali | loppa | tuwo | mallupa | kalapean
+mengerti/paham | mangarati | mangantusi | ngerti | ngarte | meuphom | pahang | harati
+percaya | picayo | porsea | percaya | parcaja | pateh/peucaya | mateppe' | parcaya
+bohong | duto | gabus/margabus | bogbog/mogbog | lecek | sulet | belle | tanjaru
+tertawa | galak | mekkel | kedek/makedekan~ica | agella' | khem | micawa | tatawe
+menangis | manangih | tumatangis | ngeling/nyebak~nangis | nanges | moe/klik | terri | manangis
+## Perasaan dan keadaan
+senang/gembira/bahagia | sanang | las roha | liang/demen | bhunga/senneng | seunang/geumbira | mario/masennang | kahanjak
+sedih | sadiah/ibo | marsak/lungun | sebet~sungkawa | sossa/sedhi | seudeh/weueh | masara | pehe atei
+marah | berang/bangih | muruk | gedeg~duka | gighir~duka | beungeh | macai' | sangit
+malu | malu | maila | lek | todus | malee | masiri' | mahamen
+takut | takuik | mabiar | jejeh~ajerih | tako' | yo/teumakot | metau' | mikeh
+berani | bagak/barani | barani | bani~purun | bengal | beuhe | warani | bahanyi
+lelah/capek | panek | loja | kenyel | lesso | hek | matekko | uyuh/heka
+bosan | bosan | ngolngolan | med | bhusen | glak | cau | peda
+rindu/kangen | taragak | masihol | kangen | kerrong | rindu | uddani | taharu
+sakit | sakik | marsahit/hansit | gelem/sakit~sungkan | sake'~songkan | saket | malasa | haban
+sehat/sembuh | cegak/sehat | hipas/malum | seger~kenak | baras | puleh | madising | barigas
+mati/meninggal | mati/maningga | mate | mati~seda/padem | mate~seda | mate/meuninggai | mate | matei/nihau
+hidup | iduik | mangolu | idup~urip | odi' | udep | tuo | belum
+cinta/sayang | cinto/sayang | holong | tresna/sayang~asih | cinta/sayang | sayang/gaseh | cinna/sayang | sinta/sayang
+benar/betul | batua | toho/tutu | beneh/saja~patut | bhender | beutoi | tongeng | bujur
+salah | salah | sala | pelih~iwang | sala | salah | sala | sala
+lucu | lucu/lawak | geok/lucu | banyol/baud | locoh | lucu/jeunaka | lucu | kisuh/lucu
+## Sifat
+besar | gadang | balga/bolon | gede~ageng | raja | rayek | maloppo | hai
+kecil | ketek | gelleng/metmet | cenik~alit | keni'/kene' | ubit/cut | baiccu'/biccu' | kurik
+panjang | panjang | ganjang | lantang~panjang | lanjhang | panyang | malampe' | panjang
+pendek | singkek/pendek | jempek/pondok | endep/bawak | pandha' | paneuk | maponco' | pandak
+tinggi | tinggi | timbo/ginjang | tegeh | tengghi | manyang | matanre | gantung
+bagus/baik | elok/rancak/baiak | denggan/bagak | luung~becik | bhagus/becce' | get/jroh/lagak | madeceng/makanja' | bahalap
+jelek/buruk | buruak | roa | jelek/bocok~kaon | jhuba' | brok | maja' | papa
+cantik/indah | rancak | uli/bagak | jegeg~ayu | raddhin | lagak/ceudah | makessing/magello | bahalap/bungas
+panas | angek/paneh | mohop/las | kebus/panes | panas | suum | mapella' | balasut
+dingin | dingin | ngali | dingin/nyem | cellep | leupie | macekke' | sadingen
+bersih | barasiah | ias | kedas | bherse | gleh | mapaccing | barasih
+nyaman | nyaman | sonang/menak | nyaman | nyaman | nyaman | manyameng | nyaman
+kotor | kumuah | rotak | daki | keddha' | kuto | macarepa' | papa/rigat
+tua | tuo/gaek | matua/tua | tua~lingsir | towa | tuha | matoa | bakas
+muda | mudo | poso/naposo | bajang/nguda~anom | ngodha | muda | malolo | tabela
+mahal | maha | arga | mael | larang | meuhai | masoli' | larang
+murah | murah | mura | mudah | moda | murah | masempo | murah
+mudah/gampang | mudah | mura/momo | aluh~dangan | ghampang | mudah | magampang | mudah
+sulit/susah | payah/sulik | maol | keweh~meweh | malarat | payah | mawatang/masussa | bahali
+berat | barek | borat | baat~abot | berra' | brat | matane' | behat
+ringan | ringan | neang | ingan | - | phui | maringeng | mahian
+penuh | panuah | gok | bek/penuh | possa' | peunoh | penno | kuntep
+kosong | kosong | rumar/lapung | puyung | kosong | soh | lobbang | kosong
+kering | kariang | mahiang | tuh | kerreng | tho | marakko | keang
+ramai | rami | rame | rame | rammi | rame | maroa' | rami
+sepi/sunyi | langang/sunyi | lungun | suung | seppe | seungap | matennang | suni
+gelap | kalam/galok | holom/golap | peteng | petteng | seupot/klap | mapettang | kaput
+kaya | kayo | mamora | sugih | soghi | kaya | sogi | tatau
+miskin | bansaik | pogos | tiwas/lacur | mesken | gasien | kasi-asi/maperri | miskin/papa
+pintar/cerdas | pandai/cadiak/santiang | malo/pistar/bisuk | dueg/ririh~wikan | penter | carong | macca | pintar/harati
+bodoh | pandia/engak | oto | belog | budhu/bunggen | bangai/ngeut | bebe'/banta' | humung/bungul
+rajin | rajin | ringgas | jemet/anteng | bhajheng | jeumot | matinulu | -
+malas | maleh | losok | kiul/males | males | beuo | makuttu | bakulas
+kuat | kuek | gogo | kuat/siteng | koat | teuga/kong | segge'/gala' | barigas/kuat
+sama | samo | dos | patuh~sami | padha | saban | pada | sama
+beda/berbeda | babeda | marasing/asing | melenan | bhidha | laen/beda | laing | beda
+hilang | ilang | mago | ilang | elang | gadoh | teddeng | nihau
+habis | abih | suda/habis | telah~telas | tadha'/abi' | abeh | cappu' | lepah
+luas | laweh/lueh | bidang | linggah~jimbar | leber | luah | maloang | lumbah
+sempit | sampik | sompit | cupit | cope' | seumpet | macipi' | seke
+keras | kareh | pir/karas | katos | keras | kreueh | makeddo' | batekang
+lembut | lambuik | lambok/lemes | alus/lemuh~lembut | alos | leumoh/aloh | malemma' | belemu/halus
+## Alam dan hewan
+matahari | matohari | mata ni ari | matanai~surya | mata are | mata uroe | mataesso | matanandau
+langit | langik | langit | langit~akasa | langnge' | langet | langi' | langit
+hujan | ujan/hujan | udan | ujan~sabeh | ojhan | ujeuen | bosi | ujan
+angin | angin | alogo | angin~bayu | angen | angen | anging | riwut
+api | api | api | api~geni | apoy | apuy | api | apui
+tanah | tanah | tano | tanah | tana | tanoh | tana | petak
+batu | batu | batu | batu | bato | batee | batu | batu
+kayu | kayu | hau | kayu~taru | kaju | kayee | aju | kayu
+pohon | batang | hau | punyan | bhungka | bak | pong | upon
+daun | daun | bulung | don | daun | on | daung | dawen
+bunga | bungo | bunga | bunga~sekar | kembhang | bungong | bunga/unga | kambang
+rumput | rumpuik | duhut | padang | rebbha | naleueng | - | uru
+kucing | kuciang | huting | meng | koceng | mie | meong | posa
+anjing | anjiang | biang/asu | cicing/kuluk~asu | pate' | asee | asu | asu
+burung | buruang | pidong | kedis~paksi | mano' | cicem | manu'-manu' | burung
+kambing | kambiang | hambing | kambing | embi' | kameng | bembe' | kambing
+sapi | jawi | lombu | sampi | sape | leumo | saping | sapi
+kerbau | kabau | horbo | kebo | kerbhuy | keubeu | tedong | hadangan
+kuda | kudo | hoda | jaran | jharan | guda | anyarang | hajaran
+bebek/itik | itiak | itik | bebek | etek | itek | iti' | itik
+ular | ula | ulok | lelipi | olar | uleue | ula | handipe
+monyet | karo/baruak | bodat | bojog | mothak | bue | lanceng | bakei
+tikus | mancik | monci | bikul | tekos | tikoh | balawo | balawau
+nyamuk | rangik | rongit | legu | rengnge' | jamok | namo' | nyamuk
+## Warna
+merah | sirah | rara | barak | mera | mirah | cella' | bahandang
+hitam | itam | birong | selem~ireng | celleng | itam | lotong/bolong | babilem
+putih | putiah | bontar | putih~petak | pote | puteh | pute | baputi
+kuning | kuniang | - | kuning | koneng | kuneng | maridi | bahenda
+hijau | ijau | rata | gadang | bhiru | ijo | makudara' | bahijau
+biru | biru | - | pelung | bhiru langnge' | biru | magau | -
+## Barang
+uang | pitih | hepeng | pipis~jinah | pesse~obang | peng | dui' | duit
+harga | harago | arga | aji~pangarga | argha | yum | elli/angke' | rega
+baju/pakaian | baju | baju | baju~panganggo | kalambhi | bajee | waju | baju/klambi
+celana | sarawa | saraoar | jaler | salebbar | siluweue | sulara' | salawar
+pintu | pintu | pintu | jelanan~kori | labang | pinto | tange' | bauntonggang
+pisau | pisau | raut/piso | tiuk | todhi' | sikin | piso | langgei
+obat | ubek | ubat/pulungan | ubad~tamba | tamba | ubat | pabbura | tatamba
+pekerjaan | karajo | ulaon | gae~pakaryan | kalakoan | buet | jama-jamang | gawi
+perahu | biduak | solu | jukung | parao | jalo/peurahu | lopi | jukung
+meja | meja | meja | meja | meja | meja | mejang | meja
+kursi | kursi | kursi | kursi | korse | kurusi | kadera | kursi
+kamar | kama | kamar | kamar | kamar | kama | kamara' | kamar
+piring | piriang | pinggan | piring | pereng | pireng/pingan | penne | piring
+## Salam dan ungkapan
+terima kasih | tarimo kasih | mauliate | suksma~matur suksma | sakalangkong/kaso'on | teurimong gaseh | tarima kasi' | tarima kasih
+maaf | maaf | marsantabi | ampura~nunas ampura | saporana | meu'ah | taddampengeng | maaf
+permisi | tabiak | santabi | tabik~sugra | - | - | tabe' | tabe
+selamat | salamaik | horas/selamat | rahajeng | salamet | seulamat | salama' | salamat
+tolong | tolong | tumpak/urupi | tulung | tolong | tulong | tulung/tabe' | duhup

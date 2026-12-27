@@ -1,21 +1,25 @@
-/* Alatku: kamus bahasa daerah (Sunda, Banjar): cari kata, ubah kalimat kata per kata, latihan, dan unduh Excel. Datanya di A.KAMUS[id]. */
+/* Alatku: kamus bahasa daerah (Sunda, Banjar, Minang, Batak, Bali, Madura, Aceh, Bugis, Dayak Ngaju): cari kata, ubah kalimat kata per kata, latihan, dan unduh Excel. Datanya di A.KAMUS[id]. */
 (function (w) {
   'use strict';
   var A = w.Alatku = w.Alatku || {}, h = A.h, semua = A.KAMUS || {};
   function polos(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
   A.kamusSiap = function (K) { // baris teks jadi entri: {g, i: [arti], k: [[kolom 1], [kolom 2], ...]}; kolom kosong mengikuti kolom di kirinya
     if (K.L) return K; K.L = []; Object.keys(K.D).forEach(function (g) { K.D[g].split('\n').forEach(function (b) { var c = b.split('|'), k = [], i; for (i = 1; i <= K.kolom.length; i++) k.push(c[i] ? c[i].split('/') : k[i - 2] || []); K.L.push({ g: g, i: c[0].split('/'), k: k, asli: c.slice(1) }); }); });
-    K.dari = {}; K.balik = {}; K.L.forEach(function (x) { x.i.forEach(function (t) { t = polos(t.replace(/\s*\(.*?\)/g, '')); (K.dari[t] = K.dari[t] || []).push(x); }); x.k.forEach(function (k, n) { k.forEach(function (t) { t = polos(t); (K.balik[t] = K.balik[t] || []); if (K.balik[t].indexOf(x) < 0) K.balik[t][n ? 'push' : 'unshift'](x); }); }); }); Object.keys(K.utama || {}).forEach(function (t) { var l = K.dari[t]; if (l) l.sort(function (a, b) { return (b.i[0] === K.utama[t]) - (a.i[0] === K.utama[t]); }); }); K.tetapK = {}; (K.tetap || '').split(' ').forEach(function (t) { K.tetapK[polos(t)] = 1; }); return K;
+    K.dari = {}; K.balik = {}; K.L.forEach(function (x) { x.i.forEach(function (t) { t = polos(t.replace(/\s*\(.*?\)/g, '')); (K.dari[t] = K.dari[t] || []).push(x); }); x.k.forEach(function (k, n) { k.forEach(function (t) { t = polos(t); var bl = K.balik[t] = K.balik[t] || []; if (bl.indexOf(x) < 0) { if (n) bl.push(x); else { bl.splice(bl.awal || 0, 0, x); bl.awal = (bl.awal || 0) + 1; } } }); }); }); Object.keys(K.utama || {}).forEach(function (t) { var l = K.dari[t]; if (l) l.sort(function (a, b) { return (b.i[0] === K.utama[t]) - (a.i[0] === K.utama[t]); }); }); K.tetapK = {}; (K.tetap || '').split(' ').forEach(function (t) { K.tetapK[polos(t)] = 1; }); return K;
   };
+  // kalimat yang persis ada di daftar K.C dipakai utuh
+  function rata(t) { return polos(t).replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  A.kamusKalimat = function (K, teks, arah, n) { var t = rata(teks), i, c; if (!t || !K.C) return ''; for (i = 0; i < K.C.length; i++) { c = K.C[i]; if (arah === 'i' && rata(c[0]) === t) return c[n + 1] || (n ? c[2] : '') || c[1] || c[c.length - 1]; if (arah === 'b' && c.slice(1).some(function (x) { return x && rata(x) === t; })) return c[0]; } return ''; };
   /* arah: 'i' Indonesia ke daerah, 'b' daerah ke Indonesia, 'h' ragam akrab ke ragam lain. n: nomor kolom tujuan. Hasil: [{t, o: [pilihan], asal, tanda, tetap}] */
   A.kamusUbah = function (K, teks, arah, n) {
+    var utuh = A.kamusKalimat(K, teks, arah, n); if (utuh) return [{ t: utuh, o: [utuh], asal: String(teks).trim(), utuh: 1 }];
     var P = String(teks).match(/[A-Za-zÀ-ÿ'’-]+|[^A-Za-zÀ-ÿ'’-]+/g) || [], o = [], peta = arah === 'i' ? K.dari : K.balik, i = 0; function besar(s, asal) { return /^[A-ZÀ-Þ]/.test(asal) ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
     while (i < P.length) {
       if (!/[A-Za-zÀ-ÿ]/.test(P[i])) { o.push({ t: P[i], tanda: 1 }); i++; continue; } var kena = null, pj = 0, akhir = '', j, g;
       for (j = 7; j >= 1 && !kena; j -= 2) { if (i + j > P.length) continue; var bag = P.slice(i, i + j); if (bag.some(function (x, k) { return k % 2 && !/^\s+$/.test(x); })) continue; g = polos(bag.join(' ').replace(/\s+/g, ' ')); if (peta[g]) { kena = peta[g]; pj = j; } }
-      if (!kena) { g = polos(P[i]); var m = arah === 'i' ? /^(.{3,})(nya|ku|mu)$/.exec(g) : /^(.{3,})(na|nya)$/.exec(g); if (m && peta[m[1]]) { kena = peta[m[1]]; pj = 1; akhir = m[2]; } }
+      if (!kena) { g = polos(P[i]); var m = arah === 'i' ? /^(.{3,})(nya|ku|mu)$/.exec(g) : (K.akhiran && !/^ /.test(K.akhiran.nya) ? new RegExp('^(.{3,})(' + K.akhiran.nya + ')$') : /^(.{3,})(na|nya)$/).exec(g); if (m && peta[m[1]]) { kena = peta[m[1]]; pj = 1; akhir = m[2]; } }
       if (!kena) { o.push({ t: P[i], tetap: !!K.tetapK[polos(P[i])] }); i++; continue; }
-      var pil = []; kena.forEach(function (x) { (arah === 'b' ? [x.i[0].replace(/\s*\(.*?\)/g, '')] : x.k[n]).forEach(function (t) { if (akhir) t = arah === 'b' ? t + 'nya' : akhir === 'nya' ? t + (K.bahasa !== 'Sunda' ? 'nya' : /(jeneng|padamel|pagawé|gawé|kadahar|inum|panang|patuang|padahar|kubur|babatur|rerencang|pangkulem|pamondok)an$/.test(t) ? 'ana' : 'na') : K.bahasa === 'Sunda' ? t + ' ' + (akhir === 'ku' ? (n ? 'abdi' : 'kuring') : (n ? 'anjeun' : 'manéh')) : t + akhir; t = besar(t, P[i]); if (pil.indexOf(t) < 0) pil.push(t); }); }); o.push({ t: pil[0], o: pil, asal: P.slice(i, i + pj).join('') }); i += pj;
+      var pil = []; kena.forEach(function (x) { (arah === 'b' ? [x.i[0].replace(/\s*\(.*?\)/g, '')] : x.k[n]).forEach(function (t) { if (akhir) t = arah === 'b' ? t + 'nya' : K.akhiran ? t.replace(/'$/, /^['a-z]/.test(K.akhiran[akhir]) ? '' : "'") + K.akhiran[akhir] : akhir === 'nya' ? t + (K.bahasa !== 'Sunda' ? 'nya' : /(jeneng|padamel|pagawé|gawé|kadahar|inum|panang|patuang|padahar|kubur|babatur|rerencang|pangkulem|pamondok)an$/.test(t) ? 'ana' : 'na') : K.bahasa === 'Sunda' ? t + ' ' + (akhir === 'ku' ? (n ? 'abdi' : 'kuring') : (n ? 'anjeun' : 'manéh')) : t + akhir; t = besar(t, P[i]); if (pil.indexOf(t) < 0) pil.push(t); }); }); o.push({ t: pil[0], o: pil, asal: P.slice(i, i + pj).join('') }); i += pj;
     } return o;
   };
   if (!A.register) return;
@@ -30,7 +34,7 @@
     // kalimat
     var ta = q('[data-kalimat]'), out = q('[data-hasil]'), dr = A.seg(root, 'jw-d', function () { ta.value = ta.dataset[dr.value] && ta.value === ta.dataset.lalu ? ta.dataset[dr.value] : ta.value; ta.dataset.lalu = ta.value; ubah(); }), si = A.seg(root, 'jw-s', ubah), kini = []; ta.dataset.lalu = ta.value;
     function ubah() {
-      var tuju = dr.value === 'b' ? 0 : +si.value; q('[data-ragam]').hidden = dr.value === 'b'; kini = A.kamusUbah(K, ta.value, dr.value, tuju); out.replaceChildren(); var asing = 0;
+      var tuju = dr.value === 'b' ? 0 : +si.value; q('[data-ragam]').hidden = dr.value === 'b' || K.kolom.length < 2; kini = A.kamusUbah(K, ta.value, dr.value, tuju); out.replaceChildren(); var asing = 0;
       kini.forEach(function (x) { if (x.tanda) { out.append(document.createTextNode(x.t)); return; } if (!x.o) { if (!x.tetap) asing++; out.append(h('span', { class: x.tetap ? 'jw-tetap' : 'jw-asing', title: x.tetap ? 'Dipakai apa adanya' : 'Belum ada di kamus', text: x.t })); return; } if (x.o.length < 2) { out.append(h('span', { title: x.asal, text: x.t })); return; } var b = h('button', { type: 'button', class: 'jw-pilih', title: x.asal + '. Klik untuk pilihan lain', text: x.t, onclick: function () { x.t = x.o[(x.o.indexOf(x.t) + 1) % x.o.length]; b.textContent = x.t; } }); out.append(b); });
       q('[data-catatan]').textContent = asing ? asing + ' kata bergaris bawah belum ada di kamus, jadi dibiarkan.' : ''; q('[data-kosonghasil]').hidden = !!ta.value.trim();
     }

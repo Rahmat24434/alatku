@@ -1,6 +1,6 @@
 # Alatku
 
-717 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+730 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -46,6 +46,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Dokumen & Arsip**
 
+- [Proposal Kegiatan](https://urusanku.id/alatku/proposal-kegiatan.html): Isi data acaranya, proposal Word langsung jadi.
 - [Gambar ke Teks (OCR)](https://urusanku.id/alatku/gambar-ke-teks.html): Salin tulisan dari foto, tangkapan layar, atau hasil scan.
 - [Teks AI ke Word](https://urusanku.id/alatku/markdown-ke-word.html): Rapikan jawaban ChatGPT dan Gemini jadi Word, lengkap tabel dan rumus.
 - [JPG ke Word](https://urusanku.id/alatku/jpg-ke-word.html): Foto atau scan jadi Word, susunannya ikut.
@@ -91,6 +92,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Jadwal Shift Karyawan](https://urusanku.id/alatku/jadwal-shift.html): Pilih polanya, jadwal sebulan langsung jadi.
 - [Bagi Hasil Usaha](https://urusanku.id/alatku/bagi-hasil-usaha.html): Hitung bagian tiap orang dari modal dan kerjanya.
 - [Jurnal Umum & Laporan Keuangan](https://urusanku.id/alatku/jurnal-umum.html): Catat jurnal, lalu buku besar, neraca lajur, dan laporannya jadi sendiri.
+- [Label Harga](https://urusanku.id/alatku/label-harga.html): Label rak dan promo dari satu daftar, siap cetak.
+- [Proposal Usaha](https://urusanku.id/alatku/proposal-usaha.html): Modal, laba, titik impas, dan SWOT dihitung sendiri.
 - [Absensi QR Code](https://urusanku.id/alatku/absensi-qr.html): Kartu QR, pindai lewat kamera, rekap ke Excel.
 - [Buku Tamu Digital](https://urusanku.id/alatku/buku-tamu.html): Untuk kantor, sekolah, dan pernikahan. Ada tanda tangan.
 - [Aplikasi Nomor Antrian](https://urusanku.id/alatku/nomor-antrian.html): Ambil nomor, panggil dengan suara, dan layar untuk TV.
@@ -289,9 +292,17 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Teks MC](https://urusanku.id/alatku/teks-mc.html): Naskah pembawa acara formal, pengajian, pernikahan, dan upacara.
 - [Teks Pidato](https://urusanku.id/alatku/teks-pidato.html): 25 topik pidato dan sambutan, bisa singkat atau lengkap.
 - [Susunan Acara](https://urusanku.id/alatku/susunan-acara.html): Rundown 21 jenis acara dengan jam otomatis, plus naskah MC.
-- [Kamus Jawa Krama](https://urusanku.id/alatku/kamus-krama.html): 370 kata: ngoko, krama, krama inggil, plus pengubah kalimat.
-- [Kamus Sunda Halus](https://urusanku.id/alatku/kamus-sunda.html): 293 kata loma dan lemes, plus pengubah kalimat.
-- [Kamus Bahasa Banjar](https://urusanku.id/alatku/kamus-banjar.html): 373 kata sehari-hari, plus pengubah kalimat dan latihan.
+- [Kamus Jawa Krama](https://urusanku.id/alatku/kamus-krama.html): 464 kata: ngoko, krama, krama inggil, plus pengubah kalimat.
+- [Kamus Sunda Halus](https://urusanku.id/alatku/kamus-sunda.html): 426 kata loma dan lemes, plus pengubah kalimat.
+- [Kamus Bahasa Banjar](https://urusanku.id/alatku/kamus-banjar.html): 440 kata sehari-hari, plus pengubah kalimat dan latihan.
+- [Terjemahan Bahasa Daerah](https://urusanku.id/alatku/kamus-bahasa-daerah.html): Satu kalimat ke sepuluh bahasa daerah sekaligus.
+- [Kamus Bahasa Minang](https://urusanku.id/alatku/kamus-minang.html): 380 kata sehari-hari, kalimat, dan latihan.
+- [Kamus Bahasa Batak Toba](https://urusanku.id/alatku/kamus-batak.html): 369 kata sehari-hari, kalimat, dan latihan.
+- [Kamus Bahasa Bali](https://urusanku.id/alatku/kamus-bali.html): 377 kata sehari-hari, kalimat, dan latihan.
+- [Kamus Bahasa Madura](https://urusanku.id/alatku/kamus-madura.html): 370 kata sehari-hari, kalimat, dan latihan.
+- [Kamus Bahasa Aceh](https://urusanku.id/alatku/kamus-aceh.html): 377 kata sehari-hari, kalimat, dan latihan.
+- [Kamus Bahasa Bugis](https://urusanku.id/alatku/kamus-bugis.html): 369 kata sehari-hari, kalimat, dan latihan.
+- [Kamus Bahasa Dayak Ngaju](https://urusanku.id/alatku/kamus-dayak-ngaju.html): 366 kata sehari-hari, kalimat, dan latihan.
 - [Cek Ejaan & Kata Baku](https://urusanku.id/alatku/cek-ejaan.html): Temukan kata tidak baku, di yang salah pisah, dan tanda baca.
 - [Kumpulan Prompt ChatGPT](https://urusanku.id/alatku/prompt-chatgpt.html): 34 prompt siap isi untuk guru, skripsi, jualan, dan kerja.
 - [Kumpulan & Pembuat Pantun](https://urusanku.id/alatku/kumpulan-pantun.html): Lucu, nasihat, gombal, pembuka acara, dan buatan sendiri.
@@ -534,6 +545,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Program Semester dan Pekan Efektif](https://urusanku.id/alatku/program-semester.html): Hitung pekan efektif, bagi JP materi, unduh Word dan Excel.
 - [Jurnal Mengajar Harian](https://urusanku.id/alatku/jurnal-mengajar.html): Catat materi dan kehadiran tiap pertemuan, unduh per bulan.
 - [Modul Ajar & RPP Mendalam](https://urusanku.id/alatku/modul-ajar.html): RPP atau modul ajar pembelajaran mendalam, langsung jadi file Word.
+- [Deskripsi Rapor](https://urusanku.id/alatku/deskripsi-rapor.html): Capaian kompetensi satu kelas dari nilai tiap TP.
+- [Analisis Butir Soal](https://urusanku.id/alatku/analisis-butir-soal.html): Kesukaran, daya pembeda, pengecoh, dan KR-20.
 - [Koreksi LJK Online](https://urusanku.id/alatku/koreksi-ljk.html): Pindai lembar jawaban dengan kamera HP, nilai langsung keluar.
 - [Buat LJK](https://urusanku.id/alatku/buat-ljk.html): Lembar jawaban 5 sampai 100 soal, siap cetak dan bisa dipindai.
 - [Buat & Acak Soal Ujian](https://urusanku.id/alatku/buat-soal.html): Acak soal Word menjadi paket A sampai E, lengkap dengan kuncinya.
