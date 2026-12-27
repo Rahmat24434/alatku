@@ -1,6 +1,6 @@
 # Alatku
 
-640 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+652 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -87,6 +87,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Usaha & Excel**
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
+- [Buku Utang Warung](https://urusanku.id/alatku/catatan-utang.html): Catat utang piutang, tagih lewat WhatsApp, cetak kartunya.
+- [Jadwal Shift Karyawan](https://urusanku.id/alatku/jadwal-shift.html): Pilih polanya, jadwal sebulan langsung jadi.
+- [Bagi Hasil Usaha](https://urusanku.id/alatku/bagi-hasil-usaha.html): Hitung bagian tiap orang dari modal dan kerjanya.
 - [Jurnal Umum & Laporan Keuangan](https://urusanku.id/alatku/jurnal-umum.html): Catat jurnal, lalu buku besar, neraca lajur, dan laporannya jadi sendiri.
 - [Absensi QR Code](https://urusanku.id/alatku/absensi-qr.html): Kartu QR, pindai lewat kamera, rekap ke Excel.
 - [Buku Tamu Digital](https://urusanku.id/alatku/buku-tamu.html): Untuk kantor, sekolah, dan pernikahan. Ada tanda tangan.
@@ -157,6 +160,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
 - [Video Jadi HD (Perjelas)](https://urusanku.id/alatku/perjelas-video.html): Video buram, pecah, atau berbintik jadi lebih tajam.
+- [Teks Berjalan LED](https://urusanku.id/alatku/teks-berjalan.html): Ubah layar HP jadi papan tulisan berjalan.
 - [Denah Rumah Online](https://urusanku.id/alatku/denah-rumah.html): Gambar denah dengan ukuran, isi perabotnya, lalu lihat 3D.
 - [Pembuat Prompt Foto AI](https://urusanku.id/alatku/prompt-foto-ai.html): 41 tema siap salin untuk Gemini, ChatGPT, dan lainnya.
 - [Photobooth Web](https://urusanku.id/alatku/photobooth.html): Foto strip dari kamera laptop atau HP, lengkap dengan bingkai.
@@ -595,6 +599,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Hitung Mundur Ramadhan 2027](https://urusanku.id/alatku/hitung-mundur-ramadhan.html): Puasa dan Lebaran 2027 tinggal berapa hari lagi.
 - [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.
+- [Fase Bulan dan Kalender Purnama](https://urusanku.id/alatku/fase-bulan.html): Bentuk bulan malam ini dan purnama sepanjang tahun.
 - [Kalender Jawa 2027](https://urusanku.id/alatku/kalender-jawa-2027.html): Weton, pasaran, tanggal Jawa, wuku, dan libur nasional.
 - [Kalender Bali 2027](https://urusanku.id/alatku/kalender-bali-2027.html): Galungan, Kuningan, purnama, tilem, tumpek, dan wuku.
 - [Stopwatch Online](https://urusanku.id/alatku/stopwatch.html): Hitung waktu dengan catatan putaran.
@@ -639,6 +644,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Tes Online**
 
 - [Tes Kecepatan Internet](https://urusanku.id/alatku/tes-kecepatan-internet.html): Ukur unduhan, unggahan, dan ping WiFi atau kuota.
+- [Cermin Online](https://urusanku.id/alatku/cermin-online.html): Kamera depan jadi cermin, lengkap dengan lampu bingkai.
+- [Kaca Pembesar](https://urusanku.id/alatku/kaca-pembesar.html): Baca tulisan kecil lewat kamera, sampai 10 kali.
+- [Cek IMEI HP](https://urusanku.id/alatku/cek-imei.html): Pastikan nomornya benar, lalu buka situs resminya.
+- [Penghitung Ketuk](https://urusanku.id/alatku/penghitung-angka.html): Hitung orang, barang, atau putaran sekali ketuk.
 - [Tes Buta Warna](https://urusanku.id/alatku/tes-buta-warna.html): Tebak angka di balik titik warna, hasilnya langsung keluar.
 - [Tes Vokal: Jangkauan Suara](https://urusanku.id/alatku/tes-vokal.html): Suaramu sopran, alto, tenor, atau bas? Cek nadanya.
 - [Tes Layar Sentuh](https://urusanku.id/alatku/tes-layar-sentuh.html): Cari bagian mati, sentuhan hantu, dan jumlah jari.
@@ -672,6 +681,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [38 Provinsi & Ibu Kotanya](https://urusanku.id/alatku/daftar-provinsi.html): Peta, ibu kota, luas, penduduk, dan jumlah kabupatennya.
 - [Cuaca Hari Ini](https://urusanku.id/alatku/cuaca-hari-ini.html): Prakiraan per jam dan sembilan hari untuk 514 kota.
 - [Gempa Terkini BMKG](https://urusanku.id/alatku/gempa-terkini.html): Info gempa hari ini, petanya, dan jaraknya dari kotamu.
+- [Matahari Terbit dan Terbenam](https://urusanku.id/alatku/matahari-terbit.html): Jam terbit, terbenam, dan golden hour di 514 kota.
 - [Titik Koordinat Lokasi](https://urusanku.id/alatku/koordinat-lokasi.html): Lihat koordinatmu sekarang dan ubah formatnya.
 - [Cek Operator Nomor HP](https://urusanku.id/alatku/cek-operator.html): Nomor 0812, 0857, 0895 itu kartu apa.
 - [Kode Bank](https://urusanku.id/alatku/kode-bank.html): Kode transfer BRI, BCA, Mandiri, BSI, dan bank digital.
@@ -682,6 +692,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Keamanan & Pengembang**
 
+- [Cek Pesan dan Link Penipuan](https://urusanku.id/alatku/cek-pesan-penipuan.html): Tempel pesannya, tanda penipuannya ditunjukkan.
+- [Cek Kata Sandi Bocor](https://urusanku.id/alatku/cek-sandi-bocor.html): Periksa apakah sandimu ada di data kebocoran.
 - [Pembuat Kata Sandi](https://urusanku.id/alatku/buat-sandi.html): Kata sandi acak yang kuat, dibuat di perangkatmu.
 - [Enkripsi Teks](https://urusanku.id/alatku/enkripsi-teks.html): Kunci pesan rahasia dengan kata sandi (AES-256).
 - [Hash MD5 & SHA-256](https://urusanku.id/alatku/hash-teks.html): Hash teks atau file, dan cocokkan checksum.
