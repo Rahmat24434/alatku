@@ -4,7 +4,7 @@ import { e } from '../bantu.mjs';
 import { tb } from './A7-keluarga.mjs';
 import { tbl } from './10-uang.mjs';
 const w = { Alatku: {} }; new Function('window', 'globalThis', fs.readFileSync(new URL('../../assets/t-kaomoji.js', import.meta.url), 'utf8'))(w, w); const K = w.Alatku.KAO, n = Object.values(K.D).reduce((a, x) => a + x[1].length, 0);
-const css = `<style>.km-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}.km-g button{min-height:52px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);color:var(--ink);font:500 16px/1.3 system-ui,"Segoe UI Symbol","Noto Sans Symbols 2",sans-serif;cursor:pointer;overflow-wrap:anywhere}.km-g button:hover{border-color:var(--accent);background:var(--accent-soft)}.km-p{font-size:26px;min-height:1.6em;margin:6px 0}</style>`;
+const css = `<style>.km-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}.km-g button{min-height:52px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);color:var(--ink);font:500 16px/1.3 system-ui,"Segoe UI Symbol","Noto Sans Symbols 2",sans-serif;cursor:pointer;overflow-wrap:anywhere}.km-g button:hover{border-color:var(--accent-strong);background:var(--accent-soft)}.km-p{font-size:26px;min-height:1.6em;margin:6px 0}</style>`;
 let i = 0; const acak = () => { i = (i * 9301 + 49297) % 233280; return i / 233280; };
 
 export default [

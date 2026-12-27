@@ -34,7 +34,7 @@
   };
 
   if (!A.register) return;
-  ['jadwal-imam-tarawih', 'jadwal-takjil', 'jadwal-ronda', 'jadwal-petugas-jumat'].forEach(function (id) {
+  ['jadwal-imam-tarawih', 'jadwal-takjil', 'jadwal-ronda', 'jadwal-petugas-jumat', 'jadwal-petugas-upacara', 'jadwal-pelayanan-gereja'].forEach(function (id) {
     A.register(id, function (root) {
       var q = function (s) { return root.querySelector(s); }, C = JSON.parse(q('[data-atur]').textContent), KY = 'alatku:' + id, S, h = function (t, a, k) { return A.h(t, a, (k || []).map(function (x) { return typeof x === 'number' ? String(x) : x; })); }; try { S = JSON.parse(localStorage.getItem(KY)); } catch (e) { S = null; }
       if (!S || !S.p) S = { t: C.tempat || '', awal: C.awal, n: C.n, b: 1, mode: C.mode || 'gilir', p: C.peran.map(function (p) { return { n: p.n, o: '', per: p.per || 1 }; }), r: null, kaki: C.kaki || '' };

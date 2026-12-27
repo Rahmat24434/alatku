@@ -16,7 +16,7 @@
   A.sorak = sorak;
   A.layarPenuh = function (el) { if (document.fullscreenElement) document.exitFullscreen(); else if (el.requestFullscreen) el.requestFullscreen().catch(function () { A.toast('Layar penuh tidak didukung di browser ini.'); }); else A.toast('Layar penuh tidak didukung di browser ini.'); };
 
-  var WARNA = ['#2f6fe0', '#f2b134', '#0c8771', '#e0604c', '#8656cf', '#1f9bcf', '#d9558f', '#6a9a1f'];
+  var WARNA = ['#2f6fe0', '#f2b134', '#0a7a66', '#c9402b', '#8656cf', '#1f9bcf', '#d9558f', '#6a9a1f'];
   A.register('roda-undian', function (root) {
     var kanvas = root.querySelector('canvas'), isi = root.querySelector('[data-isi]'), tombol = root.querySelector('[data-putar]'), menang = root.querySelector('[data-menang]'), riwayat = root.querySelector('[data-riwayat]'), buang = root.querySelector('[data-buang]'), senyap = root.querySelector('[data-senyap]'), x = kanvas.getContext('2d'), sudut = 0, jalan = false, daftar = [], catat = [], KUNCI = root.dataset.simpan || 'roda';
     var s = ambil(KUNCI, null); if (s && s.length) isi.value = s.join('\n');

@@ -1,6 +1,6 @@
 # Alatku
 
-868 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+889 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -47,7 +47,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Dokumen & Arsip**
 
 - [Proposal Kegiatan](https://urusanku.id/alatku/proposal-kegiatan.html): Isi data acaranya, proposal Word langsung jadi.
+- [Laporan Kegiatan Harian](https://urusanku.id/alatku/laporan-kegiatan-harian.html): Untuk pegawai, honorer, PPPK, dan karyawan.
 - [Buat Kop Surat](https://urusanku.id/alatku/kop-surat.html): Kop dengan logo, unduh Word yang bisa diedit atau PDF.
+- [Label Ordner dan Boks Arsip](https://urusanku.id/alatku/label-ordner.html): Punggung ordner, boks arsip, dan sampul map.
 - [Buat Formulir](https://urusanku.id/alatku/buat-formulir.html): Susun isian sendiri, unduh PDF atau Word.
 - [Formulir Pendaftaran Anggota](https://urusanku.id/alatku/formulir-pendaftaran-anggota.html): Organisasi, karang taruna, komunitas, dan koperasi.
 - [Papan Tanda & Tulisan Tempel](https://urusanku.id/alatku/papan-tanda.html): Dilarang merokok, toilet, awas licin, buka tutup, WiFi, dan 50 lainnya.
@@ -101,6 +103,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
 - [Aplikasi Kos-kosan](https://urusanku.id/alatku/kelola-kos.html): Penghuni, sewa jatuh tempo, meteran listrik, dan kuitansi.
 - [Stok Barang](https://urusanku.id/alatku/stok-barang.html): Barang masuk, keluar, opname, dan kartu stok.
+- [Kartu Stempel Pelanggan](https://urusanku.id/alatku/kartu-stempel.html): Beli 9 gratis 1, untuk kopi, laundry, dan salon.
+- [Kartu Garansi](https://urusanku.id/alatku/kartu-garansi.html): Untuk toko elektronik, HP, servis, dan mebel.
+- [Kartu Iuran](https://urusanku.id/alatku/kartu-iuran.html): Iuran RT, sampah, keamanan, arisan, dan koperasi.
+- [Ceklis Kebersihan Toilet](https://urusanku.id/alatku/ceklis-kebersihan-toilet.html): Tabel sebulan atau per jam, tinggal tempel.
+- [Ceklis Kebersihan Ruangan](https://urusanku.id/alatku/ceklis-kebersihan.html): Kantor, kelas, musala, dan rumah.
+- [Ceklis Kendaraan](https://urusanku.id/alatku/ceklis-kendaraan.html): Pemeriksaan harian sebelum jalan.
+- [Kartu Pemeriksaan APAR](https://urusanku.id/alatku/ceklis-apar.html): Kartu cek tabung pemadam, setahun penuh.
 - [Label Pengiriman Paket](https://urusanku.id/alatku/label-pengiriman.html): Tempel alamat dari WhatsApp, label siap cetak langsung jadi.
 - [Stiker Fragile & Jangan Dibanting](https://urusanku.id/alatku/stiker-fragile.html): Stiker paket: mudah pecah, sisi atas, jaga kering, isi makanan.
 - [Catatan Pesanan](https://urusanku.id/alatku/catatan-pesanan.html): Pre-order kue, katering, dan jualan online.
@@ -589,6 +598,16 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Soal Cerdas Cermat](https://urusanku.id/alatku/soal-cerdas-cermat.html): Tampil di layar dengan papan nilai regu, atau unduh Word.
 - [Formulir Pendaftaran Siswa](https://urusanku.id/alatku/formulir-pendaftaran-siswa.html): Untuk PAUD, SD, TPA, kursus, dan bimbel.
 - [Buat Kuesioner](https://urusanku.id/alatku/buat-kuesioner.html): Skala penilaian dan pertanyaan terbuka, siap cetak.
+- [Buat LKPD](https://urusanku.id/alatku/buat-lkpd.html): Lembar kerja peserta didik, siap cetak atau Word.
+- [Buku Nilai Siswa](https://urusanku.id/alatku/buku-nilai.html): Nilai akhir, ketuntasan, deskripsi rapor, dan leger.
+- [Jurnal PKL](https://urusanku.id/alatku/jurnal-pkl.html): Catatan kegiatan harian SMK, lengkap dengan foto.
+- [Logbook Magang dan KKN](https://urusanku.id/alatku/logbook-magang.html): Kegiatan harian mahasiswa, siap jadi lampiran.
+- [Narasi Rapor PAUD](https://urusanku.id/alatku/narasi-rapor-paud.html): Tandai perkembangannya, narasinya tersusun sendiri.
+- [Pemenggalan Suku Kata](https://urusanku.id/alatku/pemenggalan-suku-kata.html): Pisahkan suku kata dan hitung jumlahnya.
+- [Jadwal Petugas Upacara](https://urusanku.id/alatku/jadwal-petugas-upacara.html): Kelas petugas dan pembina upacara tiap Senin.
+- [Kartu SPP](https://urusanku.id/alatku/kartu-spp.html): Kartu pembayaran bulanan, satu kelas sekaligus.
+- [Kartu Bimbingan Skripsi](https://urusanku.id/alatku/kartu-bimbingan-skripsi.html): Kartu konsultasi dengan dosen pembimbing.
+- [Papan Bintang Anak](https://urusanku.id/alatku/papan-bintang.html): Tabel kebiasaan baik dengan bintang dan hadiah.
 - [Tulisan Tegak Bersambung](https://urusanku.id/alatku/tulisan-tegak-bersambung.html): Lembar latihan menulis halus untuk SD, siap cetak.
 - [Label Nama Anak](https://urusanku.id/alatku/label-nama-anak.html): Stiker nama bergambar untuk buku, kotak makan, dan botol.
 - [Rumus Matematika Lengkap](https://urusanku.id/alatku/rumus-matematika.html): 142 rumus SD, SMP, dan SMA dengan arti simbolnya.
@@ -685,6 +704,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Undian & Acak**
 
 - [Spin Roda Undian](https://urusanku.id/alatku/roda-undian.html): Putar roda berisi nama atau hadiah pilihanmu.
+- [Kata Acak](https://urusanku.id/alatku/kata-acak.html): Untuk tebak kata, menggambar, dan latihan menulis.
 - [Balap Bebek: Undian Nama](https://urusanku.id/alatku/undian-bebek.html): Nama jadi bebek, yang sampai duluan menang undian.
 - [Spin Angka 1-100](https://urusanku.id/alatku/spin-angka.html): Roda angka acak, dari 1-5 sampai 1-1000.
 - [Kocok Arisan Online](https://urusanku.id/alatku/kocok-arisan.html): Undi pemenang arisan dan urutan bulannya.
@@ -846,6 +866,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Jadwal Imam Tarawih](https://urusanku.id/alatku/jadwal-imam-tarawih.html): Imam, bilal, dan penceramah terbagi rata untuk 30 malam.
 - [Jadwal Takjil](https://urusanku.id/alatku/jadwal-takjil.html): Giliran penyedia takjil masjid selama Ramadan.
 - [Jadwal Petugas Jumat](https://urusanku.id/alatku/jadwal-petugas-jumat.html): Khatib, imam, muazin, dan bilal untuk setahun.
+- [Jadwal Pelayanan Gereja](https://urusanku.id/alatku/jadwal-pelayanan-gereja.html): Petugas ibadah Minggu, terbagi rata.
 - [Catatan Panitia Zakat](https://urusanku.id/alatku/panitia-zakat-fitrah.html): Catat pembayar, bagi ke penerima, cetak kuitansi dan laporan.
 
 **Tes Online**

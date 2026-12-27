@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const A = window.Alatku, h = A.h, TAU = Math.PI * 2, TENANG = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const WARNA = ['#2f6fe0', '#f2b134', '#0c8771', '#e0604c', '#8656cf', '#1f9bcf', '#d9558f', '#6a9a1f'];
+  const WARNA = ['#2f6fe0', '#f2b134', '#0a7a66', '#c9402b', '#8656cf', '#1f9bcf', '#d9558f', '#6a9a1f'];
   const terang = (w) => { const n = parseInt(w.slice(1), 16); return 0.3 * (n >> 16) + 0.59 * ((n >> 8) & 255) + 0.11 * (n & 255) > 160; };
   const baris = (t) => t.split(/\n/).map((x) => x.replace(/^\s*\d+[.)]\s+/, '').trim()).filter(Boolean);
   const jeda = (n) => new Promise((r) => setTimeout(r, n));
@@ -145,7 +145,7 @@
 
   // ---------- spin kelompok ----------
   A.register('spin-kelompok', function (root) {
-    const q = (s) => root.querySelector(s), isian = q('[data-isi]'), jml = q('[data-n]'), papan = q('[data-hasil]'), cara = A.seg(root, 'cara', () => baru()), awalan = q('[data-awalan]'); let sisa = [], K = [], ke = 0, auto = false; const WR = ['#2f6fe0', '#e0604c', '#0c8771', '#b7791f', '#8656cf', '#d9558f', '#1f9bcf', '#6a9a1f', '#5b6b84', '#c2410c'];
+    const q = (s) => root.querySelector(s), isian = q('[data-isi]'), jml = q('[data-n]'), papan = q('[data-hasil]'), cara = A.seg(root, 'cara', () => baru()), awalan = q('[data-awalan]'); let sisa = [], K = [], ke = 0, auto = false; const WR = ['#2f6fe0', '#c9402b', '#0a7a66', '#b7791f', '#8656cf', '#d9558f', '#1f9bcf', '#6a9a1f', '#5b6b84', '#c2410c'];
     const R = A.Roda(root, { sendiri: true, min: 1, tanpaSorak: true, klik: () => q('[data-putar]').click() }); const semua = () => baris(isian.value).slice(0, 200);
     function jumlahK() { const n = semua().length, v = Math.max(1, +jml.value || 2); return Math.max(1, Math.min(n || 1, cara.value === 'anggota' ? Math.ceil(n / v) : v)); }
     function baru() { auto = false; sisa = semua(); const k = jumlahK(); K = Array.from({ length: k }, () => []); ke = 0; q('[data-menang]').hidden = true; q('[data-label-n]').textContent = cara.value === 'anggota' ? 'Anggota per kelompok' : 'Jumlah kelompok'; A.simpanLokal('spin-kel', [isian.value, jml.value]); segar(); }
