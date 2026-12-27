@@ -1,6 +1,6 @@
 # Alatku
 
-652 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+689 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -167,6 +167,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Web Ucapan](https://urusanku.id/alatku/kartu-ucapan-online.html): Kirim tautan ucapan beranimasi dan bermusik.
 - [Template Video](https://urusanku.id/alatku/template-video.html): 73 template siap isi: JJ, ulang tahun, nikah, promo, tahun baru, intro.
 - [Studio Desain Gambar](https://urusanku.id/alatku/desain-gambar.html): Poster, feed, story, thumbnail, dan undangan dari 388 template.
+- [Rasio aspek](https://urusanku.id/alatku/rasio-aspek.html): 16:9, 4:5, 1:1, dan ukuran barunya.
 - [Buat Presentasi](https://urusanku.id/alatku/buat-presentasi.html): Slide untuk kantor, sekolah, sidang skripsi, dan proposal usaha.
 - [Edit PPT Online](https://urusanku.id/alatku/edit-ppt.html): Buka file PowerPoint, ubah isinya, lalu simpan lagi. Tanpa memasang apa pun.
 - [Video Tahun Baru 2027](https://urusanku.id/alatku/video-tahun-baru.html): Ucapan tahun baru, hitung mundur, dan kilas balik 2026.
@@ -330,7 +331,28 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Kalkulator**
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
+- [Olah data skripsi](https://urusanku.id/alatku/olah-data-skripsi.html): Uji statistik seperti SPSS, lengkap dengan kalimat Bab 4.
 - [Kalkulator Fisika](https://urusanku.id/alatku/kalkulator-fisika.html): 84 rumus fisika SMP dan SMA, lengkap dengan langkahnya.
+- [Uji normalitas](https://urusanku.id/alatku/uji-normalitas.html): Kolmogorov-Smirnov, Shapiro-Wilk, dan homogenitas.
+- [Uji t](https://urusanku.id/alatku/uji-t.html): Beda dua kelompok, atau sebelum dan sesudah.
+- [Regresi berganda](https://urusanku.id/alatku/regresi-berganda.html): Uji t, uji F, R Square, dan uji asumsi klasik.
+- [Uji N-Gain](https://urusanku.id/alatku/uji-n-gain.html): Peningkatan pretest ke posttest dan ujinya.
+- [Uji ANOVA](https://urusanku.id/alatku/uji-anova.html): Beda tiga kelompok atau lebih, dengan uji lanjut Tukey.
+- [Uji korelasi](https://urusanku.id/alatku/uji-korelasi.html): Pearson dan Spearman, untuk dua variabel atau lebih.
+- [Uji chi-square](https://urusanku.id/alatku/uji-chi-square.html): Kaitan dua kategori, dengan Fisher dan odds ratio.
+- [Distribusi frekuensi](https://urusanku.id/alatku/distribusi-frekuensi.html): Statistik deskriptif, tabel frekuensi, dan histogram.
+- [Laporan laba rugi](https://urusanku.id/alatku/laba-rugi.html): Untuk warung, toko, dan UMKM, siap cetak.
+- [MCB dan ukuran kabel](https://urusanku.id/alatku/mcb-dan-kabel.html): Ampere yang pas untuk daya alat atau daya PLN.
+- [Arti kode ban](https://urusanku.id/alatku/kode-ban.html): Baca ukuran ban dan bandingkan penggantinya.
+- [Ukuran celana](https://urusanku.id/alatku/ukuran-celana.html): Nomor 28 sampai 40 dalam sentimeter.
+- [Ukuran baju](https://urusanku.id/alatku/ukuran-baju.html): S, M, L, atau XL dari lingkar dada dan pinggang.
+- [Ukuran bra](https://urusanku.id/alatku/ukuran-bra.html): Nomor dan cup dari dua ukuran.
+- [Kalkulator tangga rumah](https://urusanku.id/alatku/kalkulator-tangga.html): Jumlah anak tangga, kemiringan, dan ruangnya.
+- [Langkah ke kilometer](https://urusanku.id/alatku/langkah-ke-km.html): 10.000 langkah itu berapa km dan kalori.
+- [Dana pendidikan anak](https://urusanku.id/alatku/dana-pendidikan.html): Setoran per bulan sampai anak masuk sekolah.
+- [Kalkulator dana pensiun](https://urusanku.id/alatku/dana-pensiun.html): Berapa yang harus terkumpul dan ditabung.
+- [Kebutuhan wallpaper](https://urusanku.id/alatku/kebutuhan-wallpaper.html): Berapa roll untuk satu kamar.
+- [Ukuran helm dan topi](https://urusanku.id/alatku/ukuran-helm.html): S, M, L, atau XL dari lingkar kepala.
 - [Konversi Takaran Resep](https://urusanku.id/alatku/konversi-takaran.html): Sendok makan dan cup ke gram untuk 32 bahan.
 - [Skala Resep & Loyang](https://urusanku.id/alatku/skala-resep.html): Sesuaikan semua bahan ke jumlah porsi atau ukuran loyangmu.
 - [Shio 2027 & Ciong](https://urusanku.id/alatku/shio-2027.html): Cek shiomu cocok atau ciong di tahun Kambing Api.
@@ -473,6 +495,20 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Sekolah & Guru**
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Buat grafik](https://urusanku.id/alatku/buat-grafik.html): Batang, garis, lingkaran, dan donat dari data Excel.
+- [Diagram lingkaran](https://urusanku.id/alatku/diagram-lingkaran.html): Persen dan derajatnya dihitung otomatis.
+- [Diagram batang](https://urusanku.id/alatku/diagram-batang.html): Tegak, mendatar, atau bertumpuk.
+- [Diagram garis](https://urusanku.id/alatku/diagram-garis.html): Perubahan dari waktu ke waktu.
+- [Teks upacara](https://urusanku.id/alatku/teks-upacara.html): Pancasila, UUD 1945, ikrar, proklamasi, dan doa.
+- [Pembukaan UUD 1945](https://urusanku.id/alatku/pembukaan-uud-1945.html): Teks lengkap empat alinea, siap cetak dan dihafalkan.
+- [Teks Pancasila](https://urusanku.id/alatku/teks-pancasila.html): Lima sila, lambang, dan contoh pengamalannya.
+- [Ikrar Pelajar Indonesia](https://urusanku.id/alatku/ikrar-pelajar-indonesia.html): Pengganti janji siswa menurut edaran 2026.
+- [Teks Proklamasi](https://urusanku.id/alatku/teks-proklamasi.html): Ejaan sekarang dan ejaan asli 1945.
+- [Teks Sumpah Pemuda](https://urusanku.id/alatku/teks-sumpah-pemuda.html): Tiga ikrar 28 Oktober 1928, ejaan baru dan asli.
+- [Dasadarma dan Trisatya](https://urusanku.id/alatku/dasadarma-pramuka.html): Kode kehormatan Pramuka Siaga sampai Pandega.
+- [Panca Prasetya Korpri](https://urusanku.id/alatku/panca-prasetya-korpri.html): Lima janji pegawai untuk apel dan upacara.
+- [Doa upacara](https://urusanku.id/alatku/doa-upacara.html): Senin, 17 Agustus, Hari Guru, dan apel pegawai.
+- [Huruf Braille](https://urusanku.id/alatku/huruf-braille.html): Ubah tulisan ke Braille, baca, dan cetak.
 - [Latihan UTBK SNBT](https://urusanku.id/alatku/latihan-snbt.html): 7 subtes sesuai susunan 2027, dengan pembahasan dan simulasi waktu asli.
 - [Latihan TOEFL](https://urusanku.id/alatku/latihan-toefl.html): 91 soal Structure dan Reading dengan pembahasan.
 - [Latihan 16 Tenses](https://urusanku.id/alatku/latihan-tenses.html): Rumus, pembuat kalimat, dan soal tanpa habis.
@@ -679,6 +715,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Info & Layanan**
 
 - [38 Provinsi & Ibu Kotanya](https://urusanku.id/alatku/daftar-provinsi.html): Peta, ibu kota, luas, penduduk, dan jumlah kabupatennya.
+- [Jarak antar kota](https://urusanku.id/alatku/jarak-antar-kota.html): 514 kabupaten dan kota, arah, dan beda waktu.
 - [Cuaca Hari Ini](https://urusanku.id/alatku/cuaca-hari-ini.html): Prakiraan per jam dan sembilan hari untuk 514 kota.
 - [Gempa Terkini BMKG](https://urusanku.id/alatku/gempa-terkini.html): Info gempa hari ini, petanya, dan jaraknya dari kotamu.
 - [Matahari Terbit dan Terbenam](https://urusanku.id/alatku/matahari-terbit.html): Jam terbit, terbenam, dan golden hour di 514 kota.

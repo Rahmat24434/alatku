@@ -10,6 +10,7 @@
   function isiLembar(b, S, mentah) { var o = []; for (var r = 1; r <= S.maksB; r++) { var br = []; for (var c = 1; c <= S.maksK; c++) { var s = S.sel[r * 16384 + c]; if (!s || s.v == null) { br.push(''); continue; } var g = b.gaya[s.s] || b.gaya[0]; if (!mentah) br.push(s.t === 'n' ? (/^(General|0)$/.test(g.n) ? String(+s.v.toPrecision(15)) : A.formatAngka(s.v, g.n, { lokal: 'id', d1904: b.d1904 }).s.trim()) : s.t === 'b' ? (s.v ? 'TRUE' : 'FALSE') : String(s.v && s.v.s != null ? s.v.s : s.v)); else br.push(s.t === 'n' ? (g.n && g.n !== 'General' ? { v: s.v, f: g.n } : s.v) : s.t === 'b' ? !!s.v : String(s.v && s.v.s != null ? s.v.s : s.v)); } o.push(br); } while (o.length && o[o.length - 1].every(function (x) { return x === ''; })) o.pop(); return o; }
   async function bacaTabel(f) { if (/\.(csv|tsv|txt)$/i.test(f.name)) { await A.skrip(['t-csv.js']); var t = A.bacaTeks(new Uint8Array(await f.arrayBuffer())); return A.uraiCsv(t, A.tebakPemisah(t)).map(function (r) { return r.map(function (c) { return c && c.k ? c.t : String(c); }); }); } var b = await bukaExcel(f), S = b.lembar.filter(function (x) { return !x.grafik && x.maksB; })[0]; if (!S) throw A.userError('File ini tidak berisi data.'); return isiLembar(b, S, false); }
   function kosong(r) { return r.every(function (c) { return !String(c == null ? '' : c).trim(); }); }
+  A.bacaBerkasTabel = bacaTabel; // dipakai juga oleh olah data dan pembuat grafik
 
   // ======================= EXCEL KE KONTAK =======================
   A.register('excel-ke-vcf', function (root, p) {
