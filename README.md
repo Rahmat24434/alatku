@@ -1,6 +1,6 @@
 # Alatku
 
-689 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+717 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -264,6 +264,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Stem Gitar Online](https://urusanku.id/alatku/stem-gitar.html): Setel gitar, bass, ukulele, atau biola lewat mikrofon.
 - [Drum Online](https://urusanku.id/alatku/drum-online.html): Main drum dengan jari atau keyboard, buat pola, unduh MP3.
 - [Piano Online](https://urusanku.id/alatku/piano-online.html): Main piano dari keyboard atau layar sentuh, dengan do re mi.
+- [Angklung online](https://urusanku.id/alatku/angklung-online.html): Tahan untuk menggoyang, 15 nada dengan not angka.
+- [Gamelan online](https://urusanku.id/alatku/gamelan-online.html): Saron, bonang, dan gong, slendro atau pelog.
+- [Kalimba online](https://urusanku.id/alatku/kalimba-online.html): 17 kunci dengan not angka dan lagu latihan.
+- [Cek BPM lagu](https://urusanku.id/alatku/cek-bpm-lagu.html): Tempo dan nada dasar dari file lagu.
 - [Kompres MP3](https://urusanku.id/alatku/kompres-mp3.html): Perkecil ukuran lagu atau rekaman, bisa sampai target MB.
 - [Rekam Suara](https://urusanku.id/alatku/rekam-suara.html): Perekam suara online, simpan MP3 atau WAV.
 - [Rekam Layar](https://urusanku.id/alatku/rekam-layar.html): Rekam layar laptop dengan suara, hasilnya MP4.
@@ -292,6 +296,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kumpulan Prompt ChatGPT](https://urusanku.id/alatku/prompt-chatgpt.html): 34 prompt siap isi untuk guru, skripsi, jualan, dan kerja.
 - [Kumpulan & Pembuat Pantun](https://urusanku.id/alatku/kumpulan-pantun.html): Lucu, nasihat, gombal, pembuka acara, dan buatan sendiri.
 - [Tulisan Aesthetic](https://urusanku.id/alatku/huruf-aesthetic.html): 34 gaya huruf unik untuk bio IG, status WA, dan TikTok.
+- [Kaomoji](https://urusanku.id/alatku/kaomoji.html): 189 emoticon Jepang, ketuk untuk menyalin.
+- [Tulisan glitch](https://urusanku.id/alatku/teks-zalgo.html): Teks zalgo seram dengan tanda bertumpuk.
+- [ASCII art](https://urusanku.id/alatku/ascii-art.html): Gambar dari huruf, dari tulisan atau foto.
 - [Ucapan Tahun Baru 2027](https://urusanku.id/alatku/ucapan-tahun-baru.html): Siap salin untuk keluarga, teman, pacar, dan pelanggan.
 - [Kumpulan Ucapan](https://urusanku.id/alatku/kumpulan-ucapan.html): Wisuda, kelahiran, terima kasih, maaf, dan semangat.
 - [Ucapan Ulang Tahun](https://urusanku.id/alatku/ucapan-ulang-tahun.html): Untuk teman, pacar, orang tua, anak, dan atasan.
@@ -342,6 +349,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Uji chi-square](https://urusanku.id/alatku/uji-chi-square.html): Kaitan dua kategori, dengan Fisher dan odds ratio.
 - [Distribusi frekuensi](https://urusanku.id/alatku/distribusi-frekuensi.html): Statistik deskriptif, tabel frekuensi, dan histogram.
 - [Laporan laba rugi](https://urusanku.id/alatku/laba-rugi.html): Untuk warung, toko, dan UMKM, siap cetak.
+- [PPh final UMKM](https://urusanku.id/alatku/pph-final-umkm.html): Tarif 0,5% menurut PP 20 Tahun 2026.
+- [Cek kolesterol](https://urusanku.id/alatku/cek-kolesterol.html): Arti angka total, LDL, HDL, dan trigliserida.
+- [Cek asam urat](https://urusanku.id/alatku/cek-asam-urat.html): Angka normal pria dan wanita, serta pantangannya.
 - [MCB dan ukuran kabel](https://urusanku.id/alatku/mcb-dan-kabel.html): Ampere yang pas untuk daya alat atau daya PLN.
 - [Arti kode ban](https://urusanku.id/alatku/kode-ban.html): Baca ukuran ban dan bandingkan penggantinya.
 - [Ukuran celana](https://urusanku.id/alatku/ukuran-celana.html): Nomor 28 sampai 40 dalam sentimeter.
@@ -509,6 +519,14 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Panca Prasetya Korpri](https://urusanku.id/alatku/panca-prasetya-korpri.html): Lima janji pegawai untuk apel dan upacara.
 - [Doa upacara](https://urusanku.id/alatku/doa-upacara.html): Senin, 17 Agustus, Hari Guru, dan apel pegawai.
 - [Huruf Braille](https://urusanku.id/alatku/huruf-braille.html): Ubah tulisan ke Braille, baca, dan cetak.
+- [Tata surya](https://urusanku.id/alatku/tata-surya.html): Letak planet hari ini, urutan, dan faktanya.
+- [Negara di dunia](https://urusanku.id/alatku/negara-di-dunia.html): 195 negara, ibu kota, mata uang, dan bahasanya.
+- [Negara ASEAN](https://urusanku.id/alatku/negara-asean.html): 11 anggota, ibu kota, dan mata uangnya.
+- [Negara di Asia](https://urusanku.id/alatku/negara-asia.html): 48 negara dengan ibu kota dan mata uangnya.
+- [Negara di Eropa](https://urusanku.id/alatku/negara-eropa.html): 44 negara dengan ibu kota dan mata uangnya.
+- [Negara di Afrika](https://urusanku.id/alatku/negara-afrika.html): 54 negara dengan ibu kota dan mata uangnya.
+- [Negara di Amerika](https://urusanku.id/alatku/negara-amerika.html): 35 negara dari Kanada sampai Cile.
+- [Negara di Oseania](https://urusanku.id/alatku/negara-oseania.html): 14 negara di Pasifik dan Australia.
 - [Latihan UTBK SNBT](https://urusanku.id/alatku/latihan-snbt.html): 7 subtes sesuai susunan 2027, dengan pembahasan dan simulasi waktu asli.
 - [Latihan TOEFL](https://urusanku.id/alatku/latihan-toefl.html): 91 soal Structure dan Reading dengan pembahasan.
 - [Latihan 16 Tenses](https://urusanku.id/alatku/latihan-tenses.html): Rumus, pembuat kalimat, dan soal tanpa habis.
@@ -667,6 +685,16 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Doa & Ibadah**
 
 - [Doa Harian](https://urusanku.id/alatku/doa-harian.html): 70 doa: Arab, latin, arti, dan sumbernya.
+- [Tulisan Arab](https://urusanku.id/alatku/tulisan-arab.html): 72 ucapan Islami, tinggal salin.
+- [Tulisan Arab bismillah](https://urusanku.id/alatku/tulisan-arab-bismillah.html): Basmalah berharakat, satu huruf ﷽, dan PNG.
+- [Tulisan Arab assalamualaikum](https://urusanku.id/alatku/tulisan-arab-assalamualaikum.html): Salam lengkap dan jawabannya.
+- [Tulisan Arab insyaallah](https://urusanku.id/alatku/tulisan-arab-insyaallah.html): Penulisan yang benar dan artinya.
+- [Barakallah fii umrik](https://urusanku.id/alatku/tulisan-arab-barakallah-fii-umrik.html): Tulisan Arab, untuk laki-laki dan perempuan.
+- [Jazakallah khairan](https://urusanku.id/alatku/tulisan-arab-jazakallah.html): Tulisan Arab, bentuk perempuan, dan jawabannya.
+- [Tulisan Arab innalillahi](https://urusanku.id/alatku/tulisan-arab-innalillahi.html): Ucapan duka dan doa untuk yang meninggal.
+- [Tulisan Arab masyaallah](https://urusanku.id/alatku/tulisan-arab-masyaallah.html): Masyaallah tabarakallah dan bedanya dengan subhanallah.
+- [Tulisan Arab alhamdulillah](https://urusanku.id/alatku/tulisan-arab-alhamdulillah.html): Alhamdulillahi rabbil alamin dan doa bersin.
+- [Syafakallah dan syafakillah](https://urusanku.id/alatku/tulisan-arab-syafakallah.html): Doa untuk orang sakit, laki-laki dan perempuan.
 - [Bacaan Sholat Lengkap](https://urusanku.id/alatku/bacaan-sholat.html): Dari niat sampai salam, urut dengan artinya.
 - [Dzikir Setelah Sholat](https://urusanku.id/alatku/dzikir-setelah-sholat.html): Urut dengan penghitung 33 kali yang tinggal diketuk.
 - [Dzikir Pagi dan Petang](https://urusanku.id/alatku/dzikir-pagi-petang.html): Al-Ma'tsurat ringkas dengan penghitung dan arti.
