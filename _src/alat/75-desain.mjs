@@ -104,11 +104,11 @@ export default [
     terkait: ['desain-gambar', 'buat-spanduk', 'buat-undangan', 'daftar-menu', 'qr-code'],
   }),
   alat({
-    id: 'buat-undangan', ikon: 'mail', name: 'Undangan Digital', short: 'Pernikahan, aqiqah, syukuran, ulang tahun, buka bersama.', kata: 'undangan digital gratis undangan online pernikahan undangan aqiqah tasyakuran khitanan ulang tahun anak buka bersama undangan wa gambar template undangan bisa diedit undangan rapat',
-    title: 'Undangan Digital Gratis: Nikah, Aqiqah, Ulang Tahun', desc: 'Buat undangan bergambar untuk pernikahan, aqiqah, syukuran, ulang tahun, dan buka bersama. Nama tamu bisa diisi massal dari Excel. Tanpa watermark.',
+    id: 'buat-undangan', ikon: 'mail', name: 'Kartu Undangan Bergambar', short: 'Undangan JPG atau PDF untuk WhatsApp dan cetak.', kata: 'kartu undangan gambar undangan digital gratis undangan online pernikahan undangan aqiqah tasyakuran khitanan ulang tahun anak buka bersama undangan wa gambar template undangan bisa diedit undangan rapat',
+    title: 'Buat Kartu Undangan Online: Nikah, Aqiqah, Ulang Tahun', desc: 'Buat undangan bergambar untuk pernikahan, aqiqah, syukuran, ulang tahun, dan buka bersama. Nama tamu bisa diisi massal dari Excel. Tanpa watermark.',
     atur: { kat: 'undangan', panel: 'templat' }, panel: panel('buat-undangan', { uk: ['story', 'feed', 'a5', 'kotak'] }),
     how: ['Pilih template undangan, lalu ganti nama, tanggal, dan tempatnya.', 'Supaya tiap tamu dapat undangan bernama, tulis <strong>{nama}</strong>, buka <strong>Isi massal</strong>, dan tempel daftar tamunya.', 'Simpan sebagai gambar untuk WhatsApp, atau PDF untuk dicetak.'],
-    faq: [['Bagaimana memasukkan peta lokasi?', 'Salin tautan Google Maps lokasinya, pilih <strong>Kode QR</strong> di studio, tempel tautannya. Tamu tinggal memindai kode itu.'], ['Berapa tamu sekali jalan?', 'Sampai 500 nama. Untuk tamu lebih banyak, bagi dua daftarnya.'], ['Ukuran yang pas untuk WhatsApp?', '1080 × 1920 kalau mau memenuhi layar HP, atau 1080 × 1350 supaya tidak terpotong di pratinjau chat.'], WM, LANJUT, PRIV],
+    faq: [['Ada yang berupa halaman web dengan musik dan peta?', 'Ada. Buka <a href="/undangan/">undangan digital</a>. Setiap tamu mendapat tautan dengan namanya sendiri dan bisa mengonfirmasi kehadiran lewat WhatsApp.'], ['Bagaimana memasukkan peta lokasi?', 'Salin tautan Google Maps lokasinya, pilih <strong>Kode QR</strong> di studio, tempel tautannya. Tamu tinggal memindai kode itu.'], ['Berapa tamu sekali jalan?', 'Sampai 500 nama. Untuk tamu lebih banyak, bagi dua daftarnya.'], ['Ukuran yang pas untuk WhatsApp?', '1080 × 1920 kalau mau memenuhi layar HP, atau 1080 × 1350 supaya tidak terpotong di pratinjau chat.'], WM, LANJUT, PRIV],
     terkait: ['desain-gambar', 'kartu-ucapan', 'edit-video', 'link-wa', 'qr-code'],
   }),
   alat({

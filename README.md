@@ -1,6 +1,6 @@
 # Alatku
 
-589 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+597 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -201,7 +201,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Quotes Gambar](https://urusanku.id/alatku/buat-quotes.html): Kata-kata bijak jadi gambar yang siap diposting.
 - [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
 - [Kartu Ucapan Digital](https://urusanku.id/alatku/kartu-ucapan.html): Lebaran, Ramadan, Natal, ulang tahun, wisuda, dan duka cita.
-- [Undangan Digital](https://urusanku.id/alatku/buat-undangan.html): Pernikahan, aqiqah, syukuran, ulang tahun, buka bersama.
+- [Kartu Undangan Bergambar](https://urusanku.id/alatku/buat-undangan.html): Undangan JPG atau PDF untuk WhatsApp dan cetak.
 - [Sertifikat Massal](https://urusanku.id/alatku/buat-sertifikat.html): Satu desain, ratusan nama dari Excel, jadi satu PDF.
 - [Daftar Menu & Harga](https://urusanku.id/alatku/daftar-menu.html): Menu warung, kafe, laundry, salon, siap cetak.
 - [Template Story](https://urusanku.id/alatku/template-story.html): Story Instagram, WhatsApp, dan TikTok ukuran 9:16.
@@ -449,6 +449,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 - [Kalkulator Cinta](https://urusanku.id/alatku/kalkulator-cinta.html): Permainan huruf dari dua nama, hanya untuk seru-seruan.
 - [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
+- [Menu Sahur dan Buka 30 Hari](https://urusanku.id/alatku/menu-buka-puasa.html): Menu sebulan tanpa mengulang, lengkap dengan belanjaannya.
+- [Masak Apa Hari Ini](https://urusanku.id/alatku/menu-masakan.html): Ide masakan rumahan, resep ringkas, dan daftar belanja.
 
 **Sekolah & Guru**
 
@@ -486,6 +488,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Jadwal Piket & Daftar Hadir](https://urusanku.id/alatku/jadwal-piket.html): Template piket kelas, absen, dan planner yang lucu.
 - [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
 - [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
+- [Buku Kegiatan Ramadan](https://urusanku.id/alatku/buku-ramadan.html): Catatan ibadah, tadarus, dan ceramah untuk siswa TK sampai SMA.
 
 **Undian & Acak**
 
@@ -575,6 +578,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Konversi Zona Waktu](https://urusanku.id/alatku/konversi-zona-waktu.html): Ubah jam WIB ke WITA, KST, EST, dan lainnya.
 - [Pomodoro Timer](https://urusanku.id/alatku/pomodoro.html): Fokus 25 menit, istirahat 5 menit.
 - [Metronom Online](https://urusanku.id/alatku/metronom.html): Ketukan 20 sampai 300 BPM untuk latihan musik.
+- [Jadwal Ronda](https://urusanku.id/alatku/jadwal-ronda.html): Regu ronda tetap tiap hari atau bergilir tiap malam.
 
 **Doa & Ibadah**
 
@@ -584,6 +588,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Dzikir Pagi dan Petang](https://urusanku.id/alatku/dzikir-pagi-petang.html): Al-Ma'tsurat ringkas dengan penghitung dan arti.
 - [Asmaul Husna](https://urusanku.id/alatku/asmaul-husna.html): 99 nama Allah, artinya, kartu hafalan, dan kuis.
 - [Tasbih Digital](https://urusanku.id/alatku/tasbih-digital.html): Penghitung zikir 33, 99, atau 100 dengan getar.
+- [Jadwal Imam Tarawih](https://urusanku.id/alatku/jadwal-imam-tarawih.html): Imam, bilal, dan penceramah terbagi rata untuk 30 malam.
+- [Jadwal Takjil](https://urusanku.id/alatku/jadwal-takjil.html): Giliran penyedia takjil masjid selama Ramadan.
+- [Jadwal Petugas Jumat](https://urusanku.id/alatku/jadwal-petugas-jumat.html): Khatib, imam, muazin, dan bilal untuk setahun.
+- [Catatan Panitia Zakat](https://urusanku.id/alatku/panitia-zakat-fitrah.html): Catat pembayar, bagi ke penerima, cetak kuitansi dan laporan.
 
 **Tes Online**
 
