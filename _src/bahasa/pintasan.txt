@@ -1,0 +1,214 @@
+@ windows|Windows
+# Dasar
+Ctrl C|Menyalin
+Ctrl X|Memotong
+Ctrl V|Menempel
+Win V|Membuka riwayat papan klip
+Ctrl Z|Membatalkan tindakan terakhir
+Ctrl Y|Mengulangi tindakan yang dibatalkan
+Ctrl A|Memilih semua
+F2|Mengganti nama berkas
+Ctrl Shift N|Membuat folder baru
+Alt Enter|Melihat properti berkas
+Delete|Memindahkan ke Recycle Bin
+Shift Delete|Menghapus permanen
+Win .|Membuka panel emoji
+# Jendela
+Alt Tab|Pindah ke aplikasi lain
+Win Tab|Melihat semua jendela
+Alt F4|Menutup aplikasi
+Win D|Menampilkan atau menyembunyikan desktop
+Win M|Mengecilkan semua jendela
+Win ↑|Memperbesar jendela sampai penuh
+Win ↓|Mengecilkan jendela
+Win ←|Menempelkan jendela ke sisi kiri
+Win →|Menempelkan jendela ke sisi kanan
+Win Ctrl D|Membuat desktop virtual baru
+Win Ctrl →|Pindah ke desktop virtual berikutnya
+# Layar
+Win Shift S|Memotong sebagian layar
+Win PrtScn|Menyimpan tangkapan seluruh layar
+Win P|Memilih tampilan proyektor
+Win +|Membuka kaca pembesar
+Win Alt R|Merekam layar aplikasi
+Win L|Mengunci layar
+# Sistem
+Win E|Membuka File Explorer
+Win I|Membuka Pengaturan
+Win R|Membuka kotak Jalankan
+Win S|Mencari aplikasi dan berkas
+Win X|Membuka menu cepat
+Win H|Mengetik dengan suara
+Win K|Menyambungkan layar atau speaker nirkabel
+Win 1|Membuka aplikasi pertama di taskbar
+Ctrl Shift Esc|Membuka Task Manager
+Ctrl Alt Del|Membuka layar keamanan
+@ word|Word
+# Berkas
+Ctrl N|Membuat dokumen baru
+Ctrl O|Membuka dokumen
+Ctrl S|Menyimpan
+F12|Menyimpan dengan nama lain
+Ctrl P|Mencetak
+Ctrl W|Menutup dokumen
+# Huruf
+Ctrl B|Menebalkan
+Ctrl I|Memiringkan
+Ctrl U|Menggarisbawahi
+Ctrl ]|Memperbesar huruf satu poin
+Ctrl [|Memperkecil huruf satu poin
+Shift F3|Mengubah huruf besar dan kecil
+Ctrl =|Menulis di bawah garis (subscript)
+Ctrl Shift +|Menulis di atas garis (superscript)
+Ctrl D|Membuka pengaturan huruf
+Ctrl Space|Menghapus format huruf
+# Paragraf
+Ctrl L|Rata kiri
+Ctrl E|Rata tengah
+Ctrl R|Rata kanan
+Ctrl J|Rata kiri dan kanan
+Ctrl 1|Spasi baris 1
+Ctrl 5|Spasi baris 1,5
+Ctrl 2|Spasi baris 2
+Ctrl M|Menambah inden kiri
+Ctrl T|Inden menggantung, untuk daftar pustaka
+Ctrl Shift L|Membuat daftar berbutir
+Ctrl Alt 1|Memakai gaya Heading 1
+Ctrl Alt 2|Memakai gaya Heading 2
+Ctrl Shift N|Kembali ke gaya Normal
+Ctrl Q|Menghapus format paragraf
+# Menyisipkan
+Ctrl Enter|Pindah ke halaman baru
+Shift Enter|Baris baru tanpa paragraf baru
+Ctrl K|Menyisipkan tautan
+Ctrl Alt F|Menyisipkan catatan kaki
+Ctrl Alt M|Menambahkan komentar
+Alt Shift D|Menyisipkan tanggal
+Alt =|Menulis persamaan matematika
+F9|Memperbarui daftar isi
+# Berpindah dan mencari
+Ctrl Home|Ke awal dokumen
+Ctrl End|Ke akhir dokumen
+Ctrl →|Melompat satu kata
+Ctrl Shift →|Memilih per kata
+Shift F5|Kembali ke tempat terakhir mengedit
+Ctrl F|Mencari
+Ctrl H|Mencari dan mengganti
+Ctrl G|Pergi ke halaman tertentu
+F7|Memeriksa ejaan
+F4|Mengulangi tindakan terakhir
+Ctrl Shift E|Menyalakan lacak perubahan
+@ excel|Excel
+# Mengisi sel
+F2|Mengedit isi sel
+Alt Enter|Baris baru di dalam sel
+Ctrl Enter|Mengisi semua sel yang dipilih sekaligus
+Ctrl D|Menyalin sel di atasnya ke bawah
+Ctrl R|Menyalin sel di kirinya ke kanan
+Ctrl E|Mengisi otomatis mengikuti pola (Flash Fill)
+Ctrl ;|Menulis tanggal hari ini
+Ctrl Shift ;|Menulis jam sekarang
+Ctrl Alt V|Menempel khusus, misalnya hanya nilainya
+Ctrl Shift +|Menyisipkan baris atau kolom
+Ctrl -|Menghapus baris atau kolom
+Shift F2|Menambahkan catatan sel
+# Rumus
+Alt =|Menjumlahkan otomatis
+F4|Mengunci sel dengan tanda dolar
+Ctrl `|Menampilkan semua rumus
+Shift F3|Menyisipkan fungsi
+F9|Menghitung ulang
+Ctrl Shift Enter|Memasukkan rumus array
+Ctrl Shift U|Melebarkan bilah rumus
+# Berpindah dan memilih
+Ctrl ↓|Melompat ke ujung bawah data
+Ctrl Shift ↓|Memilih sampai ujung bawah data
+Ctrl Home|Ke sel A1
+Ctrl End|Ke sel terakhir yang terisi
+Ctrl Space|Memilih satu kolom
+Shift Space|Memilih satu baris
+Ctrl Backspace|Kembali ke sel yang aktif
+Ctrl PgDn|Pindah ke sheet berikutnya
+Ctrl PgUp|Pindah ke sheet sebelumnya
+Shift F11|Membuat sheet baru
+# Format
+Ctrl 1|Membuka format sel
+Ctrl Shift 1|Format angka dengan pemisah ribuan
+Ctrl Shift 3|Format tanggal
+Ctrl Shift 4|Format mata uang
+Ctrl Shift 5|Format persen
+Ctrl Shift 7|Memberi garis tepi luar
+Ctrl 5|Mencoret tulisan
+# Data
+Ctrl Shift L|Menyalakan atau mematikan filter
+Alt ↓|Membuka pilihan filter
+Ctrl T|Mengubah data menjadi tabel
+Ctrl 9|Menyembunyikan baris
+Ctrl 0|Menyembunyikan kolom
+Ctrl Shift 9|Menampilkan baris yang disembunyikan
+Alt Shift →|Mengelompokkan baris atau kolom
+Alt F1|Membuat grafik di sheet yang sama
+F11|Membuat grafik di sheet baru
+Ctrl F1|Menyembunyikan pita menu
+@ powerpoint|PowerPoint
+# Membuat slide
+Ctrl M|Menambah slide baru
+Ctrl D|Menggandakan objek atau slide
+Ctrl G|Mengelompokkan objek
+Ctrl Shift G|Memisahkan kelompok objek
+Ctrl Shift C|Menyalin format objek
+Ctrl Shift V|Menempelkan format objek
+Ctrl ]|Memperbesar huruf
+Ctrl [|Memperkecil huruf
+Alt F9|Menampilkan garis panduan
+Shift F9|Menampilkan garis kisi
+Ctrl K|Menyisipkan tautan
+F12|Menyimpan dengan nama lain
+# Saat presentasi
+F5|Mulai presentasi dari awal
+Shift F5|Mulai dari slide yang sedang dibuka
+Alt F5|Membuka tampilan pembicara
+N|Slide berikutnya
+P|Slide sebelumnya
+B|Layar hitam sementara
+W|Layar putih sementara
+Ctrl L|Penunjuk laser
+Ctrl P|Pena untuk mencoret slide
+E|Menghapus semua coretan
+Ctrl A|Mengembalikan penunjuk panah
+Ctrl H|Menyembunyikan penunjuk
+Esc|Mengakhiri presentasi
+@ chrome|Chrome
+# Tab
+Ctrl T|Membuka tab baru
+Ctrl W|Menutup tab
+Ctrl Shift T|Membuka lagi tab yang baru ditutup
+Ctrl Tab|Pindah ke tab berikutnya
+Ctrl Shift Tab|Pindah ke tab sebelumnya
+Ctrl 1|Pindah ke tab pertama
+Ctrl 9|Pindah ke tab terakhir
+Ctrl Shift A|Mencari tab yang terbuka
+Ctrl N|Membuka jendela baru
+Ctrl Shift N|Membuka jendela penyamaran
+# Halaman
+Ctrl R|Memuat ulang halaman
+Ctrl Shift R|Memuat ulang tanpa simpanan lama
+Ctrl F|Mencari kata di halaman
+Ctrl P|Mencetak atau menyimpan sebagai PDF
+Ctrl S|Menyimpan halaman
+Ctrl D|Menyimpan ke markah
+Ctrl +|Memperbesar tampilan
+Ctrl -|Memperkecil tampilan
+Ctrl 0|Mengembalikan ukuran 100%
+F11|Layar penuh
+Alt ←|Kembali ke halaman sebelumnya
+Alt →|Maju ke halaman berikutnya
+# Lainnya
+Ctrl L|Menuju bilah alamat
+Ctrl H|Membuka riwayat
+Ctrl J|Membuka daftar unduhan
+Ctrl Shift B|Menampilkan bilah markah
+Ctrl Shift Del|Menghapus data penjelajahan
+Shift Esc|Melihat tab yang memakai banyak memori
+Ctrl U|Melihat kode sumber halaman
+F12|Membuka alat pengembang

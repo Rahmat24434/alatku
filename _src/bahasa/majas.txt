@@ -1,0 +1,43 @@
+# Perbandingan
+Metafora|Membandingkan dua hal secara langsung, tanpa kata seperti atau bagai.|Perpustakaan adalah gudang ilmu.|Raja siang mulai menampakkan sinarnya.|Dia bintang kelas di sekolah kami.
+Simile|Membandingkan dua hal dengan kata seperti, bagai, laksana, atau ibarat.|Larinya cepat bagai kijang.|Wajah mereka mirip seperti pinang dibelah dua.|Semangatnya laksana api yang tidak pernah padam.
+Personifikasi|Membuat benda mati atau hewan seolah-olah berbuat seperti manusia.|Angin malam berbisik di telingaku.|Ombak berkejaran ke tepi pantai.|Jam dinding itu terus memelototiku.
+Depersonifikasi|Menyamakan manusia dengan benda.|Dia mematung mendengar kabar itu.|Kalau kamu bunga, aku tangkainya.
+Alegori|Kiasan panjang yang menggambarkan satu hal dengan hal lain secara utuh.|Hidup ini seperti berlayar. Kadang laut tenang, kadang badai datang, dan kita harus terus memegang kemudi.
+Metonimia|Menyebut benda dengan merek, nama pembuat, atau ciri yang melekat padanya.|Paman datang dari Solo naik Kijang.|Ayah berangkat ke Medan naik Garuda.
+Sinekdoke pars pro toto|Menyebut sebagian untuk mewakili keseluruhan.|Sudah seminggu dia tidak kelihatan batang hidungnya.|Setiap kepala membayar iuran sepuluh ribu rupiah.
+Sinekdoke totum pro parte|Menyebut keseluruhan untuk mewakili sebagian.|Indonesia meraih medali emas bulu tangkis.|Kampung kami menjuarai lomba gerak jalan.
+Eufemisme|Mengganti kata yang kasar atau tabu dengan kata yang lebih halus.|Kakeknya sudah berpulang tadi malam.|Permisi, di mana letak kamar kecil?|Perusahaan itu merumahkan sebagian karyawannya.
+Alusio|Menyinggung tokoh, peristiwa, atau ungkapan yang sudah dikenal umum.|Pekerjaan itu diminta selesai cepat, seperti membangun candi dalam semalam.|Dia menjadi Kartini bagi anak-anak di desanya.
+Antonomasia|Menyebut orang dengan gelar atau ciri khasnya.|Si Jangkung terpilih menjadi kapten tim.|Sang Proklamator dimakamkan di Blitar.
+Simbolik|Memakai benda atau hewan sebagai lambang.|Rentenir itu lintah darat yang mengisap warga miskin.|Merpati putih dilepas sebagai tanda perdamaian.
+# Pertentangan
+Hiperbola|Melebih-lebihkan sesuatu.|Suaranya menggelegar membelah langit.|Harga cabai mencekik leher.|Tugasnya menumpuk setinggi gunung.
+Litotes|Merendahkan diri, padahal kenyataannya tidak begitu.|Silakan mampir ke gubuk kami.|Terimalah hadiah yang tidak seberapa ini.
+Paradoks|Dua hal yang tampak bertentangan, tetapi keduanya benar.|Dia merasa sepi di tengah keramaian.|Hartanya melimpah, tetapi hatinya miskin.
+Antitesis|Memakai pasangan kata yang berlawanan arti.|Tua muda, kaya miskin, semua datang ke lapangan.|Besar kecilnya hasil bergantung pada usahamu.
+Oksimoron|Menggabungkan kata yang berlawanan dalam satu frasa.|Perpisahan itu manis sekaligus pahit.|Terjadi keributan yang sunyi di ruang ujian.
+Kontradiksi interminis|Pernyataan yang disangkal oleh pengecualiannya sendiri.|Semua peserta sudah hadir, kecuali Rudi.|Toko itu buka setiap hari, selain hari Minggu.
+# Sindiran
+Ironi|Menyindir halus dengan mengatakan kebalikannya.|Rapi sekali kamarmu, sampai aku sulit mencari tempat duduk.|Cepat sekali kamu datang, acaranya baru saja selesai.
+Sinisme|Menyindir secara langsung dengan nada mencemooh.|Untuk apa kamu belajar kalau akhirnya tetap menyontek?|Kamu kan sudah merasa paling pintar, kerjakan saja sendiri.
+Sarkasme|Menyindir dengan kata-kata kasar yang menyakitkan.|Dasar tidak tahu malu!|Di mana otakmu waktu mengerjakan ini?
+Satire|Mengkritik keadaan dengan menertawakannya.|Jalan di kampung kami istimewa, bisa sekalian untuk beternak lele.
+Inuendo|Menyindir dengan mengecilkan kenyataan.|Dia lulus dengan sedikit bantuan dari kertas kecil di sakunya.
+# Penegasan
+Repetisi|Mengulang kata yang sama untuk menegaskan.|Belajar, belajar, dan belajar, itulah kunci keberhasilannya.|Dia pergi, pergi jauh, pergi tanpa pamit.
+Anafora|Mengulang kata yang sama di awal kalimat atau baris.|Kita harus jujur. Kita harus disiplin. Kita harus peduli.
+Epifora|Mengulang kata yang sama di akhir kalimat atau baris.|Kalau kamu butuh, aku datang. Kalau kamu susah, aku datang.
+Pleonasme|Menambahkan keterangan yang sebenarnya tidak perlu.|Semua siswa maju ke depan.|Saya melihatnya dengan mata kepala saya sendiri.|Silakan naik ke atas.
+Tautologi|Mengulang gagasan yang sama dengan kata yang searti.|Kejadian itu tidak kami inginkan dan tidak kami harapkan.|Hidupnya aman, damai, dan tenteram.
+Klimaks|Menyebut hal secara berurutan dari yang kecil ke yang besar.|Dari lurah, camat, bupati, sampai gubernur hadir di acara itu.
+Antiklimaks|Menyebut hal secara berurutan dari yang besar ke yang kecil.|Dari kota, kecamatan, desa, sampai pelosok dusun ikut merayakan.
+Retorika|Bertanya tanpa membutuhkan jawaban.|Siapa yang tidak ingin hidup bahagia?|Mana mungkin matahari terbit dari barat?
+Elipsis|Menghilangkan bagian kalimat yang sudah dimengerti.|Aku sudah makan. Kamu?|Ayo, ke lapangan!
+Asindeton|Menyebut beberapa hal tanpa kata penghubung.|Buku, pensil, penghapus, penggaris berserakan di meja.
+Polisindeton|Menyebut beberapa hal dengan kata penghubung berulang-ulang.|Dia mengambil buku dan pensil dan penggaris dan tasnya, lalu pergi.
+Inversi|Mendahulukan predikat sebelum subjek.|Besar sekali rumahnya.|Indah benar pemandangan di sini.
+Interupsi|Menyisipkan keterangan di tengah kalimat.|Andi, sahabatku sejak kecil, akan menikah bulan depan.
+Koreksio|Menyebut sesuatu, lalu langsung membetulkannya.|Dia adikku, eh, maksudku kakakku.|Acaranya hari Sabtu, bukan, hari Minggu.
+Aliterasi|Mengulang bunyi konsonan yang sama.|Burung biru berbulu bagus bertengger di bambu.
+Asonansi|Mengulang bunyi vokal yang sama.|Muka muda penuh luka, lupa duka lama.

@@ -1,0 +1,19 @@
+@ Kognitif|Pengetahuan dan cara berpikir
+C1|Mengingat|LOTS|menyebutkan, mengidentifikasi, mendefinisikan, menghafal, menamai, mendaftar, mengurutkan, mencocokkan, menjodohkan, mengenali, menunjukkan, menuliskan, mengutip, mencatat, melabeli, mengulang, menyatakan, melafalkan, membaca, menggarisbawahi, menandai, memilih, menirukan
+C2|Memahami|LOTS|menjelaskan, menguraikan, mencontohkan, menerangkan, merangkum, meringkas, mengklasifikasikan, menafsirkan, menceritakan kembali, mengemukakan, membedakan, memperkirakan, menggolongkan, mengartikan, mendiskusikan, menerjemahkan, memprediksi, mengilustrasikan, memaparkan, menggambarkan, menyadur, menyimpulkan
+C3|Menerapkan|LOTS|menggunakan, menerapkan, menghitung, melaksanakan, melakukan, mendemonstrasikan, menentukan, menyelesaikan, memecahkan, mengoperasikan, mempraktikkan, menyesuaikan, melengkapi, menemukan, membuktikan, menyimulasikan, menjalankan, mengukur, menjadwalkan, memproses, mengerjakan, mengonversi
+C4|Menganalisis|HOTS|menganalisis, mengorganisasikan, memerinci, menelaah, mendiagnosis, memilah, menghubungkan, mendeteksi, membagankan, menyeleksi, mengorelasikan, menelusuri, memetakan, mengaitkan, menyelidiki, membandingkan, mempertentangkan, mengategorikan, menemukan pola, mengkaji, mengurai, membongkar, meneliti
+C5|Mengevaluasi|HOTS|menilai, mengkritik, mempertahankan, memutuskan, memberi argumentasi, merekomendasikan, memvalidasi, membenarkan, menyanggah, memproyeksikan, memeriksa, mempertimbangkan, mengoreksi, menguji, membobotkan, meresensi, menyarankan, memprioritaskan, mengevaluasi, mengukuhkan, membuktikan kebenaran, menafsirkan ulang
+C6|Mencipta|HOTS|merancang, menyusun, menciptakan, mengembangkan, merumuskan, memproduksi, membangun, merencanakan, mengombinasikan, mengarang, membuat, mendesain, menggabungkan, merekonstruksi, memodifikasi, menampilkan, menghasilkan, mengkreasikan, menulis, memadukan, merakit, menggubah, menyiapkan
+@ Afektif|Sikap dan nilai
+A1|Menerima||mengikuti, mendengarkan, menyimak, memperhatikan, mempertanyakan, menghadiri, mematuhi, menerima, meminati, menganut, memilih
+A2|Menanggapi||menjawab, membantu, mengajukan, menyambut, mendukung, menyetujui, menampilkan, melaporkan, berpartisipasi, mendiskusikan, menaati, menolong, menyampaikan pendapat, berlatih
+A3|Menghargai||menghargai, menghormati, meyakini, mengusulkan, memprakarsai, mengundang, menekankan, menyumbang, menunjukkan kepedulian, mengutamakan, memperjelas, membedakan sikap, bekerja sama
+A4|Mengelola||menata, mempertahankan sikap, memadukan nilai, mengelola, menegosiasikan, merembuk, mengatur, mengintegrasikan, membentuk pendapat, menyelaraskan, bertanggung jawab
+A5|Menghayati||membiasakan, menjadi teladan, melayani, memengaruhi, menunjukkan kemandirian, membuktikan sikap, mengubah perilaku, konsisten menerapkan, mengamalkan, berperilaku jujur
+@ Psikomotor|Keterampilan gerak dan praktik
+P1|Meniru||menirukan gerakan, menyalin, mencontoh, mengikuti langkah, mengulangi, menyesuaikan posisi, mengatur alat, mengumpulkan bahan, menimbang, membersihkan, memosisikan
+P2|Memanipulasi||membuat kembali, memperbaiki, melatih, mengisi, menempatkan, memasang, mencampur, memotong, memindahkan, merawat, menyetel, mereparasi, melakukan sesuai petunjuk
+P3|Presisi||menyempurnakan, mengalibrasi, mengendalikan, memutar, menggantikan, menarik, mendorong, mengemas, membungkus, mengoperasikan dengan tepat, memproduksi, menunjukkan ketelitian
+P4|Artikulasi||mengoordinasikan gerakan, menggabungkan gerakan, beradaptasi, membentuk, menyeketsa, mempertajam, menyetir, menyambung, menjahit, menempel, memadankan, mengembangkan gerakan
+P5|Naturalisasi||memainkan, memperagakan dengan luwes, mengelola pekerjaan, menciptakan gerakan, menghasilkan karya, menyelesaikan dengan cepat dan tepat, mengoperasikan tanpa panduan, mengkreasikan gerakan

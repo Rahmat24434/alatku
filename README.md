@@ -1,6 +1,6 @@
 # Alatku
 
-730 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+744 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -89,6 +89,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
 - [Buku Utang Warung](https://urusanku.id/alatku/catatan-utang.html): Catat utang piutang, tagih lewat WhatsApp, cetak kartunya.
+- [Daftar Belanja](https://urusanku.id/alatku/daftar-belanja.html): Tulis bebas, langsung rapi per rak dengan totalnya.
 - [Jadwal Shift Karyawan](https://urusanku.id/alatku/jadwal-shift.html): Pilih polanya, jadwal sebulan langsung jadi.
 - [Bagi Hasil Usaha](https://urusanku.id/alatku/bagi-hasil-usaha.html): Hitung bagian tiap orang dari modal dan kerjanya.
 - [Jurnal Umum & Laporan Keuangan](https://urusanku.id/alatku/jurnal-umum.html): Catat jurnal, lalu buku besar, neraca lajur, dan laporannya jadi sendiri.
@@ -516,6 +517,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Sekolah & Guru**
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
+- [Peribahasa Indonesia](https://urusanku.id/alatku/peribahasa.html): 231 peribahasa dengan arti dan kuisnya.
+- [Macam-Macam Majas](https://urusanku.id/alatku/majas.html): 39 gaya bahasa dengan contoh kalimat dan kuis.
+- [Ungkapan dan Idiom](https://urusanku.id/alatku/ungkapan.html): 146 ungkapan bahasa Indonesia dan artinya.
+- [Kata Kerja Operasional](https://urusanku.id/alatku/kata-kerja-operasional.html): KKO Bloom C1 sampai C6, penyusun dan pemeriksa tujuan pembelajaran.
 - [Buat grafik](https://urusanku.id/alatku/buat-grafik.html): Batang, garis, lingkaran, dan donat dari data Excel.
 - [Diagram lingkaran](https://urusanku.id/alatku/diagram-lingkaran.html): Persen dan derajatnya dihitung otomatis.
 - [Diagram batang](https://urusanku.id/alatku/diagram-batang.html): Tegak, mendatar, atau bertumpuk.
@@ -644,7 +649,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Tebak Provinsi Indonesia](https://urusanku.id/alatku/tebak-provinsi.html): Ketuk provinsinya di peta, atau tebak ibu kotanya.
 - [Tebak Bendera Negara](https://urusanku.id/alatku/tebak-bendera.html): Kuis bendera, nama negara, dan ibu kota sedunia.
 - [Tebak-Tebakan Lucu](https://urusanku.id/alatku/tebak-tebakan.html): 150 tebakan receh, logika, dan gombal beserta jawabannya.
+- [Siapa Mata-Mata](https://urusanku.id/alatku/siapa-mata-mata.html): Game kata rahasia untuk 3 sampai 15 orang dengan satu HP.
+- [Tebak di Dahi](https://urusanku.id/alatku/tebak-di-dahi.html): Tempel HP di dahi, teman memberi petunjuk, kamu menebak.
+- [Werewolf Satu HP](https://urusanku.id/alatku/werewolf.html): Pembagi peran werewolf dengan panduan narator, bisa tanpa narator.
 - [Truth or Dare](https://urusanku.id/alatku/truth-or-dare.html): Botol putar dan 288 kartu truth or dare bahasa Indonesia.
+- [Aku Belum Pernah](https://urusanku.id/alatku/aku-belum-pernah.html): Kartu pengakuan lucu. Yang pernah melakukannya menurunkan jari.
+- [Pilih Mana](https://urusanku.id/alatku/pilih-mana.html): Dua pilihan, satu jawaban. Hitung suaranya bersama-sama.
+- [Siapa yang Paling](https://urusanku.id/alatku/siapa-paling.html): Tunjuk bersamaan siapa yang paling cocok dengan kartunya.
 - [Main Catur](https://urusanku.id/alatku/catur.html): Lawan komputer lima tingkat atau main berdua.
 - [Gabung Angka 2048](https://urusanku.id/alatku/gabung-angka.html): Geser kotak dan gabungkan angka yang sama.
 - [Game Ular](https://urusanku.id/alatku/game-ular.html): Permainan ular klasik, di laptop dan HP.
@@ -664,6 +675,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Waktu**
 
+- [Rencana Perjalanan](https://urusanku.id/alatku/rencana-perjalanan.html): Itinerary per hari dengan biaya per orang.
 - [Hitung Mundur Ramadhan 2027](https://urusanku.id/alatku/hitung-mundur-ramadhan.html): Puasa dan Lebaran 2027 tinggal berapa hari lagi.
 - [Hitung Mundur Tahun Baru](https://urusanku.id/alatku/hitung-mundur-tahun-baru.html): Tahun baru berapa hari lagi, layar penuh dengan kembang api.
 - [Fase Bulan dan Kalender Purnama](https://urusanku.id/alatku/fase-bulan.html): Bentuk bulan malam ini dan purnama sepanjang tahun.
@@ -698,6 +710,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Doa & Ibadah**
 
 - [Doa Harian](https://urusanku.id/alatku/doa-harian.html): 70 doa: Arab, latin, arti, dan sumbernya.
+- [Huruf Hijaiyah](https://urusanku.id/alatku/huruf-hijaiyah.html): 28 huruf dengan bentuk sambung, harakat, kuis, dan poster A4.
 - [Tulisan Arab](https://urusanku.id/alatku/tulisan-arab.html): 72 ucapan Islami, tinggal salin.
 - [Tulisan Arab bismillah](https://urusanku.id/alatku/tulisan-arab-bismillah.html): Basmalah berharakat, satu huruf ﷽, dan PNG.
 - [Tulisan Arab assalamualaikum](https://urusanku.id/alatku/tulisan-arab-assalamualaikum.html): Salam lengkap dan jawabannya.
@@ -755,6 +768,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Info & Layanan**
 
+- [Shortcut Keyboard](https://urusanku.id/alatku/shortcut-keyboard.html): 190 pintasan Windows, Word, Excel, PowerPoint, dan Chrome.
 - [38 Provinsi & Ibu Kotanya](https://urusanku.id/alatku/daftar-provinsi.html): Peta, ibu kota, luas, penduduk, dan jumlah kabupatennya.
 - [Jarak antar kota](https://urusanku.id/alatku/jarak-antar-kota.html): 514 kabupaten dan kota, arah, dan beda waktu.
 - [Cuaca Hari Ini](https://urusanku.id/alatku/cuaca-hari-ini.html): Prakiraan per jam dan sembilan hari untuk 514 kota.
