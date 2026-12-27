@@ -1,6 +1,6 @@
 # Alatku
 
-780 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+791 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -660,6 +660,12 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lari Kancil](https://urusanku.id/alatku/lari-kancil.html): Lompati kayu dan buaya, pungut timun.
 - [Pecah Bata](https://urusanku.id/alatku/pecah-bata.html): Pantulkan bola, hancurkan bata, tangkap bonus.
 - [Gaple (Domino)](https://urusanku.id/alatku/gaple.html): Main kartu domino lawan komputer, tanpa koin.
+- [Main Dam (Checkers)](https://urusanku.id/alatku/main-dam.html): Lawan komputer atau berdua di satu layar.
+- [Reversi](https://urusanku.id/alatku/reversi.html): Balik keping lawan dan kuasai papan.
+- [Titik dan Kotak](https://urusanku.id/alatku/titik-kotak.html): Permainan kertas zaman sekolah, lawan komputer atau teman.
+- [Perang Kapal](https://urusanku.id/alatku/perang-kapal.html): Tebak letak kapal musuh sebelum kapalmu tenggelam.
+- [Cari Perbedaan Gambar](https://urusanku.id/alatku/cari-perbedaan.html): Dua gambar mirip, temukan bedanya. Ribuan gambar.
+- [Cari Benda Tersembunyi](https://urusanku.id/alatku/cari-benda.html): Temukan benda di tengah gambar yang penuh.
 - [Cangkulan (Kartu Remi)](https://urusanku.id/alatku/cangkulan.html): Permainan kartu remi keluarga, lawan komputer.
 - [Balap Bebek Matematika](https://urusanku.id/alatku/balap-bebek-matematika.html): Jawab soal, bebekmu maju. 1 sampai 4 pemain.
 - [Pukul Tikus dan Hitungan](https://urusanku.id/alatku/pukul-tikus.html): Cepat-cepatan, atau pukul jawaban yang benar.
@@ -820,6 +826,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Keamanan & Pengembang**
 
 - [Editor HTML Online](https://urusanku.id/alatku/editor-html.html): Tulis HTML, CSS, dan JavaScript, hasilnya langsung tampil.
+- [Rapikan Kode HTML, CSS, XML, SQL](https://urusanku.id/alatku/rapikan-kode.html): Rapikan atau rapatkan kode yang berantakan.
+- [Generator Gradien CSS](https://urusanku.id/alatku/gradien-css.html): Susun warna gradasi, salin kodenya, atau unduh gambarnya.
+- [Generator Box Shadow CSS](https://urusanku.id/alatku/bayangan-css.html): Atur bayangan dan sudut kotak, lalu salin kodenya.
+- [Generator Meta Tag dan Open Graph](https://urusanku.id/alatku/meta-tag.html): Judul, keterangan, dan gambar saat tautan dibagikan.
+- [Pembaca Jadwal Cron](https://urusanku.id/alatku/jadwal-cron.html): Terjemahkan cron ke bahasa Indonesia dan lihat jadwalnya.
 - [Cek Pesan dan Link Penipuan](https://urusanku.id/alatku/cek-pesan-penipuan.html): Tempel pesannya, tanda penipuannya ditunjukkan.
 - [Cek Kata Sandi Bocor](https://urusanku.id/alatku/cek-sandi-bocor.html): Periksa apakah sandimu ada di data kebocoran.
 - [Pembuat Kata Sandi](https://urusanku.id/alatku/buat-sandi.html): Kata sandi acak yang kuat, dibuat di perangkatmu.
