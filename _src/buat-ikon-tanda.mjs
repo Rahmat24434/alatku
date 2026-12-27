@@ -3,8 +3,7 @@ import fs from 'node:fs';
 const DIR = '/home/claude/alat-libs/node_modules/lucide-static/icons/';
 const N = 'cigarette car trash-2 door-closed door-open utensils cup-soda camera volume-2 volume-x smartphone footprints sparkles droplets baby accessibility moon-star shopping-cart banknote users arrow-right arrow-left arrow-up arrow-down lock lock-open zap dog cctv wifi fire-extinguisher siren map-pin package lightbulb-off lightbulb droplet bell phone book-open pencil id-card bike flame store clock log-in log-out hand-coins mic music hard-hat glass-water umbrella wine package-open truck shopping-bag bed-double shower-head toilet armchair key shield-alert construction flower-2 waves snowflake fan megaphone clipboard-check shirt cat gem video hand'.split(' ');
 const a = (s, k) => { const m = new RegExp(`\\s${k}="([^"]*)"`).exec(s); return m ? +m[1] : 0; };
-const o = {};
-for (const n of N) {
+const jalur = (N) => { const o = {}; for (const n of N) {
   const s = fs.readFileSync(DIR + n + '.svg', 'utf8'), l = [];
   for (const m of s.matchAll(/<(path|circle|rect|line|polyline|polygon|ellipse)\s([^>]*?)\/?>/g)) {
     const t = m[1], z = ' ' + m[2];
@@ -15,6 +14,8 @@ for (const n of N) {
     else { const p = /\spoints="([^"]+)"/.exec(z)[1].trim().split(/[\s,]+/).map(Number); let d = ''; for (let i = 0; i < p.length; i += 2) d += (i ? 'L' : 'M') + p[i] + ' ' + p[i + 1]; l.push(d + (t === 'polygon' ? 'Z' : '')); }
   }
   o[n] = l;
-}
+} return o; };
+const o = jalur(N), o2 = jalur('church school hospital fuel store shopping-cart landmark house building-2 trees utensils coffee bus train-front plane ship square-parking volleyball pill shield wrench graduation-cap bed-double mail bridge tree-palm factory warehouse waves'.split(' '));
+fs.writeFileSync(new URL('../assets/ikon-denah.js', import.meta.url), '/* Alatku: ikon garis untuk denah lokasi. Dari Lucide, lisensi ISC. */\nwindow.Alatku.IKT = Object.assign(window.Alatku.IKT || {}, ' + JSON.stringify(o2) + ');\n');
 fs.writeFileSync(new URL('../assets/ikon-tanda.js', import.meta.url), '/* Alatku: ikon garis untuk papan tanda dan label. Dari Lucide, lisensi ISC. */\nwindow.Alatku.IKT = ' + JSON.stringify(o) + ';\n');
 console.log(Object.keys(o).length + ' ikon');

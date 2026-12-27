@@ -1,6 +1,6 @@
 # Alatku
 
-856 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+868 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -48,6 +48,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Proposal Kegiatan](https://urusanku.id/alatku/proposal-kegiatan.html): Isi data acaranya, proposal Word langsung jadi.
 - [Buat Kop Surat](https://urusanku.id/alatku/kop-surat.html): Kop dengan logo, unduh Word yang bisa diedit atau PDF.
+- [Buat Formulir](https://urusanku.id/alatku/buat-formulir.html): Susun isian sendiri, unduh PDF atau Word.
+- [Formulir Pendaftaran Anggota](https://urusanku.id/alatku/formulir-pendaftaran-anggota.html): Organisasi, karang taruna, komunitas, dan koperasi.
 - [Papan Tanda & Tulisan Tempel](https://urusanku.id/alatku/papan-tanda.html): Dilarang merokok, toilet, awas licin, buka tutup, WiFi, dan 50 lainnya.
 - [Tulisan Dilarang Merokok](https://urusanku.id/alatku/tulisan-dilarang-merokok.html): Poster larangan siap cetak, termasuk dilarang parkir dan memotret.
 - [Tulisan Toilet](https://urusanku.id/alatku/tulisan-toilet.html): Tanda toilet pria dan wanita, musala, tempat wudu, dan kasir.
@@ -248,6 +250,13 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Poster & Pamflet](https://urusanku.id/alatku/buat-poster.html): Acara, promo, lomba, kajian, lowongan, sampai pengumuman.
 - [Kartu Ucapan Digital](https://urusanku.id/alatku/kartu-ucapan.html): Lebaran, Ramadan, Natal, ulang tahun, wisuda, dan duka cita.
 - [Kartu Undangan Bergambar](https://urusanku.id/alatku/buat-undangan.html): Undangan JPG atau PDF untuk WhatsApp dan cetak.
+- [Undangan Tahlil](https://urusanku.id/alatku/undangan-tahlil.html): 4 undangan dalam satu lembar, nama tamu tercetak.
+- [Undangan Syukuran](https://urusanku.id/alatku/undangan-syukuran.html): Rumah baru, wisuda, umrah, dan syukuran lain.
+- [Undangan Aqiqah](https://urusanku.id/alatku/undangan-aqiqah.html): Nama bayi besar di tengah, siap cetak.
+- [Undangan Khitanan](https://urusanku.id/alatku/undangan-khitanan.html): Walimatul khitan siap cetak dan dibagikan.
+- [Undangan Pengajian](https://urusanku.id/alatku/undangan-pengajian.html): Pengajian rutin, Maulid, Isra Mikraj, dan haul.
+- [Undangan Cetak Sederhana](https://urusanku.id/alatku/undangan-cetak.html): Arisan, rapat warga, ibadah syukur, dan acara lain.
+- [Denah Lokasi](https://urusanku.id/alatku/denah-lokasi.html): Peta sederhana untuk undangan, tinggal tarik jalannya.
 - [Sertifikat Massal](https://urusanku.id/alatku/buat-sertifikat.html): Satu desain, ratusan nama dari Excel, jadi satu PDF.
 - [Daftar Menu & Harga](https://urusanku.id/alatku/daftar-menu.html): Menu warung, kafe, laundry, salon, siap cetak.
 - [Template Story](https://urusanku.id/alatku/template-story.html): Story Instagram, WhatsApp, dan TikTok ukuran 9:16.
@@ -578,6 +587,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
 - [Soal Cerdas Cermat](https://urusanku.id/alatku/soal-cerdas-cermat.html): Tampil di layar dengan papan nilai regu, atau unduh Word.
+- [Formulir Pendaftaran Siswa](https://urusanku.id/alatku/formulir-pendaftaran-siswa.html): Untuk PAUD, SD, TPA, kursus, dan bimbel.
+- [Buat Kuesioner](https://urusanku.id/alatku/buat-kuesioner.html): Skala penilaian dan pertanyaan terbuka, siap cetak.
 - [Tulisan Tegak Bersambung](https://urusanku.id/alatku/tulisan-tegak-bersambung.html): Lembar latihan menulis halus untuk SD, siap cetak.
 - [Label Nama Anak](https://urusanku.id/alatku/label-nama-anak.html): Stiker nama bergambar untuk buku, kotak makan, dan botol.
 - [Rumus Matematika Lengkap](https://urusanku.id/alatku/rumus-matematika.html): 142 rumus SD, SMP, dan SMA dengan arti simbolnya.
@@ -685,6 +696,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Spin Ya atau Tidak](https://urusanku.id/alatku/spin-ya-tidak.html): Roda keputusan: ya, tidak, atau mungkin.
 - [Spin Gambar untuk Anak](https://urusanku.id/alatku/spin-gambar.html): Roda hewan, buah, dan kendaraan dengan nama dan suaranya.
 - [Buat Bagan Pertandingan](https://urusanku.id/alatku/bagan-turnamen.html): Sistem gugur, gugur ganda, dan kompetisi dengan klasemen.
+- [Formulir Pendaftaran Lomba](https://urusanku.id/alatku/formulir-pendaftaran-lomba.html): Lomba 17 Agustus, Ramadan, dan classmeeting.
 - [Nomor Dada Lomba](https://urusanku.id/alatku/nomor-dada.html): Nomor peserta lari, lomba, dan senam, siap cetak.
 - [Bagi Kelompok Acak](https://urusanku.id/alatku/bagi-kelompok.html): Bagi siswa atau peserta ke kelompok dengan adil.
 - [Acak Nama & Urutan](https://urusanku.id/alatku/acak-nama.html): Acak urutan presentasi atau ambil beberapa nama.
