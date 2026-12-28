@@ -1,6 +1,6 @@
 # Alatku
 
-892 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+902 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -46,6 +46,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Dokumen & Arsip**
 
+- [Kirim File ke Perangkat Lain](https://urusanku.id/alatku/kirim-file.html): Pindahkan foto dan file dari HP ke laptop tanpa kabel.
 - [Proposal Kegiatan](https://urusanku.id/alatku/proposal-kegiatan.html): Isi data acaranya, proposal Word langsung jadi.
 - [Laporan Kegiatan Harian](https://urusanku.id/alatku/laporan-kegiatan-harian.html): Untuk pegawai, honorer, PPPK, dan karyawan.
 - [Buat Kop Surat](https://urusanku.id/alatku/kop-surat.html): Kop dengan logo, unduh Word yang bisa diedit atau PDF.
@@ -305,6 +306,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Video & Audio**
 
+- [Radio Online](https://urusanku.id/alatku/radio-online.html): Dengarkan radio Indonesia dan dunia langsung di browser.
 - [Kompres Video](https://urusanku.id/alatku/kompres-video.html): Perkecil ukuran video untuk WhatsApp, email, atau unggahan.
 - [Potong Video](https://urusanku.id/alatku/potong-video.html): Ambil bagian yang penting saja, bisa tanpa menurunkan kualitas.
 - [Video ke MP3](https://urusanku.id/alatku/video-ke-mp3.html): Ambil suara dari video jadi MP3, M4A, atau WAV.
@@ -595,6 +597,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Sekolah & Guru**
 
+- [Kuis Langsung](https://urusanku.id/alatku/kuis-langsung.html): Soal di layar depan, siswa menjawab dari HP.
+- [Layar Kelas](https://urusanku.id/alatku/layar-kelas.html): Timer, pilih nama, kelompok, dan meter suara di satu layar.
+- [Kartu Jawaban](https://urusanku.id/alatku/kartu-jawaban.html): Siswa mengangkat kartu, kamera guru membaca jawabannya.
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
 - [Soal Cerdas Cermat](https://urusanku.id/alatku/soal-cerdas-cermat.html): Tampil di layar dengan papan nilai regu, atau unduh Word.
 - [Formulir Pendaftaran Siswa](https://urusanku.id/alatku/formulir-pendaftaran-siswa.html): Untuk PAUD, SD, TPA, kursus, dan bimbel.
@@ -875,6 +880,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Tes Online**
 
 - [Tes Kecepatan Internet](https://urusanku.id/alatku/tes-kecepatan-internet.html): Ukur unduhan, unggahan, dan ping WiFi atau kuota.
+- [Cek Website Down](https://urusanku.id/alatku/cek-website-down.html): Situsnya yang mati, atau internetmu?
 - [Cermin Online](https://urusanku.id/alatku/cermin-online.html): Kamera depan jadi cermin, lengkap dengan lampu bingkai.
 - [Kaca Pembesar](https://urusanku.id/alatku/kaca-pembesar.html): Baca tulisan kecil lewat kamera, sampai 10 kali.
 - [Cek IMEI HP](https://urusanku.id/alatku/cek-imei.html): Pastikan nomornya benar, lalu buka situs resminya.
@@ -926,15 +932,19 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Keamanan & Pengembang**
 
+- [Cek File APK](https://urusanku.id/alatku/cek-apk.html): Periksa APK kiriman sebelum memasangnya.
+- [Cek Link dan Umur Domain](https://urusanku.id/alatku/cek-link.html): Lihat umur domain dan tanda penipuannya sebelum diklik.
+- [Cek File Mencurigakan](https://urusanku.id/alatku/cek-file.html): Kenali file berbahaya tanpa mengunggahnya.
+- [Cek Pesan dan Link Penipuan](https://urusanku.id/alatku/cek-pesan-penipuan.html): Tempel pesannya, tanda penipuannya ditunjukkan.
+- [Cek Domain](https://urusanku.id/alatku/cek-domain.html): Umur, masa berlaku, DNS, dan keamanan emailnya.
+- [Cek Kata Sandi Bocor](https://urusanku.id/alatku/cek-sandi-bocor.html): Periksa apakah sandimu ada di data kebocoran.
+- [Pembuat Kata Sandi](https://urusanku.id/alatku/buat-sandi.html): Kata sandi acak yang kuat, dibuat di perangkatmu.
 - [Editor HTML Online](https://urusanku.id/alatku/editor-html.html): Tulis HTML, CSS, dan JavaScript, hasilnya langsung tampil.
 - [Rapikan Kode HTML, CSS, XML, SQL](https://urusanku.id/alatku/rapikan-kode.html): Rapikan atau rapatkan kode yang berantakan.
 - [Generator Gradien CSS](https://urusanku.id/alatku/gradien-css.html): Susun warna gradasi, salin kodenya, atau unduh gambarnya.
 - [Generator Box Shadow CSS](https://urusanku.id/alatku/bayangan-css.html): Atur bayangan dan sudut kotak, lalu salin kodenya.
 - [Generator Meta Tag dan Open Graph](https://urusanku.id/alatku/meta-tag.html): Judul, keterangan, dan gambar saat tautan dibagikan.
 - [Pembaca Jadwal Cron](https://urusanku.id/alatku/jadwal-cron.html): Terjemahkan cron ke bahasa Indonesia dan lihat jadwalnya.
-- [Cek Pesan dan Link Penipuan](https://urusanku.id/alatku/cek-pesan-penipuan.html): Tempel pesannya, tanda penipuannya ditunjukkan.
-- [Cek Kata Sandi Bocor](https://urusanku.id/alatku/cek-sandi-bocor.html): Periksa apakah sandimu ada di data kebocoran.
-- [Pembuat Kata Sandi](https://urusanku.id/alatku/buat-sandi.html): Kata sandi acak yang kuat, dibuat di perangkatmu.
 - [Enkripsi Teks](https://urusanku.id/alatku/enkripsi-teks.html): Kunci pesan rahasia dengan kata sandi (AES-256).
 - [Hash MD5 & SHA-256](https://urusanku.id/alatku/hash-teks.html): Hash teks atau file, dan cocokkan checksum.
 - [Rapikan & Cek JSON](https://urusanku.id/alatku/format-json.html): Format, validasi, dan cari letak salahnya.
