@@ -1,6 +1,6 @@
 # Alatku
 
-902 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+927 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -102,6 +102,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Usaha & Excel**
 
 - [Aplikasi Kasir Gratis](https://urusanku.id/alatku/kasir-gratis.html): Kasir untuk warung, kafe, dan toko. Jalan tanpa internet.
+- [Buat Kurva S Proyek](https://urusanku.id/alatku/kurva-s.html): Bobot, rencana, realisasi, dan deviasi.
 - [Aplikasi Kos-kosan](https://urusanku.id/alatku/kelola-kos.html): Penghuni, sewa jatuh tempo, meteran listrik, dan kuitansi.
 - [Stok Barang](https://urusanku.id/alatku/stok-barang.html): Barang masuk, keluar, opname, dan kartu stok.
 - [Kartu Stempel Pelanggan](https://urusanku.id/alatku/kartu-stempel.html): Beli 9 gratis 1, untuk kopi, laundry, dan salon.
@@ -148,6 +149,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Foto & Gambar**
 
 - [Hapus Background Foto](https://urusanku.id/alatku/hapus-background.html): Latar foto jadi transparan, putih, atau diganti gambar lain.
+- [Cari Gambar Gratis](https://urusanku.id/alatku/gambar-gratis.html): Foto dan ilustrasi berlisensi terbuka, lengkap sumbernya.
 - [Hapus Objek di Foto](https://urusanku.id/alatku/hapus-objek.html): Coret benda atau orang yang mengganggu, langsung hilang.
 - [Gambar ke Vektor (SVG)](https://urusanku.id/alatku/gambar-ke-svg.html): Logo JPG atau PNG yang pecah jadi vektor yang tajam dibesarkan.
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
@@ -205,6 +207,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Buat Pixel Art](https://urusanku.id/alatku/pixel-art.html): Gambar kotak demi kotak, bisa jadi animasi GIF.
 - [Video Jadi HD (Perjelas)](https://urusanku.id/alatku/perjelas-video.html): Video buram, pecah, atau berbintik jadi lebih tajam.
 - [Teks Berjalan LED](https://urusanku.id/alatku/teks-berjalan.html): Ubah layar HP jadi papan tulisan berjalan.
 - [Denah Rumah Online](https://urusanku.id/alatku/denah-rumah.html): Gambar denah dengan ukuran, isi perabotnya, lalu lihat 3D.
@@ -307,6 +310,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Video & Audio**
 
 - [Radio Online](https://urusanku.id/alatku/radio-online.html): Dengarkan radio Indonesia dan dunia langsung di browser.
+- [Buku Audio Gratis](https://urusanku.id/alatku/buku-audio.html): Dengarkan ribuan buku klasik, lanjut dari tempat terakhir.
+- [Pembuat Lagu](https://urusanku.id/alatku/pembuat-lagu.html): Ketuk kisi, lagunya langsung berbunyi.
 - [Kompres Video](https://urusanku.id/alatku/kompres-video.html): Perkecil ukuran video untuk WhatsApp, email, atau unggahan.
 - [Potong Video](https://urusanku.id/alatku/potong-video.html): Ambil bagian yang penting saja, bisa tanpa menurunkan kualitas.
 - [Video ke MP3](https://urusanku.id/alatku/video-ke-mp3.html): Ambil suara dari video jadi MP3, M4A, atau WAV.
@@ -584,6 +589,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kebutuhan Genteng & Atap](https://urusanku.id/alatku/kebutuhan-atap.html): Luas atap miring, genteng, dan rangkanya.
 - [Kalkulator Cinta](https://urusanku.id/alatku/kalkulator-cinta.html): Permainan huruf dari dua nama, hanya untuk seru-seruan.
 - [Catatan Meteran Listrik dan Air](https://urusanku.id/alatku/catatan-meteran.html): Pemakaian per hari dan kapan token habis.
+- [Latihan Napas](https://urusanku.id/alatku/latihan-napas.html): Ikuti lingkarannya untuk bernapas pelan dan teratur.
 - [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
 - [Menu Sahur dan Buka 30 Hari](https://urusanku.id/alatku/menu-buka-puasa.html): Menu sebulan tanpa mengulang, lengkap dengan belanjaannya.
 - [Masak Apa Hari Ini](https://urusanku.id/alatku/menu-masakan.html): Ide masakan rumahan, resep ringkas, dan daftar belanja.
@@ -600,6 +606,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kuis Langsung](https://urusanku.id/alatku/kuis-langsung.html): Soal di layar depan, siswa menjawab dari HP.
 - [Layar Kelas](https://urusanku.id/alatku/layar-kelas.html): Timer, pilih nama, kelompok, dan meter suara di satu layar.
 - [Kartu Jawaban](https://urusanku.id/alatku/kartu-jawaban.html): Siswa mengangkat kartu, kamera guru membaca jawabannya.
+- [Lab IPA Virtual](https://urusanku.id/alatku/simulasi-ipa.html): 13 percobaan fisika dan kimia yang bisa diutak-atik.
+- [Peta Bintang](https://urusanku.id/alatku/peta-bintang.html): Lihat rasi, planet, dan Bulan di langit kotamu malam ini.
+- [Penulis Rumus Matematika](https://urusanku.id/alatku/penulis-rumus.html): Tulis rumus rapi, salin ke Word atau unduh gambar.
+- [Belajar Not Balok](https://urusanku.id/alatku/belajar-not-balok.html): Latihan membaca not di kunci G dan F.
 - [Latihan TKA SD dan SMP](https://urusanku.id/alatku/latihan-tka.html): Soal Matematika dan Bahasa Indonesia, lengkap dengan pembahasan dan simulasi 75 menit.
 - [Soal Cerdas Cermat](https://urusanku.id/alatku/soal-cerdas-cermat.html): Tampil di layar dengan papan nilai regu, atau unduh Word.
 - [Formulir Pendaftaran Siswa](https://urusanku.id/alatku/formulir-pendaftaran-siswa.html): Untuk PAUD, SD, TPA, kursus, dan bimbel.
@@ -701,6 +711,19 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Jadwal Piket & Daftar Hadir](https://urusanku.id/alatku/jadwal-piket.html): Template piket kelas, absen, dan planner yang lucu.
 - [Kartu Pelajar & ID Card](https://urusanku.id/alatku/kartu-pelajar.html): Satu desain, ratusan kartu dengan nama, NIS, dan fotonya.
 - [Sampul Makalah & Buku](https://urusanku.id/alatku/sampul-makalah.html): Cover makalah, laporan PKL, modul ajar, buku cerita, sampai buku kas.
+- [Simulasi Bandul](https://urusanku.id/alatku/simulasi-bandul.html): Ukur periode ayunan dari panjang tali.
+- [Simulasi Gerak Parabola](https://urusanku.id/alatku/simulasi-gerak-parabola.html): Atur sudut dan kecepatan, kenai sasarannya.
+- [Simulasi Gaya dan Bidang Miring](https://urusanku.id/alatku/simulasi-gaya.html): Lihat berat, gaya normal, dan gesekan sebagai panah.
+- [Simulasi Pegas](https://urusanku.id/alatku/simulasi-pegas.html): Hukum Hooke dengan penggaris dan beban.
+- [Simulasi Tuas](https://urusanku.id/alatku/simulasi-tuas.html): Seimbangkan jungkat-jungkit dengan momen gaya.
+- [Simulasi Rangkaian Listrik](https://urusanku.id/alatku/simulasi-rangkaian-listrik.html): Bandingkan lampu seri dan paralel.
+- [Simulasi Lensa dan Cermin](https://urusanku.id/alatku/simulasi-lensa-cermin.html): Lihat jalannya sinar dan sifat bayangan.
+- [Simulasi Pembiasan Cahaya](https://urusanku.id/alatku/simulasi-pembiasan.html): Sinar berbelok dari udara ke air, kaca, dan intan.
+- [Simulasi Gelombang](https://urusanku.id/alatku/simulasi-gelombang.html): Transversal, longitudinal, dan gabungan dua gelombang.
+- [Simulasi Terapung dan Tenggelam](https://urusanku.id/alatku/simulasi-terapung.html): Bandingkan massa jenis benda dan zat cair.
+- [Simulasi Wujud Zat](https://urusanku.id/alatku/simulasi-wujud-zat.html): Panaskan partikel dari es sampai uap.
+- [Simulasi pH](https://urusanku.id/alatku/simulasi-ph.html): Uji cairan dengan lakmus, kol ungu, dan kunyit.
+- [Susun Atom](https://urusanku.id/alatku/simulasi-atom.html): Tambah proton, neutron, dan elektron.
 - [Buku Kegiatan Ramadan](https://urusanku.id/alatku/buku-ramadan.html): Catatan ibadah, tadarus, dan ceramah untuk siswa TK sampai SMA.
 - [Kas Kelas](https://urusanku.id/alatku/kas-kelas.html): Kas mingguan kelas, siapa belum bayar, dan laporannya.
 - [Kartu Ujian](https://urusanku.id/alatku/kartu-ujian.html): Kartu peserta satu kelas dari satu daftar nama.
@@ -739,6 +762,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
+- [Lingkaran Sempurna](https://urusanku.id/alatku/lingkaran-sempurna.html): Seberapa bulat lingkaran buatan tanganmu?
 - [Pesawat Pixel](https://urusanku.id/alatku/game-pesawat.html): Game tembak-tembakan pesawat gaya konsol lama.
 - [Game Retro](https://urusanku.id/alatku/game-retro.html): Kumpulan game jadul yang bisa langsung dimainkan.
 - [Kuis Pengetahuan Umum](https://urusanku.id/alatku/kuis-pengetahuan-umum.html): 280 soal dalam 12 topik, lengkap dengan penjelasannya.
@@ -933,6 +957,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Keamanan & Pengembang**
 
 - [Cek File APK](https://urusanku.id/alatku/cek-apk.html): Periksa APK kiriman sebelum memasangnya.
+- [Buat Diagram ERD](https://urusanku.id/alatku/diagram-erd.html): Tulis tabelnya, jadi diagram dan perintah SQL.
 - [Cek Link dan Umur Domain](https://urusanku.id/alatku/cek-link.html): Lihat umur domain dan tanda penipuannya sebelum diklik.
 - [Cek File Mencurigakan](https://urusanku.id/alatku/cek-file.html): Kenali file berbahaya tanpa mengunggahnya.
 - [Cek Pesan dan Link Penipuan](https://urusanku.id/alatku/cek-pesan-penipuan.html): Tempel pesannya, tanda penipuannya ditunjukkan.
