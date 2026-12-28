@@ -1,6 +1,6 @@
 # Alatku
 
-927 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+932 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -603,7 +603,10 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Sekolah & Guru**
 
+- [Belajar Koding Anak](https://urusanku.id/alatku/belajar-koding.html): Susun blok perintah untuk robot, 48 level.
+- [Lembar Koding Tanpa Komputer](https://urusanku.id/alatku/koding-unplugged.html): Labirin panah, biner, piksel, sandi, dan kartu perintah siap cetak.
 - [Kuis Langsung](https://urusanku.id/alatku/kuis-langsung.html): Soal di layar depan, siswa menjawab dari HP.
+- [Polling Langsung](https://urusanku.id/alatku/polling-langsung.html): Peserta menjawab dari HP, hasilnya tampil di layar.
 - [Layar Kelas](https://urusanku.id/alatku/layar-kelas.html): Timer, pilih nama, kelompok, dan meter suara di satu layar.
 - [Kartu Jawaban](https://urusanku.id/alatku/kartu-jawaban.html): Siswa mengangkat kartu, kamera guru membaca jawabannya.
 - [Lab IPA Virtual](https://urusanku.id/alatku/simulasi-ipa.html): 13 percobaan fisika dan kimia yang bisa diutak-atik.
@@ -956,6 +959,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Keamanan & Pengembang**
 
+- [Python Online](https://urusanku.id/alatku/python-online.html): Tulis dan jalankan Python di browser, ada 23 latihan.
+- [SQL Online](https://urusanku.id/alatku/sql-online.html): Jalankan SQL di browser, 33 latihan yang memeriksa jawaban.
 - [Cek File APK](https://urusanku.id/alatku/cek-apk.html): Periksa APK kiriman sebelum memasangnya.
 - [Buat Diagram ERD](https://urusanku.id/alatku/diagram-erd.html): Tulis tabelnya, jadi diagram dan perintah SQL.
 - [Cek Link dan Umur Domain](https://urusanku.id/alatku/cek-link.html): Lihat umur domain dan tanda penipuannya sebelum diklik.
