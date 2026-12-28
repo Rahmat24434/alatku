@@ -1,6 +1,6 @@
 # Alatku
 
-889 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+892 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -406,6 +406,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Kalkulator**
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
+- [Masak dari Isi Kulkas](https://urusanku.id/alatku/masak-dari-bahan.html): Centang bahan yang ada, langsung muncul masakannya.
 - [Mana Lebih Murah](https://urusanku.id/alatku/bandingkan-harga.html): Bandingkan harga barang yang isinya berbeda, termasuk promonya.
 - [Hitung Kebutuhan Plafon](https://urusanku.id/alatku/kebutuhan-plafon.html): Gypsum, GRC, atau PVC, lengkap dengan hollownya.
 - [Hitung Kebutuhan Paving Block](https://urusanku.id/alatku/kebutuhan-paving.html): Jumlah paving, abu batu, dan kanstin.
@@ -733,6 +734,8 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
+- [Pesawat Pixel](https://urusanku.id/alatku/game-pesawat.html): Game tembak-tembakan pesawat gaya konsol lama.
+- [Game Retro](https://urusanku.id/alatku/game-retro.html): Kumpulan game jadul yang bisa langsung dimainkan.
 - [Kuis Pengetahuan Umum](https://urusanku.id/alatku/kuis-pengetahuan-umum.html): 280 soal dalam 12 topik, lengkap dengan penjelasannya.
 - [Parkir Mobil](https://urusanku.id/alatku/parkir-mobil.html): 240 teka-teki mengeluarkan mobil merah dari parkiran.
 - [Sambung Warna](https://urusanku.id/alatku/sambung-warna.html): Tarik garis antar bulatan sewarna sampai papan penuh.
