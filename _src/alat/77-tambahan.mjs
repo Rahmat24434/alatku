@@ -149,6 +149,6 @@ ${STAGE('Foto. Coret benda yang mau dihapus')}
 <div class="opts">${FMT('hapus-objek')}</div><div class="actions"><button type="button" class="btn btn-primary" data-simpan disabled>Simpan foto</button></div></div>${P}`,
     how: ['Pilih fotonya, lalu coret benda yang mau dihapus. Untuk benda besar, cukup lingkari.', 'Klik <strong>Hapus yang ditandai</strong>. Kalau kurang pas, klik <strong>Coba hasil lain</strong>.', 'Ulangi untuk benda lain, lalu klik <strong>Simpan foto</strong>.'],
     faq: [['Foto seperti apa yang hasilnya paling bagus?', 'Benda di depan latar yang seragam: langit, dinding, rumput, pasir, laut, lantai, atau kain. Kalau bendanya menutupi wajah atau bangunan, bagian di baliknya tidak bisa ditebak dengan benar.'], ['Masih ada bekasnya', 'Coret lagi bagian bekasnya sedikit lebih lebar, lalu hapus sekali lagi. Benda besar lebih rapi kalau dihapus sebagian demi sebagian.'], ['Boleh untuk menghapus watermark?', 'Pakai untuk fotomu sendiri. Menghapus tanda pemilik dari foto orang lain bisa melanggar hak cipta.'], PRIVF],
-    terkait: ['hapus-background', 'perjelas-foto', 'edit-foto', 'crop-foto', 'sensor-foto'],
+    terkait: ['fotoku', 'hapus-background', 'perjelas-foto', 'edit-foto', 'crop-foto', 'sensor-foto'],
   },
 ];

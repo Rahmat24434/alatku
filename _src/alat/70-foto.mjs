@@ -43,7 +43,7 @@ ${CEK('hapus-background', 'pas', 'Potong pas ke objeknya')}</div>
 ${LARI('Simpan hasil')}${P}`,
     how: ['Pilih foto. Latar langsung dihapus otomatis.', 'Kalau ada bagian yang kurang pas, pilih kuas <strong>Hapus</strong> atau <strong>Kembalikan</strong> lalu usap di foto.', 'Biarkan transparan, atau ganti latarnya dengan warna atau foto lain, lalu klik <strong>Simpan hasil</strong>.'],
     faq: [['Kenapa pertama kali agak lama?', 'Alat ini mengunduh model pemisah sekitar 5 sampai 12 MB ke perangkatmu. Setelah itu prosesnya cepat, dan fotomu tidak pernah dikirim ke mana pun.'], ['Tepi rambut masih ada sisa latar, bagaimana?', 'Geser pengaturan <strong>Geser tepi</strong> ke kiri sedikit, atau usap dengan kuas Hapus berukuran kecil.'], ['Bisa untuk foto produk marketplace?', 'Bisa. Pilih Barang, hewan, logo, lalu latar warna putih dan centang potong pas ke objeknya.'], ['Untuk pas foto latar merah atau biru?', 'Pakai <a href="/pasfotoku/">PasFotoku</a>, karena di sana ukurannya langsung pas 2×3, 3×4, atau 4×6 dan siap cetak.']],
-    terkait: ['crop-foto', 'foto-tanpa-crop', 'perjelas-foto', 'konversi-gambar'],
+    terkait: ['fotoku', 'crop-foto', 'foto-tanpa-crop', 'perjelas-foto', 'konversi-gambar'],
   },
   {
     id: 'perjelas-foto', cat: 'img', ikon: 'sparkles', name: 'Perjelas Foto (HD)', short: 'Foto buram atau pecah jadi lebih tajam dan besar.', kata: 'hd foto online ai enhancer upscale jernihkan foto burik blur pecah perbesar tanpa pecah remini unblur tajamkan resolusi',
@@ -55,7 +55,7 @@ ${LARI('Perjelas foto', { lain: '<button type="button" class="btn btn-ghost" dat
     isi: '<h2>Apa yang bisa dan tidak bisa diperbaiki?</h2><p>Alat ini cocok untuk foto beresolusi kecil, foto yang rusak karena sering dikirim lewat chat, gambar produk lama, dan ilustrasi. AI-nya menebak detail halus seperti garis rambut dan tekstur, jadi hasilnya tampak tajam tetapi bukan data asli. Jangan dipakai untuk bukti atau dokumen resmi yang tulisannya harus persis.</p><p>Foto yang buram karena kamera goyang hanya membaik sedikit, dan wajah yang sangat kecil bisa terlihat berubah. Turunkan <strong>Kekuatan</strong> kalau hasilnya terasa terlalu halus seperti lukisan.</p>',
     how: ['Pilih foto. Ukuran hasil yang cocok dipilih otomatis.', 'Klik <strong>Perjelas foto</strong>. Di laptop biasanya selesai dalam beberapa detik, di HP bisa sampai satu menit.', 'Geser garis di tengah untuk membandingkan, atur kekuatannya, lalu unduh.'],
     faq: [['Kenapa prosesnya memakai kartu grafis?', 'Setiap foto dihitung miliaran kali. Kartu grafis di HP atau laptopmu mengerjakannya jauh lebih cepat, dan fotomu tidak perlu dikirim ke server mana pun.'], ['Prosesnya lama atau berhenti, bagaimana?', 'Pilih ukuran hasil yang lebih kecil, tutup tab lain, atau potong dulu bagian yang penting dengan <a href="crop-foto.html">Crop Foto</a>.'], PRIV],
-    terkait: ['edit-foto', 'hapus-background', 'ubah-ukuran-gambar', 'kompres-gambar'],
+    terkait: ['fotoku', 'edit-foto', 'hapus-background', 'ubah-ukuran-gambar', 'kompres-gambar'],
   },
   {
     id: 'crop-foto', cat: 'img', ikon: 'crop', name: 'Crop Foto', short: 'Potong, putar, dan luruskan foto dengan ukuran pas.', kata: 'potong gambar crop online 1:1 16:9 9:16 4:5 luruskan cut foto',
@@ -64,7 +64,7 @@ ${LARI('Perjelas foto', { lain: '<button type="button" class="btn btn-ghost" dat
     isi: `<h2>Perbandingan yang sering dipakai</h2>${tbl(['Untuk', 'Perbandingan', 'Ukuran yang disarankan'], [['Feed Instagram', '4:5 atau 3:4', '1080 × 1350 px'], ['Story, Reels, TikTok, Shorts', '9:16', '1080 × 1920 px'], ['Thumbnail YouTube', '16:9', '1280 × 720 px'], ['Foto profil', '1:1', '1080 × 1080 px'], ['Cetak 4R', '3:2 atau 2:3', '1200 × 1800 px'], ['Foto produk marketplace', '1:1', '1024 × 1024 px atau lebih']])}`,
     how: ['Pilih foto, lalu pilih perbandingannya atau biarkan bebas.', 'Seret kotaknya, atau tarik titik di sudut dan tepinya.', 'Klik <strong>Potong foto</strong> lalu unduh.'],
     faq: [['Apakah kualitas fotonya turun?', 'Tidak. Bagian yang dipilih disimpan dengan ukuran piksel aslinya. Pilih PNG kalau ingin hasil tanpa kompresi.'], ['Bagaimana memotong dengan ukuran piksel tertentu?', 'Isi lebar dan tinggi hasil di bawah foto, lalu geser kotaknya ke bagian yang diinginkan.'], PRIV],
-    terkait: ['crop-foto-bulat', 'ubah-ukuran-gambar', 'foto-tanpa-crop', 'putar-foto'],
+    terkait: ['fotoku', 'crop-foto-bulat', 'ubah-ukuran-gambar', 'foto-tanpa-crop', 'putar-foto'],
   },
   {
     id: 'gabung-foto', cat: 'img', ikon: 'layout-grid', name: 'Gabung Foto & Kolase', short: 'Satukan 2 sampai 12 foto jadi satu gambar.', kata: 'kolase foto collage menggabungkan gambar grid sebelum sesudah before after photo grid',
@@ -81,7 +81,7 @@ ${fGeser('gabung-foto', 'jarak', 'Jarak antarfoto', 0, 8, 1.5, 0.5)}${fGeser('ga
 ${LARI('Gabung foto')}${P}`,
     how: ['Pilih beberapa foto sekaligus. Urutannya bisa diubah dengan tombol panah.', 'Pilih susunan kolase, atau pilih berjajar dan ke bawah supaya tidak ada yang terpotong.', 'Ketuk sebuah foto untuk menggeser dan memperbesarnya, lalu klik <strong>Gabung foto</strong>.'],
     faq: [['Bagaimana membuat foto sebelum dan sesudah?', 'Pilih dua foto, lalu cara <strong>Berjajar</strong>. Keduanya disamakan tingginya tanpa dipotong.'], ['Bagaimana menyatukan tangkapan layar chat yang panjang?', 'Pilih cara <strong>Ke bawah</strong> dengan jarak 0%.'], PRIV],
-    terkait: ['foto-tanpa-crop', 'cetak-foto', 'jpg-ke-pdf', 'foto-polaroid'],
+    terkait: ['fotoku', 'foto-tanpa-crop', 'cetak-foto', 'jpg-ke-pdf', 'foto-polaroid'],
   },
   {
     id: 'teks-di-foto', cat: 'img', ikon: 'type', name: 'Tulis Teks di Foto', short: 'Tambah tulisan, logo, dan stiker di atas foto.', kata: 'edit foto tambah tulisan add text to photo quotes caption gambar kata kata logo stiker',
@@ -95,7 +95,7 @@ ${PANEL_TEKS('teks-di-foto')}${PANEL_OBJEK('teks-di-foto', { balik: true })}
 ${LARI('Simpan foto')}${P}`,
     how: ['Pilih foto, lalu ganti tulisan contohnya.', 'Seret tulisan untuk memindahkan. Tarik titik biru untuk mengubah ukuran atau memutar.', 'Klik <strong>Simpan foto</strong>. Hasilnya memakai ukuran foto asli.'],
     faq: [['Apakah ada watermark dari situs ini?', 'Tidak ada. Hasilnya bersih.'], ['Tulisan sulit dibaca di atas foto ramai, bagaimana?', 'Aktifkan <strong>Garis tepi</strong> hitam atau <strong>Kotak latar</strong>, lalu pilih warna tulisan yang berlawanan.'], PRIV],
-    terkait: ['buat-meme', 'watermark-foto', 'huruf-aesthetic', 'gabung-foto'],
+    terkait: ['fotoku', 'buat-meme', 'watermark-foto', 'huruf-aesthetic', 'gabung-foto'],
   },
   {
     id: 'edit-foto', cat: 'img', ikon: 'sliders-horizontal', name: 'Edit Foto & Filter', short: 'Kecerahan, kontras, warna, ketajaman, dan 12 filter.', kata: 'photo editor filter cerahkan foto gelap kontras saturasi vintage lightroom preset edit gambar online',
@@ -103,7 +103,7 @@ ${LARI('Simpan foto')}${P}`,
     js: ['foto.js', 't-foto.js'], panel: panelEdit('edit-foto'),
     how: ['Pilih foto, lalu pilih salah satu filter sebagai awal.', 'Atur penggesernya sampai pas. Tahan tombol di bawah untuk membandingkan dengan aslinya.', 'Klik <strong>Simpan foto</strong>.'],
     faq: [['Foto terlalu gelap, geser yang mana?', 'Naikkan <strong>Area gelap</strong> dulu supaya bagian terangnya tidak ikut putih, baru tambah Kecerahan bila masih kurang.'], ['Wajah tampak kekuningan, bagaimana?', 'Geser <strong>Suhu warna</strong> ke kiri sampai warna kulit terlihat wajar.'], PRIV],
-    terkait: ['foto-hitam-putih', 'perjelas-foto', 'teks-di-foto', 'crop-foto'],
+    terkait: ['fotoku', 'foto-hitam-putih', 'perjelas-foto', 'teks-di-foto', 'crop-foto'],
   },
   {
     id: 'watermark-foto', cat: 'img', ikon: 'copyright', name: 'Watermark Foto & KTP', short: 'Beri tanda di foto, dokumen, atau KTP sebelum dikirim.', kata: 'watermark ktp online tanda air foto produk logo cap hak cipta copyright pinjol verifikasi',

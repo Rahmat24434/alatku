@@ -1,0 +1,32 @@
+{
+  "id": "/alatku/fotoku.html",
+  "name": "Fotoku",
+  "short_name": "Fotoku",
+  "description": "Editor foto berlapis: topeng, kurva, penghilang noda, filter, efek teks, dan berkas PSD.",
+  "lang": "id",
+  "start_url": "fotoku.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b2b2b",
+  "theme_color": "#2b2b2b",
+  "icons": [
+    {
+      "src": "assets/ikon-fotoku-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-fotoku-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-fotoku-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

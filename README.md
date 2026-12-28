@@ -1,6 +1,6 @@
 # Alatku
 
-941 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+943 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -149,9 +149,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Foto & Gambar**
 
 - [Hapus Background Foto](https://urusanku.id/alatku/hapus-background.html): Latar foto jadi transparan, putih, atau diganti gambar lain.
+- [Fotoku](https://urusanku.id/alatku/fotoku.html): Editor foto berlapis, bisa membuka dan menyimpan PSD.
 - [Ikon Gratis](https://urusanku.id/alatku/ikon-gratis.html): Ribuan ikon untuk slide, poster, dan website. Unduh PNG atau SVG.
 - [Cari Gambar Gratis](https://urusanku.id/alatku/gambar-gratis.html): Foto dan ilustrasi berlisensi terbuka, lengkap sumbernya.
 - [Hapus Objek di Foto](https://urusanku.id/alatku/hapus-objek.html): Coret benda atau orang yang mengganggu, langsung hilang.
+- [Buka File PSD](https://urusanku.id/alatku/buka-psd.html): Lihat, edit, dan ubah PSD ke JPG atau PNG tanpa Photoshop.
 - [Gambar ke Vektor (SVG)](https://urusanku.id/alatku/gambar-ke-svg.html): Logo JPG atau PNG yang pecah jadi vektor yang tajam dibesarkan.
 - [Kompres Gambar](https://urusanku.id/alatku/kompres-gambar.html): Perkecil foto, bisa sampai target seperti di bawah 200 KB.
 - [Kompres Foto 200 KB](https://urusanku.id/alatku/kompres-foto-200kb.html): Untuk syarat unggah CPNS, beasiswa, dan lamaran.
