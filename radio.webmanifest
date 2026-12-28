@@ -1,0 +1,32 @@
+{
+  "id": "/alatku/radio-online.html",
+  "name": "Radio Online",
+  "short_name": "Radio Online",
+  "description": "Radio Indonesia dan dunia: berita, dangdut, islami, rohani, pop, dan tembang kenangan.",
+  "lang": "id",
+  "start_url": "radio-online.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2a1712",
+  "theme_color": "#d8391f",
+  "icons": [
+    {
+      "src": "assets/ikon-radio-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-radio-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-radio-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

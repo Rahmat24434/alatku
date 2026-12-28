@@ -44,6 +44,7 @@
     q('[data-volume]').addEventListener('input', function () { au.volume = this.value / 100; });
     q('[data-tidur]').addEventListener('change', function () { clearInterval(jamT); tidur = +this.value ? Date.now() + this.value * 60000 : 0; var s = this, o = q('[data-sisa]'); o.textContent = ''; if (tidur) jamT = setInterval(function () { var d = Math.round((tidur - Date.now()) / 1000); if (d <= 0) { clearInterval(jamT); henti(); s.value = '0'; o.textContent = ''; return; } o.textContent = 'Berhenti dalam ' + Math.floor(d / 60) + ':' + ('0' + d % 60).slice(-2); }, 1000); });
     try { var a = JSON.parse(localStorage.getItem('alatku-radio-akhir')); if (a && a.u && a.n) { kini = a; q('[data-bilah]').hidden = false; q('[data-judul]').textContent = a.n; status('Terakhir kamu dengarkan'); } } catch (e) { /* belum pernah */ }
+    var ps = location.hash.slice(1); if (R.KAT.some(function (k) { return k[0] && k[0] === ps; })) kat = ps;
     muat(''); A.radioUji = { L: function () { return L; }, au: au, putar: putar };
   });
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,6 @@
+// Membuat assets/dim-ikon.js: garis ikon Lucide (ISC) yang dipakai Dimensiku.
+import fs from 'node:fs';
+const DIR = process.env.LUCIDE || '/home/claude/alat-libs/node_modules/lucide-static/icons/';
+const L = 'x undo-2 redo-2 download play pause plus shapes list-tree move-3d rotate-3d scale-3d box copy trash-2 eye eye-off lock lock-open folder folder-open layers sliders-horizontal palette activity sun image camera sparkles share-2 maximize type pen-tool upload lightbulb wand-sparkles ungroup combine arrow-down-to-line search chevron-right chevron-down ellipsis diamond link code film file-box circle-help shuffle crosshair check mouse-pointer-click grid-3x3 focus rotate-cw droplets mountain'.split(' ');
+const o = {}; for (const n of L) { const s = fs.readFileSync(DIR + n + '.svg', 'utf8'); o[n] = s.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, '').replace(/\s+/g, ' ').replace(/ ?\/> ?/g, '/>').trim(); }
+fs.writeFileSync(new URL('../assets/dim-ikon.js', import.meta.url), '/* Dimensiku: ikon garis dari Lucide (lisensi ISC), dibuat oleh _src/ikon-dim.mjs. */\n(window.DIM = window.DIM || {}).IKON = ' + JSON.stringify(o) + ';\n'); console.log(Object.keys(o).length, 'ikon');

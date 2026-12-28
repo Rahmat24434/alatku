@@ -1,0 +1,32 @@
+{
+  "id": "/alatku/dimensiku.html",
+  "name": "Dimensiku",
+  "short_name": "Dimensiku",
+  "description": "Studio 3D: model, tulisan, logo, bahan, animasi, gambar, video, GLB, dan STL.",
+  "lang": "id",
+  "start_url": "dimensiku.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8edf2",
+  "theme_color": "#0b8fa3",
+  "icons": [
+    {
+      "src": "assets/ikon-dimensiku-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-dimensiku-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/ikon-dimensiku-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

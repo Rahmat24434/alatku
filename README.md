@@ -1,6 +1,6 @@
 # Alatku
 
-943 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+948 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -210,6 +210,11 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Dimensiku](https://urusanku.id/alatku/dimensiku.html): Studio 3D: model, tulisan, logo, animasi, unduh gambar dan video.
+- [Tulisan 3D](https://urusanku.id/alatku/tulisan-3d.html): Ketik namanya, jadi tulisan 3D dan unduh tanpa latar.
+- [Logo Jadi 3D](https://urusanku.id/alatku/logo-3d.html): Ubah logo PNG atau SVG jadi 3D yang bisa berputar.
+- [Ikon 3D Gratis](https://urusanku.id/alatku/ikon-3d.html): 60 ikon 3D, ganti warnanya, unduh PNG tanpa latar.
+- [Buka File 3D](https://urusanku.id/alatku/buka-file-3d.html): Lihat GLB, OBJ, dan STL, lalu ubah formatnya.
 - [Menggambar Online](https://urusanku.id/alatku/menggambar-online.html): Kanvas gambar dengan kuas, lapisan, dan simetri mandala.
 - [Buat Pixel Art](https://urusanku.id/alatku/pixel-art.html): Gambar kotak demi kotak, bisa jadi animasi GIF.
 - [Video Jadi HD (Perjelas)](https://urusanku.id/alatku/perjelas-video.html): Video buram, pecah, atau berbintik jadi lebih tajam.
