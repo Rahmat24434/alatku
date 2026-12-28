@@ -1,6 +1,6 @@
 # Alatku
 
-932 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+938 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -149,6 +149,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Foto & Gambar**
 
 - [Hapus Background Foto](https://urusanku.id/alatku/hapus-background.html): Latar foto jadi transparan, putih, atau diganti gambar lain.
+- [Ikon Gratis](https://urusanku.id/alatku/ikon-gratis.html): Ribuan ikon untuk slide, poster, dan website. Unduh PNG atau SVG.
 - [Cari Gambar Gratis](https://urusanku.id/alatku/gambar-gratis.html): Foto dan ilustrasi berlisensi terbuka, lengkap sumbernya.
 - [Hapus Objek di Foto](https://urusanku.id/alatku/hapus-objek.html): Coret benda atau orang yang mengganggu, langsung hilang.
 - [Gambar ke Vektor (SVG)](https://urusanku.id/alatku/gambar-ke-svg.html): Logo JPG atau PNG yang pecah jadi vektor yang tajam dibesarkan.
@@ -207,6 +208,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Editor Video](https://urusanku.id/alatku/edit-video.html): Potong, gabung, teks, musik, transisi, efek, dan subtitle.
 - [Desainku](https://urusanku.id/alatku/desainku.html): Studio desain lengkap: presentasi, poster, feed, dokumen, dan papan tulis dari 388 template.
+- [Menggambar Online](https://urusanku.id/alatku/menggambar-online.html): Kanvas gambar dengan kuas, lapisan, dan simetri mandala.
 - [Buat Pixel Art](https://urusanku.id/alatku/pixel-art.html): Gambar kotak demi kotak, bisa jadi animasi GIF.
 - [Video Jadi HD (Perjelas)](https://urusanku.id/alatku/perjelas-video.html): Video buram, pecah, atau berbintik jadi lebih tajam.
 - [Teks Berjalan LED](https://urusanku.id/alatku/teks-berjalan.html): Ubah layar HP jadi papan tulisan berjalan.
@@ -348,6 +350,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Teks & Tulisan**
 
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
+- [Emoji dan Artinya](https://urusanku.id/alatku/emoji.html): Cari, salin, dan pahami arti emoji.
 - [Kata-Kata Hari Ini](https://urusanku.id/alatku/kata-kata-hari-ini.html): 235 kalimat asli untuk status, caption, dan ucapan.
 - [Arti Bahasa Gaul](https://urusanku.id/alatku/arti-bahasa-gaul.html): 248 kata gaul dan singkatan, plus pengubah ke bahasa baku.
 - [Teks MC](https://urusanku.id/alatku/teks-mc.html): Naskah pembawa acara formal, pengajian, pernikahan, dan upacara.
@@ -607,6 +610,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Lembar Koding Tanpa Komputer](https://urusanku.id/alatku/koding-unplugged.html): Labirin panah, biner, piksel, sandi, dan kartu perintah siap cetak.
 - [Kuis Langsung](https://urusanku.id/alatku/kuis-langsung.html): Soal di layar depan, siswa menjawab dari HP.
 - [Polling Langsung](https://urusanku.id/alatku/polling-langsung.html): Peserta menjawab dari HP, hasilnya tampil di layar.
+- [Kuis di Dalam Video](https://urusanku.id/alatku/kuis-video.html): Video YouTube berhenti dan bertanya di menit yang kamu pilih.
 - [Layar Kelas](https://urusanku.id/alatku/layar-kelas.html): Timer, pilih nama, kelompok, dan meter suara di satu layar.
 - [Kartu Jawaban](https://urusanku.id/alatku/kartu-jawaban.html): Siswa mengangkat kartu, kamera guru membaca jawabannya.
 - [Lab IPA Virtual](https://urusanku.id/alatku/simulasi-ipa.html): 13 percobaan fisika dan kimia yang bisa diutak-atik.
@@ -838,6 +842,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Waktu**
 
+- [Cari Waktu Kumpul](https://urusanku.id/alatku/cari-waktu-kumpul.html): Tiap orang menandai jam kosong, waktu yang cocok langsung terlihat.
 - [Rencana Perjalanan](https://urusanku.id/alatku/rencana-perjalanan.html): Itinerary per hari dengan biaya per orang.
 - [Pengingat Masa Berlaku](https://urusanku.id/alatku/pengingat-dokumen.html): SIM, STNK, paspor, garansi, dan kontrak rumah.
 - [Catatan Servis Kendaraan](https://urusanku.id/alatku/catatan-servis-kendaraan.html): Kapan ganti oli, busi, dan kampas rem, dari kilometernya.
@@ -961,6 +966,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 - [Python Online](https://urusanku.id/alatku/python-online.html): Tulis dan jalankan Python di browser, ada 23 latihan.
 - [SQL Online](https://urusanku.id/alatku/sql-online.html): Jalankan SQL di browser, 33 latihan yang memeriksa jawaban.
+- [Gambar Kode](https://urusanku.id/alatku/gambar-kode.html): Ubah potongan kode jadi gambar yang rapi.
 - [Cek File APK](https://urusanku.id/alatku/cek-apk.html): Periksa APK kiriman sebelum memasangnya.
 - [Buat Diagram ERD](https://urusanku.id/alatku/diagram-erd.html): Tulis tabelnya, jadi diagram dan perintah SQL.
 - [Cek Link dan Umur Domain](https://urusanku.id/alatku/cek-link.html): Lihat umur domain dan tanda penipuannya sebelum diklik.

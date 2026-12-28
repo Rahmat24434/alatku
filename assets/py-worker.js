@@ -201,7 +201,7 @@ for _n in [x for x in dir(_Layar) if not x.startswith('_')]:
     if _n not in ('clear', 'reset', 'onclick'): globals()[_n] = getattr(_L, _n)
 `;
 const AWAL = String.raw`
-import sys, builtins, traceback, random, io, json, ast, inspect, os
+import sys, builtins, traceback, random, io, json, ast, inspect, os, warnings
 import _alat
 from pyodide.ffi import run_sync, can_run_sync, to_js
 class _PerluMasukan(BaseException): pass
@@ -222,7 +222,10 @@ def _plot(*a, **k):
     m = sys.modules.get('matplotlib.pyplot')
     if not m: return
     for n in m.get_fignums():
-        b = io.BytesIO(); m.figure(n).savefig(b, format='png', dpi=120, bbox_inches='tight'); _alat.gambar(to_js(b.getvalue()))
+        b = io.BytesIO()
+        with warnings.catch_warnings():
+            warnings.simplefilter('ignore'); m.figure(n).savefig(b, format='png', dpi=120, bbox_inches='tight')
+        _alat.gambar(to_js(b.getvalue()))
     m.close('all')
 def _galat(e):
     j = type(e).__name__; br = None; jj = []
