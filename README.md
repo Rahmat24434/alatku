@@ -1,6 +1,6 @@
 # Alatku
 
-948 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+949 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -971,6 +971,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Keamanan & Pengembang**
 
+- [Lab Keamanan Web](https://urusanku.id/alatku/lab-keamanan.html): 14 latihan menemukan dan menutup celah situs.
 - [Pelacak Arah Link](https://urusanku.id/alatku/lacak-link.html): Lihat ke mana tautan pendek membawamu sebelum diklik.
 - [Email Sementara](https://urusanku.id/alatku/email-sementara.html): Alamat email sekali pakai untuk mendaftar.
 - [Pesan Rahasia](https://urusanku.id/alatku/pesan-rahasia.html): Pesan yang terhapus setelah dibaca sekali.
