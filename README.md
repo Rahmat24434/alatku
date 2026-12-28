@@ -971,7 +971,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Keamanan & Pengembang**
 
-- [Lab Keamanan Web](https://urusanku.id/alatku/lab-keamanan.html): 14 latihan menemukan dan menutup celah situs.
+- [Lab Keamanan Web](https://urusanku.id/alatku/lab-keamanan.html): 46 latihan keamanan web: temukan celah, perbaiki kode, tangani insiden.
 - [Pelacak Arah Link](https://urusanku.id/alatku/lacak-link.html): Lihat ke mana tautan pendek membawamu sebelum diklik.
 - [Email Sementara](https://urusanku.id/alatku/email-sementara.html): Alamat email sekali pakai untuk mendaftar.
 - [Pesan Rahasia](https://urusanku.id/alatku/pesan-rahasia.html): Pesan yang terhapus setelah dibaca sekali.
