@@ -1,0 +1,80 @@
+/* Alatku: Habiskan 1 Triliun. Permainan belanja untuk merasakan besarnya angka triliun. Gambar dari Fluent Emoji (MIT). Harga dibulatkan. */
+(function (w) {
+  'use strict';
+  var A = w.Alatku = w.Alatku || {}, T = A.TRILIUN = {}, JT = 1e6, MI = 1e9;
+  T.KAT = [['jajan', 'Jajan'], ['rumah', 'Rumah'], ['jalan', 'Kendaraan'], ['usaha', 'Usaha dan properti'], ['bagi', 'Berbagi'], ['daerah', 'Bangun daerah']];
+  // id, nama, harga, kelompok, gambar, satuan
+  T.BARANG = [
+    ['esteh', 'Es teh manis', 5000, 'jajan', 'cup-with-straw', 'gelas'], ['nasi', 'Nasi bungkus', 15000, 'jajan', 'curry-rice', 'bungkus'], ['bakso', 'Bakso semangkuk', 18000, 'jajan', 'steaming-bowl', 'mangkuk'], ['kopi', 'Kopi susu', 22000, 'jajan', 'hot-beverage', 'cangkir'], ['martabak', 'Martabak manis', 45000, 'jajan', 'pancakes', 'loyang'], ['bioskop', 'Tiket bioskop', 50000, 'jajan', 'admission-tickets', 'lembar'],
+    ['sandal', 'Sandal jepit', 20000, 'rumah', 'thong-sandal', 'pasang'], ['beras', 'Beras 25 kg', 390000, 'rumah', 'sheaf-of-rice', 'karung'], ['sepatu', 'Sepatu lari', 600000, 'rumah', 'running-shoe', 'pasang'], ['kasur', 'Tempat tidur', 3 * JT, 'rumah', 'bed', 'set'], ['hp', 'HP baru', 3.5 * JT, 'rumah', 'mobile-phone', 'unit'], ['tv', 'Televisi', 4.5 * JT, 'rumah', 'television', 'unit'], ['sofa', 'Sofa dan lampu', 5.5 * JT, 'rumah', 'couch-and-lamp', 'set'], ['laptop', 'Laptop', 9 * JT, 'rumah', 'laptop', 'unit'],
+    ['sepeda', 'Sepeda', 3 * JT, 'jalan', 'bicycle', 'unit'], ['motor', 'Motor matik', 21 * JT, 'jalan', 'motor-scooter', 'unit'], ['mobil', 'Mobil keluarga', 270 * JT, 'jalan', 'automobile', 'unit'], ['suv', 'SUV mewah', 1.5 * MI, 'jalan', 'sport-utility-vehicle', 'unit'], ['balap', 'Mobil balap', 12 * MI, 'jalan', 'racing-car', 'unit'], ['yacht', 'Kapal pesiar pribadi', 45 * MI, 'jalan', 'motor-boat', 'unit'], ['heli', 'Helikopter', 90 * MI, 'jalan', 'helicopter', 'unit'], ['jet', 'Jet pribadi kecil', 190 * MI, 'jalan', 'small-airplane', 'unit'],
+    ['perahu', 'Perahu nelayan', 35 * JT, 'usaha', 'sailboat', 'unit'], ['warung', 'Warung siap jualan', 75 * JT, 'usaha', 'convenience-store', 'warung'], ['subsidi', 'Rumah subsidi', 180 * JT, 'usaha', 'house', 'rumah'], ['traktor', 'Traktor sawah', 450 * JT, 'usaha', 'tractor', 'unit'], ['kos', 'Kos 10 kamar', 1.8 * MI, 'usaha', 'houses', 'bangunan'], ['taman', 'Rumah besar dan taman', 2.5 * MI, 'usaha', 'house-with-garden', 'rumah'], ['spbu', 'Pom bensin', 15 * MI, 'usaha', 'fuel-pump', 'pom'], ['hotel', 'Hotel 100 kamar', 90 * MI, 'usaha', 'hotel', 'hotel'], ['gedung', 'Gedung 20 lantai', 650 * MI, 'usaha', 'office-building', 'gedung'],
+    ['sembako', 'Paket sembako', 300000, 'bagi', 'shopping-cart', 'paket'], ['kambing', 'Kambing kurban', 3.2 * JT, 'bagi', 'goat', 'ekor'], ['sapi', 'Sapi kurban', 23 * JT, 'bagi', 'cow', 'ekor'], ['sumur', 'Sumur bor desa', 28 * JT, 'bagi', 'potable-water', 'sumur'], ['umrah', 'Umrahkan satu orang', 35 * JT, 'bagi', 'kaaba', 'orang'], ['kuliah', 'Beasiswa kuliah sampai lulus', 80 * JT, 'bagi', 'graduation-cap', 'orang'], ['ambulans', 'Ambulans', 600 * JT, 'bagi', 'ambulance', 'unit'], ['bus', 'Bus sekolah', 900 * JT, 'bagi', 'bus', 'unit'], ['masjid', 'Masjid kampung', 4 * MI, 'bagi', 'mosque', 'masjid'],
+    ['pemadam', 'Mobil pemadam', 2.8 * MI, 'daerah', 'fire-engine', 'unit'], ['surya', 'Listrik surya satu desa', 5 * MI, 'daerah', 'sun', 'desa'], ['jembatan', 'Jembatan gantung', 6 * MI, 'daerah', 'bridge-at-night', 'jembatan'], ['sekolah', 'Gedung sekolah', 8 * MI, 'daerah', 'school', 'sekolah'], ['aspal', 'Jalan aspal 10 km', 70 * MI, 'daerah', 'motorway', 'ruas'], ['feri', 'Kapal feri', 85 * MI, 'daerah', 'ferry', 'kapal'], ['kereta', 'Rangkaian KRL baru', 240 * MI, 'daerah', 'metro', 'rangkaian'], ['rs', 'Rumah sakit', 250 * MI, 'daerah', 'hospital', 'rumah sakit'], ['stadion', 'Stadion', 300 * MI, 'daerah', 'stadium', 'stadion'],
+  ].map(function (b) { return { id: b[0], n: b[1], h: b[2], k: b[3], g: b[4], s: b[5] }; });
+  function ang(n, d) { return Number(n).toLocaleString('id-ID', { maximumFractionDigits: d || 0 }); }
+  T.rp = function (n) { return 'Rp' + ang(n); };
+  // 2500000000 -> "Rp2,5 miliar"
+  T.singkat = function (n) { var S = [[1e12, 'triliun'], [1e9, 'miliar'], [1e6, 'juta'], [1e3, 'ribu']]; for (var i = 0; i < 4; i++) if (n >= S[i][0]) return 'Rp' + ang(n / S[i][0], n / S[i][0] < 100 ? 2 : 1) + ' ' + S[i][1]; return 'Rp' + ang(n); };
+  T.lama = function (bulan) { if (bulan < 1) return 'kurang dari sebulan'; if (bulan < 24) return ang(Math.ceil(bulan)) + ' bulan'; return ang(bulan / 12, bulan < 1200 ? 1 : 0) + ' tahun'; };
+  // julukan menurut isi belanjaan
+  T.julukan = function (beli) {
+    var tot = 0, K = {}, makan = 0, jenis = 0; T.BARANG.forEach(function (b) { var n = beli[b.id] || 0; if (!n) return; jenis++; tot += n * b.h; K[b.k] = (K[b.k] || 0) + n * b.h; if (b.k === 'jajan' && b.id !== 'bioskop') makan += n; }); if (!tot) return ''; function p(k) { return (K[k] || 0) / tot; }
+    if (jenis === T.BARANG.length) return 'Kolektor sejati: semua jenis barang dibeli.'; if (p('bagi') + p('daerah') >= 0.75) return p('bagi') > p('daerah') ? 'Dermawan: sebagian besar uangnya untuk orang lain.' : 'Pembangun: sebagian besar uangnya untuk fasilitas umum.'; if (p('usaha') >= 0.6) return 'Juragan: uangnya diputar jadi usaha dan bangunan.'; if (p('jalan') >= 0.6) return 'Raja jalanan: garasinya harus seluas lapangan.'; if (makan >= 1000) return 'Traktir sekampung: ' + ang(makan) + ' porsi jajanan.'; return 'Belanja campur: sedikit dari semuanya.';
+  };
+  if (!A.register) return;
+  var h = A.h, M = A.main;
+
+  A.register('habiskan-1-triliun', function (root) {
+    var q = function (s, r) { return (r || root).querySelector(s); }, D = M.muat('triliun', {}), modal = D.modal > 0 ? D.modal : 1e12, beli = D.beli && typeof D.beli === 'object' ? D.beli : {}, tampil = null, mulai60 = 0, tm = 0, tepat = false;
+    function simpan() { M.simpan('triliun', { modal: modal, beli: beli, gaji: +q('[data-gaji]').value.replace(/\D/g, '') || 0, rekor: D.rekor || 0 }); }
+    function pakai() { return T.BARANG.reduce(function (a, b) { return a + (beli[b.id] || 0) * b.h; }, 0); }
+    function sisa() { return modal - pakai(); }
+    // angka saldo bergerak ke nilai baru
+    var saldo = q('[data-saldo]'), anim = 0; function gerak() { var tuju = sisa(); if (tampil == null || matchMedia('(prefers-reduced-motion: reduce)').matches) { tampil = tuju; saldo.textContent = T.rp(tuju); return; } var a = tampil, t0 = performance.now(), id = ++anim; (function f(t) { if (id !== anim) return; var u = Math.min(1, Math.max(0, (t - t0) / 420)), v = a + (tuju - a) * (1 - Math.pow(1 - u, 3)); tampil = u < 1 ? Math.round(v / 1000) * 1000 : tuju; saldo.textContent = T.rp(tampil); if (u < 1) requestAnimationFrame(f); })(t0); }
+    function segar(id) {
+      var s = sisa(); T.BARANG.forEach(function (b) { if (id && id !== b.id && b.h > modal) return; var L = q('[data-b="' + b.id + '"]'), n = beli[b.id] || 0; q('input', L).value = n ? A.num(n) : '0'; q('[data-a=kurang]', L).disabled = !n; q('[data-a=tambah]', L).disabled = s < b.h; q('[data-a=maks]', L).disabled = s < b.h; L.classList.toggle('punya', !!n); });
+      gerak(); var p = pakai() / modal; q('[data-bar]').style.transform = 'scaleX(' + Math.min(1, p) + ')'; q('[data-pers]').textContent = p === 0 ? 'Belum terpakai sepeser pun' : p >= 1 ? 'Habis tanpa sisa' : (p * 100 < 0.01 ? 'Terpakai kurang dari 0,01 persen' : 'Terpakai ' + A.num(p * 100, p < 0.1 ? 2 : 1) + ' persen');
+      if (p >= 1 && !tepat) { tepat = true; M.bunyi('menang'); M.konfeti(q('[data-toko]'), 4000); if (mulai60) selesai60(); else A.toast('Pas! Uangnya habis tepat Rp0.'); } if (p < 1) tepat = false; struk(); simpan();
+    }
+    function ubah(b, n) { var lama = beli[b.id] || 0, maks = lama + Math.floor(sisa() / b.h); n = Math.max(0, Math.min(maks, Math.floor(n) || 0)); if (n === lama) return false; if (n) beli[b.id] = n; else delete beli[b.id]; M.bunyi(n > lama ? 'ambil' : 'klik'); segar(b.id); return true; }
+    function struk() {
+      var U = q('[data-struk]'), l = T.BARANG.filter(function (b) { return beli[b.id]; }).sort(function (a, b) { return beli[b.id] * b.h - beli[a.id] * a.h; }), tot = pakai(); U.textContent = ''; q('[data-kosong]').hidden = !!l.length; q('[data-isi]').hidden = !l.length; if (!l.length) return;
+      l.forEach(function (b) { U.appendChild(h('tr', {}, [h('td', { text: b.n }), h('td', { text: A.num(beli[b.id]) + ' x' }), h('td', { text: T.rp(beli[b.id] * b.h) })])); }); q('[data-total]').textContent = T.rp(tot); q('[data-sisa]').textContent = T.rp(modal - tot); q('[data-julukan]').textContent = T.julukan(beli); renung(tot);
+    }
+    function renung(tot) { var g = +q('[data-gaji]').value.replace(/\D/g, '') || 0; q('[data-renung]').textContent = g >= 1000 ? 'Dengan gaji ' + T.rp(g) + ' sebulan yang ditabung seluruhnya, belanjaan ini terkumpul dalam ' + T.lama(tot / g) + '.' : ''; }
+
+    // ---------- tekan lama pada tombol tambah ----------
+    var tahan = 0, ulang = 0; function lepas() { clearTimeout(tahan); clearInterval(ulang); }
+    root.addEventListener('pointerdown', function (e) { var a = e.target.closest('[data-a=tambah],[data-a=kurang]'); if (!a || e.button) return; var b = cari(a), k = 1, arah = a.dataset.a === 'tambah' ? 1 : -1; lepas(); tahan = setTimeout(function () { ulang = setInterval(function () { k = Math.min(1000, k * 1.12); if (!ubah(b, (beli[b.id] || 0) + arah * Math.max(1, Math.floor(k)))) lepas(); }, 90); }, 420); }); ['pointerup', 'pointercancel', 'blur'].forEach(function (n) { window.addEventListener(n, lepas); });
+    function cari(el) { var id = el.closest('[data-b]').dataset.b; return T.BARANG.filter(function (b) { return b.id === id; })[0]; }
+    root.addEventListener('contextmenu', function (e) { if (e.target.closest('[data-a]')) e.preventDefault(); });
+    root.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-a]'), b, k; if (a) { b = cari(a); k = a.dataset.a; if (k === 'maks') ubah(b, 1e15); else ubah(b, (beli[b.id] || 0) + (k === 'tambah' ? 1 : -1)); return; }
+      a = e.target.closest('[data-kat]'); if (a) { A.$$('[data-kat]', root).forEach(function (x) { x.setAttribute('aria-pressed', x === a); }); A.$$('[data-b]', root).forEach(function (L) { L.hidden = !!a.dataset.kat && cari(L).k !== a.dataset.kat; }); return; }
+      a = e.target.closest('[data-aksi]'); if (!a) return; k = a.dataset.aksi; if (k === 'ulang') { var lama = beli; beli = {}; segar(); A.toast('Uangmu kembali utuh', { aksi: function () { beli = lama; segar(); } }); } else if (k === 'gambar') gambar().then(function (g) { A.save(g, 'struk-' + T.singkat(modal).replace(/^Rp/, '').replace(/\s/g, '-') + '.png'); }); else if (k === 'salin') A.copy(teks()); else if (k === 'tantang') mulaiTantang(); else if (k === 'kestruk') q('[data-nota]').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    root.addEventListener('change', function (e) { if (e.target.closest('[data-b]')) { var b = cari(e.target); if (!ubah(b, +e.target.value.replace(/\D/g, ''))) segar(b.id); } });
+    q('[data-modal]').addEventListener('change', function (e) { var v = e.target.value, n = +v; if (v === 'lain') { q('[data-lain]').hidden = false; q('#tr-lain').focus(); return; } q('[data-lain]').hidden = true; setModal(n); }); q('#tr-lain').addEventListener('change', function (e) { var n = +e.target.value.replace(/\D/g, ''); if (n >= 1000) { n = Math.min(1e15, Math.floor(n / 1000) * 1000); e.target.value = A.num(n); setModal(n); } });
+    function setModal(n) { modal = n; if (pakai() > modal) beli = {}; tampil = null; q('[data-judulmodal]').textContent = T.singkat(modal); segar(); }
+    q('[data-gaji]').addEventListener('input', function (e) { var v = e.target.value.replace(/\D/g, '').slice(0, 13); e.target.value = v ? A.num(+v) : ''; renung(pakai()); simpan(); });
+
+    // ---------- tantangan 60 detik ----------
+    function mulaiTantang() { beli = {}; tepat = false; segar(); q('[data-toko]').classList.add('lomba'); mulai60 = performance.now(); M.bunyi('mulai'); clearInterval(tm); tm = setInterval(function () { var s = 60 - (performance.now() - mulai60) / 1000; q('[data-waktu]').textContent = s > 0 ? Math.ceil(s) + ' detik' : ''; if (s <= 0) selesai60(); }, 200); q('[data-toko]').scrollIntoView({ block: 'start' }); }
+    function selesai60() { clearInterval(tm); mulai60 = 0; q('[data-waktu]').textContent = ''; q('[data-toko]').classList.remove('lomba'); var p = pakai() / modal * 100, lama = D.rekor || 0; if (p > lama) D.rekor = p; simpan(); M.bunyi(p > lama ? 'menang' : 'habis'); q('[data-hasil60]').textContent = 'Dalam 60 detik terpakai ' + A.num(p, 2) + ' persen' + (p > lama ? ', rekor baru.' : '. Rekormu ' + A.num(lama, 2) + ' persen.'); q('[data-nota]').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+
+    // ---------- struk untuk dibagikan ----------
+    function teks() { var l = T.BARANG.filter(function (b) { return beli[b.id]; }); return 'Kalau punya ' + T.singkat(modal) + ', aku beli:\n' + l.map(function (b) { return '- ' + A.num(beli[b.id]) + ' ' + b.n; }).join('\n') + '\nSisa: ' + T.singkat(sisa()) + '\n\nHabiskan juga di urusanku.id/triliun'; }
+    async function gambar() {
+      try { await Promise.all([document.fonts.load('600 30px "Spline Sans Mono"'), document.fonts.load('500 30px "Spline Sans Mono"'), document.fonts.load('700 50px "Bricolage Grotesque"')]); } catch (e) { /* huruf bawaan */ }
+      var l = T.BARANG.filter(function (b) { return beli[b.id]; }).sort(function (a, b) { return beli[b.id] * b.h - beli[a.id] * a.h; }), lebih = l.length > 16 ? l.length - 15 : 0, tl = lebih ? l.slice(0, 15) : l, W = 900, H = 560 + (tl.length + (lebih ? 1 : 0)) * 74, c = A.canvas(W, H), x = c.getContext('2d'), MN = '"Spline Sans Mono",monospace', y = 110, tot = pakai();
+      x.fillStyle = '#0f6b4a'; x.fillRect(0, 0, W, H); x.fillStyle = '#fffdf6'; x.beginPath(); x.moveTo(44, 40); for (var i = 0; i <= 29; i++) x.lineTo(44 + i * 28, i % 2 ? 52 : 36); x.lineTo(W - 44, H - 40); for (i = 29; i >= 0; i--) x.lineTo(44 + i * 28, H - (i % 2 ? 52 : 36)); x.closePath(); x.fill();
+      function baris(a, b, u, wr) { x.fillStyle = wr || '#1d1d1b'; x.font = u; x.textAlign = 'left'; x.fillText(a, 90, y); if (b) { x.textAlign = 'right'; x.fillText(b, W - 90, y); } } function garis() { x.strokeStyle = '#1d1d1b'; x.lineWidth = 2; x.setLineDash([9, 8]); x.beginPath(); x.moveTo(90, y); x.lineTo(W - 90, y); x.stroke(); x.setLineDash([]); }
+      x.textAlign = 'center'; x.fillStyle = '#1d1d1b'; x.font = '700 54px "Bricolage Grotesque",sans-serif'; y += 20; x.fillText('Toko Serba Ada', W / 2, y); y += 46; x.font = '500 27px ' + MN; x.fillText('Modal ' + T.singkat(modal), W / 2, y); y += 34; garis(); y += 52;
+      tl.forEach(function (b) { baris(b.n, T.rp(beli[b.id] * b.h), '600 27px ' + MN); y += 31; baris(A.num(beli[b.id]) + ' x ' + T.singkat(b.h), '', '500 23px ' + MN, '#6a665c'); y += 43; }); if (lebih) { var r = l.slice(15).reduce(function (a, b) { return a + beli[b.id] * b.h; }, 0); baris(lebih + ' jenis lainnya', T.rp(r), '600 27px ' + MN); y += 74; }
+      y -= 12; garis(); y += 50; baris('Total', T.rp(tot), '600 32px ' + MN); y += 46; baris('Sisa', T.rp(modal - tot), '600 32px ' + MN); y += 56; x.textAlign = 'center'; x.font = '500 25px ' + MN; x.fillStyle = '#0f6b4a'; x.fillText(T.julukan(beli).split(':')[0], W / 2, y); y += 40; x.fillStyle = '#6a665c'; x.fillText('urusanku.id/triliun', W / 2, y); return A.toBlob(c, 'image/png');
+    }
+    // ---------- awal ----------
+    if (D.gaji) q('[data-gaji]').value = A.num(D.gaji); var pilih = q('[data-modal]'); if (A.$$('option', pilih).some(function (o) { return +o.value === modal; })) pilih.value = String(modal); else { pilih.value = 'lain'; q('[data-lain]').hidden = false; q('#tr-lain').value = A.num(modal); } q('[data-judulmodal]').textContent = T.singkat(modal); if (pakai() > modal) beli = {}; segar(); T.uji = { beli: function () { return beli; }, sisa: sisa };
+  });
+})(typeof window !== 'undefined' ? window : globalThis);

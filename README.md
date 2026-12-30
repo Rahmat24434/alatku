@@ -1,6 +1,6 @@
 # Alatku
 
-949 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+954 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -423,6 +423,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Kalkulator**
 
 - [Kalkulator](https://urusanku.id/alatku/kalkulator-online.html): Kalkulator biasa dengan riwayat, persen, memori, dan terbilang.
+- [Olahraga di Rumah](https://urusanku.id/alatku/olahraga-di-rumah.html): 9 program latihan tanpa alat dengan peraga bergerak dan aba-aba.
 - [Masak dari Isi Kulkas](https://urusanku.id/alatku/masak-dari-bahan.html): Centang bahan yang ada, langsung muncul masakannya.
 - [Mana Lebih Murah](https://urusanku.id/alatku/bandingkan-harga.html): Bandingkan harga barang yang isinya berbeda, termasuk promonya.
 - [Hitung Kebutuhan Plafon](https://urusanku.id/alatku/kebutuhan-plafon.html): Gypsum, GRC, atau PVC, lengkap dengan hollownya.
@@ -621,6 +622,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Layar Kelas](https://urusanku.id/alatku/layar-kelas.html): Timer, pilih nama, kelompok, dan meter suara di satu layar.
 - [Kartu Jawaban](https://urusanku.id/alatku/kartu-jawaban.html): Siswa mengangkat kartu, kamera guru membaca jawabannya.
 - [Lab IPA Virtual](https://urusanku.id/alatku/simulasi-ipa.html): 13 percobaan fisika dan kimia yang bisa diutak-atik.
+- [Laut Terdalam](https://urusanku.id/alatku/laut-terdalam.html): Menyelam 10.935 meter sampai dasar Palung Mariana sambil bertemu penghuninya.
 - [Peta Bintang](https://urusanku.id/alatku/peta-bintang.html): Lihat rasi, planet, dan Bulan di langit kotamu malam ini.
 - [Penulis Rumus Matematika](https://urusanku.id/alatku/penulis-rumus.html): Tulis rumus rapi, salin ke Word atau unduh gambar.
 - [Belajar Not Balok](https://urusanku.id/alatku/belajar-not-balok.html): Latihan membaca not di kunci G dan F.
@@ -776,6 +778,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Game & Kuis**
 
 - [Game Online Gratis](https://urusanku.id/alatku/game-online.html): Kumpulan game ringan tanpa download, tanpa daftar.
+- [Habiskan 1 Triliun](https://urusanku.id/alatku/habiskan-1-triliun.html): Belanjakan uang satu triliun rupiah untuk 49 macam barang.
 - [Lingkaran Sempurna](https://urusanku.id/alatku/lingkaran-sempurna.html): Seberapa bulat lingkaran buatan tanganmu?
 - [Pesawat Pixel](https://urusanku.id/alatku/game-pesawat.html): Game tembak-tembakan pesawat gaya konsol lama.
 - [Game Retro](https://urusanku.id/alatku/game-retro.html): Kumpulan game jadul yang bisa langsung dimainkan.
@@ -849,6 +852,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 
 **Waktu**
 
+- [Surat untuk Masa Depan](https://urusanku.id/alatku/surat-masa-depan.html): Tulis surat untuk dirimu, lalu buka lagi pada tanggal yang kamu pilih.
 - [Cari Waktu Kumpul](https://urusanku.id/alatku/cari-waktu-kumpul.html): Tiap orang menandai jam kosong, waktu yang cocok langsung terlihat.
 - [Rencana Perjalanan](https://urusanku.id/alatku/rencana-perjalanan.html): Itinerary per hari dengan biaya per orang.
 - [Pengingat Masa Berlaku](https://urusanku.id/alatku/pengingat-dokumen.html): SIM, STNK, paspor, garansi, dan kontrak rumah.
@@ -919,6 +923,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 **Tes Online**
 
 - [Tes Kecepatan Internet](https://urusanku.id/alatku/tes-kecepatan-internet.html): Ukur unduhan, unggahan, dan ping WiFi atau kuota.
+- [Tes Otak](https://urusanku.id/alatku/tes-otak.html): Tujuh permainan pendek: reaksi, ingatan, dan ketelitian.
 - [Cek Website Down](https://urusanku.id/alatku/cek-website-down.html): Situsnya yang mati, atau internetmu?
 - [Cermin Online](https://urusanku.id/alatku/cermin-online.html): Kamera depan jadi cermin, lengkap dengan lampu bingkai.
 - [Kaca Pembesar](https://urusanku.id/alatku/kaca-pembesar.html): Baca tulisan kecil lewat kamera, sampai 10 kali.
