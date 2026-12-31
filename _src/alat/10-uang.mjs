@@ -88,7 +88,7 @@ export default [
     title: 'Kalkulator Biaya Bensin Perjalanan dan Mudik', desc: 'Hitung liter dan biaya BBM dari jarak dan irit kendaraan, tambah tol, lalu bagi patungan per orang. Untuk motor dan mobil.',
     faq: [['Bagaimana tahu irit kendaraanku?', 'Isi tangki sampai penuh dan catat kilometernya. Setelah dipakai, isi penuh lagi. Bagi jarak yang ditempuh dengan liter yang diisikan. Lebih tepat daripada angka brosur.'], ['Kenapa hasil di jalan bisa lebih boros?', 'Macet, tanjakan, muatan, ban kurang angin, dan AC membuat BBM lebih cepat habis. Untuk mudik, tambahkan cadangan 10% sampai 20%.']],
     how: ['Isi jarak sekali jalan dan centang pulang pergi kalau perlu.', 'Isi irit kendaraan, atau pilih contoh di bawah kolomnya.', 'Isi harga BBM di SPBU, tol, dan jumlah orang yang patungan.'],
-    terkait: ['konversi-panjang', 'konversi-volume', 'kalkulator-persen'],
+    terkait: ['perencana-mudik', 'konversi-panjang', 'konversi-volume', 'kalkulator-persen'],
   },
   {
     id: 'kebutuhan-keramik', cat: 'hit', kalk: 'kebutuhan-keramik', ikon: 'grid-3x3', name: 'Hitung Kebutuhan Keramik',

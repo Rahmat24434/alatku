@@ -84,7 +84,7 @@ ${F('Pesan', `<textarea id="${K}--pesan" rows="6" maxlength="1500" placeholder="
     id: 'ucapan-idul-fitri', ikon: 'moon-star', name: 'Ucapan Idul Fitri 1448 H', short: 'Selamat Lebaran 2027, resmi, akrab, dan lucu.', grup: UCAPAN.lebaran, atur: { tema: 'lebaran' }, kata: 'ucapan idul fitri lebaran 2027 1448 h minal aidin wal faizin mohon maaf lahir batin taqabbalallahu minna wa minkum untuk keluarga atasan pelanggan bahasa inggris eid mubarak',
     title: 'Ucapan Idul Fitri 1448 H (Lebaran 2027) Siap Salin', desc: 'Kumpulan ucapan selamat Idul Fitri 1448 H atau Lebaran 2027 yang siap disalin: resmi, untuk keluarga, teman, pelanggan, lucu, dan bahasa Inggris.',
     faq: [['Apa arti taqabbalallahu minna wa minkum?', 'Semoga Allah menerima amal ibadah kami dan kalian. Para sahabat Nabi saling mengucapkannya saat hari raya.'], ['Kapan Idul Fitri 1448 H?', 'Menurut kalender libur nasional, 10 dan 11 Maret 2027. Pemerintah menetapkannya lewat sidang isbat.'], PRIV],
-    terkait: [K, 'kartu-ucapan', 'template-story', 'buat-caption', 'ucapan-tahun-baru'],
+    terkait: ['perencana-mudik', K, 'kartu-ucapan', 'template-story', 'buat-caption', 'ucapan-tahun-baru'],
   }),
   halaman({
     id: 'ucapan-isra-miraj', ikon: 'sparkles', name: 'Ucapan Isra Mikraj 1448 H', short: 'Untuk grup WA, sekolah, kantor, dan tema spanduk.', grup: UCAPAN.isra, atur: { tema: 'isra' }, kata: 'ucapan isra miraj 2027 isra mikraj 1448 h kata kata isra miraj tema isra miraj spanduk banner gambar kartu ucapan selamat memperingati isra miraj 27 rajab untuk sekolah kantor instansi grup wa bahasa inggris',

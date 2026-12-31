@@ -51,5 +51,5 @@ export default [
     sumber: [['Miller 1956, The Magical Number Seven', 'https://doi.org/10.1037/h0043158'], ['Cowan 2001, kapasitas ingatan jangka pendek', 'https://doi.org/10.1017/S0140525X01003922']],
     how: ['Pilih satu tes, atau tekan <strong>Kerjakan semua</strong>.', 'Baca aturannya, lalu tekan <strong>Mulai</strong>.', 'Setelah selesai, lihat rekormu dan ulangi kapan saja.'],
     faq: [['Apakah catatanku dikirim ke tempat lain?', 'Tidak. Rekor dan riwayat disimpan di browser perangkat ini, dan hilang kalau data browser dihapus.'], ['Berapa hasil yang bagus?', 'Tidak ada patokan tunggal. Untuk mengingat deret angka, sekitar tujuh sudah wajar bagi orang dewasa. Yang paling berguna adalah membandingkan dengan hasilmu sendiri.'], ['Kenapa reaksiku lebih lambat di laptop?', 'Papan sentuh, tetikus tanpa kabel, dan layar menambah jeda. Coba dengan tetikus berkabel atau di HP.']],
-    terkait: ['tes-reaksi', 'memori', 'lingkaran-sempurna', 'tes-cps', 'tes-buta-warna', 'sudoku', 'cari-perbedaan', 'game-online'] },
+    terkait: ['tes-kebal-tipu', 'tes-reaksi', 'memori', 'lingkaran-sempurna', 'tes-cps', 'tes-buta-warna', 'sudoku', 'cari-perbedaan', 'game-online'] },
 ];

@@ -35,7 +35,7 @@ export default [
 3. Rina putri salju 2 0812 3456 7890</pre><p>Nama produknya dicocokkan dengan daftar produkmu. Periksa hasilnya sebelum disimpan.</p><h2>Supaya pesanan tidak terlewat</h2><ul><li>Tentukan batas akhir pemesanan dan tulis di grup.</li><li>Minta uang muka untuk pesanan besar.</li><li>Buka <strong>Produksi</strong> sehari sebelumnya untuk menghitung bahan.</li><li>Kabari pelanggan begitu pesanannya siap.</li></ul>`,
     how: ['Klik <strong>Pesanan baru</strong> dan isi nama, produk, serta tanggalnya.', 'Buka <strong>Produksi</strong> untuk melihat jumlah yang harus dibuat.', 'Klik tombol biru di kartu untuk memajukan statusnya.'],
     faq: [['Bisa dipakai untuk katering dan snack box?', 'Bisa. Isi nama paketnya sebagai produk, lalu tulis jam pengambilan dan alamat antarnya.'], ['Bagaimana menghitung uang muka?', 'Isi di <strong>Sudah dibayar</strong>. Kekurangannya muncul di kartu, nota, dan pesan WhatsApp.'], ['Harga produknya naik, pesanan lama ikut berubah?', 'Tidak. Pesanan lama tetap memakai harga saat dicatat.'], AMAN, HILANG],
-    terkait: ['stok-barang', 'hpp-makanan', 'kalkulator-harga-jual', 'skala-resep', 'label-produk'],
+    terkait: ['modal-hampers', 'stok-barang', 'hpp-makanan', 'kalkulator-harga-jual', 'skala-resep', 'label-produk'],
   },
   {
     id: 'aplikasi-servis', cat: 'usaha', ikon: 'wrench', name: 'Aplikasi Servis', short: 'Servis HP, laptop, elektronik, dan bengkel.', kata: 'aplikasi servis hp gratis aplikasi service laptop aplikasi bengkel gratis tanda terima servis nota servis hp nota service laptop kartu garansi servis aplikasi servis elektronik servis ac catatan servis pelanggan aplikasi teknisi nota bengkel motor tanda terima service',
