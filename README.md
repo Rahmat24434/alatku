@@ -1,6 +1,6 @@
 # Alatku
 
-958 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+962 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -603,6 +603,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Catatan Meteran Listrik dan Air](https://urusanku.id/alatku/catatan-meteran.html): Pemakaian per hari dan kapan token habis.
 - [Latihan Napas](https://urusanku.id/alatku/latihan-napas.html): Ikuti lingkarannya untuk bernapas pelan dan teratur.
 - [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
+- [Contekan SPT Coretax](https://urusanku.id/alatku/isi-spt-coretax.html): Jawab beberapa pertanyaan, lalu salin isian tiap kolom SPT Tahunan.
 - [Menu Sahur dan Buka 30 Hari](https://urusanku.id/alatku/menu-buka-puasa.html): Menu sebulan tanpa mengulang, lengkap dengan belanjaannya.
 - [Masak Apa Hari Ini](https://urusanku.id/alatku/menu-masakan.html): Ide masakan rumahan, resep ringkas, dan daftar belanja.
 - [Catatan Tensi](https://urusanku.id/alatku/catatan-tensi.html): Catat tekanan darah, lihat grafiknya, dan cetak untuk dokter.
@@ -742,6 +743,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Simulasi Wujud Zat](https://urusanku.id/alatku/simulasi-wujud-zat.html): Panaskan partikel dari es sampai uap.
 - [Simulasi pH](https://urusanku.id/alatku/simulasi-ph.html): Uji cairan dengan lakmus, kol ungu, dan kunyit.
 - [Susun Atom](https://urusanku.id/alatku/simulasi-atom.html): Tambah proton, neutron, dan elektron.
+- [Rute Kuliah dan Beasiswa 2027](https://urusanku.id/alatku/jadwal-kuliah-beasiswa.html): Jadwal SNBP, SNBT, KIP Kuliah, LPDP, dan beasiswa lain di satu garis waktu.
 - [Buku Kegiatan Ramadan](https://urusanku.id/alatku/buku-ramadan.html): Catatan ibadah, tadarus, dan ceramah untuk siswa TK sampai SMA.
 - [Kas Kelas](https://urusanku.id/alatku/kas-kelas.html): Kas mingguan kelas, siapa belum bayar, dan laporannya.
 - [Kartu Ujian](https://urusanku.id/alatku/kartu-ujian.html): Kartu peserta satu kelas dari satu daftar nama.
@@ -977,6 +979,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Kode Telepon Daerah](https://urusanku.id/alatku/kode-telepon.html): Kode area 021, 0511, 0274, dan kota lain.
 - [Tautan Layanan Resmi](https://urusanku.id/alatku/layanan-resmi.html): Situs resmi pajak, BPJS, CPNS, bansos, NISN, dan lainnya.
 - [Cek Desil Bansos](https://urusanku.id/alatku/cek-desil.html): Situs resmi cek desil DTSEN dan arti desil 1 sampai 10.
+- [Pertolongan Pertama](https://urusanku.id/alatku/pertolongan-pertama.html): Tersedak, luka bakar, kejang, atau tidak bernapas: langkah bergambar.
 
 **Keamanan & Pengembang**
 
@@ -1011,3 +1014,4 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Konversi Timestamp Unix](https://urusanku.id/alatku/timestamp-unix.html): Epoch ke tanggal WIB dan sebaliknya.
 - [Tes Regex](https://urusanku.id/alatku/tes-regex.html): Uji pola regex dengan sorotan langsung.
 - [JWT Decoder](https://urusanku.id/alatku/jwt-decode.html): Baca isi token JWT dan masa berlakunya.
+- [Darurat Digital](https://urusanku.id/alatku/darurat-digital.html): Akun dibajak, tertipu, atau HP hilang: ikuti langkahnya satu per satu.
