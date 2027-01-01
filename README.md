@@ -1,6 +1,6 @@
 # Alatku
 
-964 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+969 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -603,7 +603,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Catatan Meteran Listrik dan Air](https://urusanku.id/alatku/catatan-meteran.html): Pemakaian per hari dan kapan token habis.
 - [Latihan Napas](https://urusanku.id/alatku/latihan-napas.html): Ikuti lingkarannya untuk bernapas pelan dan teratur.
 - [Kalkulator MAP](https://urusanku.id/alatku/kalkulator-map.html): Tekanan arteri rata-rata dari tensi, dengan caranya.
+- [Rencana Kebun Rumah](https://urusanku.id/alatku/rencana-kebun.html): Susun sayur per petak, lihat tumbuhnya, dan dapatkan jadwal tanam sampai panen.
 - [Contekan SPT Coretax](https://urusanku.id/alatku/isi-spt-coretax.html): Jawab beberapa pertanyaan, lalu salin isian tiap kolom SPT Tahunan.
+- [Resep Viral 2026](https://urusanku.id/alatku/resep-viral.html): Delapan resep yang ramai tahun ini, takarannya mengikuti jumlah, dengan mode masak.
 - [Menu Sahur dan Buka 30 Hari](https://urusanku.id/alatku/menu-buka-puasa.html): Menu sebulan tanpa mengulang, lengkap dengan belanjaannya.
 - [Masak Apa Hari Ini](https://urusanku.id/alatku/menu-masakan.html): Ide masakan rumahan, resep ringkas, dan daftar belanja.
 - [Catatan Tensi](https://urusanku.id/alatku/catatan-tensi.html): Catat tekanan darah, lihat grafiknya, dan cetak untuk dokter.
@@ -853,6 +855,9 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Buat Kuis Online](https://urusanku.id/alatku/buat-kuis.html): Tulis soal, bagikan tautannya, nilai langsung keluar.
 - [Belajar Mengetik 10 Jari](https://urusanku.id/alatku/belajar-mengetik.html): 20 pelajaran bertahap dan game kata jatuh.
 - [Puzzle Foto](https://urusanku.id/alatku/puzzle-foto.html): Ubah fotomu jadi puzzle 12 sampai 150 keping.
+- [Kuis Iseng](https://urusanku.id/alatku/kuis-iseng.html): Empat kuis semenit dari si Oren. Hasilnya kartu bergambar yang bisa dikirim.
+- [Kucing Oren Tipe Apa](https://urusanku.id/alatku/kucing-oren.html): Tujuh pertanyaan untuk tahu kamu kucing oren yang mana.
+- [Kenapa Aku Masih Jomblo](https://urusanku.id/alatku/kenapa-aku-jomblo.html): Kuis semenit dengan jawaban yang jujur, tetapi tidak menyakitkan.
 
 **Waktu**
 
