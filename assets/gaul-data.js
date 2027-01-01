@@ -3,6 +3,7 @@
   'use strict';
   var A = w.Alatku = w.Alatku || {};
   A.GAUL = `afk|g|sedang tidak di tempat|Away from keyboard. Dipakai saat pemain meninggalkan permainan atau tidak membalas pesan.|Sebentar ya, aku AFK lima menit.
+ai slop|a|konten AI asal jadi|Gambar, video, atau tulisan buatan AI yang dibuat massal tanpa diperiksa.|Berandaku penuh AI slop.
 akamsi|s|orang asli daerah itu|Singkatan dari anak kampung sini.|Tanya jalan ke akamsi saja, pasti tahu.
 alay|u|berlebihan|Gaya atau tulisan yang berlebihan dan ingin menarik perhatian.|Tulisan huruf besar kecilnya alay banget.
 ambis|k|sangat mengejar target|Dari kata ambisius. Biasanya untuk orang yang belajar atau bekerja sangat keras.|Dia ambis, pulang sekolah langsung les lagi.
@@ -13,19 +14,23 @@ anak senja|p||Orang yang menyukai senja, kopi, dan kata-kata puitis.|Fotonya mat
 anomali|u|sesuatu yang tidak biasa|Sebutan untuk orang atau kejadian yang tingkahnya di luar kebiasaan.|Kucing takut tikus, anomali.
 ansos|s|jarang bergaul|Singkatan dari antisosial. Dalam obrolan berarti orang yang jarang bergaul.|Jangan ansos, ikut nongkrong dong.
 asap|s|secepatnya|As soon as possible.|Tolong kirim berkasnya ASAP.
+ate|a|tampil sempurna|Memuji orang yang melakukan sesuatu tanpa cela.|Penampilannya tadi ate banget.
 aura|m|kesan keren|Kesan keren seseorang. Sering ditulis seperti nilai, misalnya aura +1000.|Tetap tenang saat jatuh, aura naik.
 aura farming|m|berlagak keren|Melakukan sesuatu supaya terlihat keren tanpa banyak usaha.|Berdiri di ujung perahu begitu, aura farming.
 auto|u|langsung|Pasti atau langsung terjadi.|Dengar lagunya auto joget.
 b aja|s|biasa saja|B dibaca be, kependekan dari biasa aja.|Filmnya B aja menurutku.
 baper|s|mudah tersinggung|Singkatan dari bawa perasaan: mudah terbawa perasaan.|Cuma bercanda, jangan baper.
+beige flag|a|kebiasaan unik yang netral|Kebiasaan seseorang yang tidak buruk dan tidak istimewa, hanya unik.|Beige flag dia: makan bakso memakai sumpit.
 bestie|a|sahabat|Sahabat dekat. Kadang dipakai untuk menyapa siapa saja.|Semangat ujiannya, bestie.
 bete|s|kesal|Dari bad mood. Kesal atau bosan.|Bete banget nunggu dua jam.
 bff|s|sahabat selamanya|Best friends forever.|Kami BFF sejak SMP.
+bhap/bhaap/bhapp|m|nah, pas sekali|Celetukan untuk menanggapi sesuatu yang pas, janggal, atau mengejutkan. Ramai setelah dipakai trio Grindboys di podcast mereka.|Katanya batuk, tetapi malah merokok. Bhap!
 bias|a|anggota favorit|Anggota grup idola yang paling disukai.|Bias kamu siapa di grup itu?
 bocil|s|anak kecil|Singkatan dari bocah cilik.|Lapangannya penuh bocil main bola.
 bokap/bokapnya|u|ayah|Ayah.|Bokap gue lagi dinas luar kota.
 bokek|u|tidak punya uang|Kehabisan uang.|Akhir bulan begini aku bokek.
 boncos|u|rugi|Pengeluaran lebih besar daripada pemasukan.|Iklannya jalan terus, hasilnya boncos.
+brainrot|a|tontonan receh yang merusak fokus|Video pendek yang aneh dan berulang, atau keadaan setelah terlalu banyak menontonnya.|Seharian menonton brainrot, jadi susah fokus.
 btw|s|omong-omong|By the way. Dipakai untuk mengganti topik.|BTW, besok jadi berangkat?
 bucin|s|terlalu cinta|Singkatan dari budak cinta: rela melakukan apa saja demi pasangan.|Hujan deras dijemput juga, bucin.
 bukber|r|buka bersama|Buka puasa bersama.|Bukber alumni hari Sabtu ya.
@@ -40,10 +45,14 @@ check out/checkout/co|m|membeli|Menyelesaikan pembelian di toko daring.|Akhirnya
 chill|a|santai|Tenang dan santai.|Chill saja, masih lama.
 circle|p|lingkaran pertemanan|Kelompok teman dekat.|Beda circle, jadi jarang ketemu.
 clickbait|m||Judul yang memancing supaya diklik, tetapi isinya tidak sesuai.|Judulnya heboh, ternyata clickbait.
+clock it|a|tepat sekali|Membenarkan ucapan yang tepat sasaran, sering sambil mengetukkan jari.|Kamu bilang dia sebenarnya capek? Clock it.
 cmiiw|s|koreksi kalau salah|Correct me if I'm wrong.|Tutupnya jam lima, CMIIW.
 cod|m|bayar di tempat|Cash on delivery: membayar saat barang diterima.|Bisa COD di depan kampus?
+coded|a|bergaya seperti|Ditaruh di belakang kata lain untuk menyebut sesuatu yang mirip suatu tokoh atau suasana.|Kamarmu kucing coded banget, empuk semua.
 comeback|a|rilis lagu baru|Grup idola merilis karya baru. Bisa juga berarti kembali.|Grup favoritku comeback bulan depan.
 cooked|a|tamat|Berada dalam masalah besar.|Belum belajar sama sekali, aku cooked.
+crash out|a|hilang kendali|Meledak lalu bertindak tanpa pikir panjang.|Jangan crash out dulu, dengarkan penjelasannya.
+crine|a|menangis karena tertawa|Pelesetan dari crying, untuk sesuatu yang sangat lucu.|Videonya bikin crine.
 cringe|a|menggelikan|Membuat geli atau malu saat melihatnya.|Baca status lamaku sendiri, cringe.
 crush|p|orang yang disukai|Orang yang diam-diam disukai.|Crush aku lewat, pura-pura sibuk.
 cuan|u|untung|Keuntungan, terutama uang.|Jualan takjil lumayan cuan.
@@ -89,10 +98,13 @@ gws|s|semoga cepat sembuh|Get well soon.|GWS ya, istirahat dulu.
 halu|s|berkhayal|Dari halusinasi. Berkhayal tentang hal yang tidak nyata.|Pacarnya artis Korea katanya, halu.
 hbd|s|selamat ulang tahun|Happy birthday.|HBD, sehat selalu.
 healing|a|menenangkan diri|Arti aslinya pemulihan. Dalam obrolan berarti berlibur atau beristirahat.|Akhir pekan healing ke pantai.
+hihu|m||Seruan jail setelah mengerjai teman, tanda bahwa yang tadi hanya bercanda.|Besok ada kuis. Hihu, bohong.
 hoki|u|beruntung|Dari bahasa Hokkien, berarti nasib baik.|Hoki banget dapat kursi terakhir.
+hopecore|a||Konten yang membuat hati hangat dan memberi harapan.|Video kakek mengantar cucunya itu hopecore sekali.
 hts|p|hubungan tanpa status|Dekat seperti pasangan, tetapi tidak ada kejelasan.|Sudah setahun HTS.
 hype|a|ramai dibicarakan|Sedang banyak dibicarakan orang.|Tempat makannya lagi hype.
 imo/imho|s|menurut saya|In my opinion atau in my humble opinion.|IMO, warna biru lebih cocok.
+in this economy|a|dengan keadaan ekonomi begini|Jawaban sinis untuk sesuatu yang terasa terlalu mahal.|Kopi enam puluh ribu? In this economy?
 insecure|a|tidak percaya diri|Merasa kurang dibanding orang lain.|Lihat nilainya jadi insecure.
 irl|s|di dunia nyata|In real life.|Akhirnya ketemu IRL.
 iykyk|s|yang tahu pasti paham|If you know, you know.|Kantin belakang jam sepuluh, IYKYK.
@@ -102,8 +114,12 @@ jastip|s|jasa titip|Layanan membelikan barang titipan orang lain.|Buka jastip da
 jayus|u|tidak lucu|Lelucon yang gagal.|Jayus, tapi aku tetap ketawa.
 jedag-jedug/jedag jedug|m||Gaya video dengan potongan cepat mengikuti dentuman musik.|Foto liburannya dibuat jedag-jedug.
 jomblo|p|tidak punya pasangan|Belum punya pasangan. Bentuk bakunya jomlo.|Malam minggu di rumah, namanya juga jomblo.
+josjis|u|mantap|Pelesetan dari jos, untuk memuji sesuatu.|Nasi gorengnya josjis!
 jujurly|u|sejujurnya|Campuran jujur dan akhiran bahasa Inggris -ly.|Jujurly aku lebih suka yang lama.
 julid|u|suka menyindir|Iri lalu berkomentar pedas tentang orang lain.|Tetangganya julid.
+jurjang/jujur janggal|s|jujur, ini aneh|Singkatan dari jujur janggal. Untuk sesuatu yang mencurigakan atau tidak masuk akal.|Diskon 95 persen? Jurjang, sih.
+kabur aja dulu|m||Tagar tentang keinginan belajar atau bekerja di luar negeri, ramai sejak 2025.|Lihat harga kos, langsung kepikiran kabur aja dulu.
+kalbota|s|kalau boleh tahu|Singkatan untuk membuka pertanyaan.|Kalbota, beli sepatunya di mana?
 kane|b|enak|Kata enak yang dibaca terbalik.|Baksonya kane.
 kating|k|kakak tingkat|Mahasiswa angkatan di atas.|Pinjam catatan kating.
 kaum mendang-mending|m||Orang yang selalu menghitung untung rugi sebelum membeli.|Mending yang bekas, aku kaum mendang-mending.
@@ -115,6 +131,7 @@ komuk|s|raut muka|Singkatan dari kondisi muka.|Lihat komuknya waktu kaget.
 kudet|s|ketinggalan kabar|Singkatan dari kurang update.|Aku kudet soal film baru.
 kulkas dua pintu|p|orang yang sangat dingin|Orang yang sikapnya sangat dingin dan jarang bicara.|Ditanya cuma mengangguk, kulkas dua pintu.
 kuy|b|yuk|Kata yuk yang dibaca terbalik.|Kuy makan.
+larp|a|berpura-pura|Dari live action role play. Menyindir orang yang berpura-pura punya gaya hidup atau sifat tertentu.|Foto di mobil orang lagi, LARP jadi orang kaya.
 ldr|p|hubungan jarak jauh|Long distance relationship.|Sudah dua tahun LDR.
 lebay|u|berlebihan|Reaksi yang berlebihan.|Cuma kegores, lebay.
 lemot|s|lambat|Dari lemah otak. Lambat berpikir atau lambat bekerja, misalnya internet.|Sinyalnya lemot.
@@ -122,13 +139,18 @@ let him cook|a|biarkan dia bekerja|Biarkan dia menyelesaikan caranya sendiri.|Ja
 literally|a|benar-benar|Arti aslinya secara harfiah. Dipakai untuk menegaskan.|Aku literally baru sampai.
 lo/lu|u|kamu|Kamu, dalam ragam Jakarta.|Lo di mana?
 lol|s|tertawa|Laughing out loud.|Salah kirim grup, LOL.
+looksmaxxing|a|usaha memperbaiki penampilan|Merawat kulit, berolahraga, dan menata rambut supaya lebih menarik. Hati-hati, sebagian saran di internet terlalu ekstrem.|Mulai looksmaxxing dari tidur cukup dulu.
+lore|a|latar belakang cerita|Kisah lama di balik seseorang atau sebuah kejadian.|Aku baru tahu lore kenapa mereka tidak akur.
 love bombing|p||Memberi perhatian dan hadiah berlebihan di awal hubungan untuk mengikat seseorang.|Baru seminggu sudah segitunya, hati-hati love bombing.
 lowkey|a|diam-diam|Tidak mencolok atau diam-diam.|Aku lowkey suka lagunya.
 maba|k|mahasiswa baru|Mahasiswa baru.|Maba kumpul di aula jam tujuh.
 mabar|g|main bersama|Singkatan dari main bareng.|Mabar nanti malam?
 mager|s|malas bergerak|Singkatan dari malas gerak.|Hujan begini mager keluar.
+main character energy/main character|a|merasa jadi tokoh utama|Percaya diri dan menikmati suasana seolah hidupnya sebuah film.|Jalan sendirian sambil mendengarkan lagu, main character energy.
 maksi|k|makan siang|Makan siang.|Maksi di kantin saja.
+manifestasi/manifesting|a|membayangkan keinginan terwujud|Meyakini sesuatu akan terjadi, biasanya sambil mengusahakannya.|Manifestasi lulus tahun ini.
 mantul|s|mantap|Singkatan dari mantap betul.|Sotonya mantul.
+marapthon|m||Gabungan kata maraton dan nama Arap: siaran langsung berhari-hari tanpa putus oleh Reza Arap dan teman-temannya.|Begadang lagi karena menonton marapthon.
 matkul|k|mata kuliah|Mata kuliah.|Matkul ini tiga SKS.
 me time|a|waktu untuk diri sendiri|Waktu untuk melakukan hal yang disukai sendirian.|Hari ini me time dulu.
 mewing|m||Menempelkan lidah ke langit-langit mulut supaya rahang terlihat tegas. Manfaatnya belum terbukti kuat secara medis.|Difoto langsung mewing.
@@ -147,6 +169,7 @@ ngl|s|jujur saja|Not gonna lie.|NGL, endingnya bikin nangis.
 no cap|a|tidak bohong|Sungguh, tidak berbohong.|Ini nasi goreng terenak, no cap.
 nobar|s|menonton bersama|Singkatan dari nonton bareng.|Nobar final di balai desa.
 nolep|a|jarang bergaul|Dari no life.|Libur dua minggu nolep di kamar.
+nonchalant|a|tenang dan cuek|Bersikap biasa saja walaupun keadaannya penting.|Ditagih tugas, dia tetap nonchalant.
 nongki|u|duduk santai bersama teman|Dari nongkrong.|Nongki di angkringan.
 noob|g|pemula|Pemain baru atau yang belum mahir.|Aku masih noob.
 npc|g|orang yang tidak penting|Non-playable character, tokoh gim yang tidak dimainkan. Dipakai untuk orang yang seperti latar saja.|Di acara itu aku cuma jadi NPC.
@@ -154,15 +177,19 @@ nt|g|usaha yang bagus|Nice try. Kadang dipakai menyindir.|NT, hampir masuk.
 nyokap|u|ibu|Ibu.|Nyokap masak rendang.
 oot|s|di luar topik|Out of topic.|Maaf OOT, ada yang punya charger?
 ootd|m|busana hari ini|Outfit of the day.|OOTD ke kondangan.
+orang have/orang haven't|m|orang berada dan orang pas-pasan|Bercandaan tentang orang yang punya uang dan yang tidak.|Orang have tinggal pesan, aku menunggu diskon.
 otw|s|dalam perjalanan|On the way.|Aku OTW, sepuluh menit lagi.
 ovt|s|terlalu banyak berpikir|Overthinking.|Belum dibalas satu jam sudah OVT.
 pansos|s|menumpang tenar|Singkatan dari panjat sosial.|Bikin drama supaya viral, pansos.
 pap|m|kirim foto|Dari post a picture.|PAP kalau sudah sampai.
 pc|m|pesan pribadi|Personal chat.|Nanti aku PC ya.
 pdkt|p|pendekatan|Masa saling mengenal sebelum menjadi pasangan.|PDKT-nya tiga bulan.
+peak|a|puncaknya|Sesuatu yang dianggap paling bagus di jenisnya.|Episode terakhirnya peak.
+performative|a|demi terlihat bagus|Melakukan sesuatu untuk citra, bukan karena memang suka.|Bawa buku ke kafe tetapi tidak dibaca, performative.
 pewe|s|posisi nyaman|Singkatan dari posisi wenak.|Sudah pewe, malas pindah.
 php|s|memberi harapan palsu|Singkatan dari pemberi harapan palsu.|Katanya mau datang, PHP.
 pick me|p||Orang yang merendahkan orang lain supaya terlihat berbeda dan disukai.|"Aku tidak seperti yang lain", pick me banget.
+plenger|u|konyol dan seenaknya|Untuk orang atau tingkah yang aneh, acak, dan lucu. Bisa ejekan, bisa pujian, tergantung seberapa akrab.|Kelakuanmu plenger banget, sih.
 plot twist|a|kejadian tak terduga|Perubahan cerita yang tidak disangka.|Plot twist, ternyata mereka saudara.
 pov|m|sudut pandang|Point of view. Di video pendek berarti penonton diajak membayangkan satu keadaan.|POV: kamu anak pertama.
 pp|m|foto profil|Foto profil. Untuk perjalanan berarti pulang pergi.|PP barunya bagus.
@@ -190,11 +217,13 @@ shipper|a||Penggemar yang mendukung dua orang menjadi pasangan.|Dia shipper pasa
 sigma|m||Sebutan untuk orang yang mandiri dan tidak peduli pendapat orang. Sekarang lebih sering jadi candaan.|Makan sendirian di pojok, sigma.
 silent treatment|p|mendiamkan|Sengaja tidak mengajak bicara untuk menghukum.|Kalau marah bicara, jangan silent treatment.
 situationship|p|hubungan yang tidak jelas|Hubungan yang lebih dari teman, tetapi tidak pernah dipastikan.|Itu namanya situationship.
+six seven/6-7/67|m||Seruan dari lagu rap Amerika yang jadi lelucon di mana-mana. Tidak punya arti tetap.|Ditanya umur malah menjawab six seven.
 skibidi|m||Kata lucu-lucuan tanpa arti tetap, dari serial animasi di YouTube.|Anak-anak bilang skibidi terus.
 skip|a|lewati|Tidak ikut atau tidak mau.|Aku skip dulu, lagi hemat.
 sksd|s|berlagak akrab|Singkatan dari sok kenal sok dekat.|Baru ketemu sudah SKSD.
 skuy|b|ayo|Dari kata yuk yang dibalik, diberi s di depan.|Skuy berangkat.
 slay|a|tampil memukau|Tampil atau bekerja dengan sangat baik.|Gaunnya slay.
+soft launch|a|mengenalkan diam-diam|Memberi petunjuk tentang pasangan atau rencana baru tanpa menyebut namanya.|Cuma mengunggah foto dua gelas kopi, soft launch ya?
 sotoy|u|sok tahu|Bersikap seolah tahu.|Jangan sotoy.
 spill|a|bocorkan|Memberi tahu informasi yang dicari orang.|Spill tokonya dong.
 spoiler|a|bocoran cerita|Membocorkan isi cerita kepada yang belum menonton.|Jangan spoiler.
@@ -212,6 +241,7 @@ tmi|s|terlalu banyak bercerita|Too much information.|Maaf TMI.
 toxic|a|berpengaruh buruk|Membawa pengaruh buruk atau menyakitkan.|Keluar dari pertemanan yang toxic.
 trust issue|a|sulit percaya|Sulit percaya karena pernah dikecewakan.|Aku trust issue sama ramalan cuaca.
 ttm|p|teman tapi mesra|Dekat seperti pasangan, tetapi mengaku teman.|Mereka cuma TTM.
+tung tung tung sahur|m||Tokoh kentungan bermuka orang dari video AI yang mendunia. Asalnya dari bunyi membangunkan sahur.|Adikku hafal semua tokoh tung tung tung sahur.
 underrated|a|kurang dihargai|Bagus, tetapi belum banyak yang tahu.|Warung ini underrated.
 unmood|a|sedang tidak bersemangat|Sedang tidak ingin melakukan apa-apa. Dalam bahasa Inggris yang benar: not in the mood.|Lagi unmood, besok saja.
 uwu|m|menggemaskan|Ekspresi untuk hal yang manis dan menggemaskan.|Kakek nenek gandengan, uwu.
@@ -224,6 +254,7 @@ war takjil|r|berebut takjil|Berburu takjil sebelum habis menjelang berbuka.|Jam 
 warlok|s|warga lokal|Penduduk setempat.|Kata warlok jalannya ditutup.
 wfa|k|bekerja dari mana saja|Work from anywhere.|Minggu ini WFA.
 wfh|k|bekerja dari rumah|Work from home.|Hari Jumat WFH.
+when ya/when yah|p|kapan, ya|Campuran bahasa Inggris dan Indonesia saat ingin ikut merasakan yang dialami orang lain.|Teman-teman sudah liburan semua. Aku when ya?
 wibu|a||Penggemar berat budaya populer Jepang seperti anime dan manga.|Kamarnya penuh figur, wibu sejati.
 wkwk/wkwkwk|s|haha|Tulisan tertawa khas Indonesia.|Salah masuk kelas wkwk.
 wyatb|s|semoga yang terbaik untukmu|Wish you all the best.|HBD, WYATB.

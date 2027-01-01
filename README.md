@@ -1,6 +1,6 @@
 # Alatku
 
-962 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
+964 alat online gratis berbahasa Indonesia, bagian dari [Urusanku](https://urusanku.id/). Created by Rahmat Ridhatullah.
 
 Buka: https://urusanku.id/alatku/
 
@@ -360,7 +360,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Catatan Online](https://urusanku.id/alatku/catatan-online.html): Tulis catatan, tersimpan otomatis, tanpa login.
 - [Emoji dan Artinya](https://urusanku.id/alatku/emoji.html): Cari, salin, dan pahami arti emoji.
 - [Kata-Kata Hari Ini](https://urusanku.id/alatku/kata-kata-hari-ini.html): 235 kalimat asli untuk status, caption, dan ucapan.
-- [Arti Bahasa Gaul](https://urusanku.id/alatku/arti-bahasa-gaul.html): 248 kata gaul dan singkatan, plus pengubah ke bahasa baku.
+- [Arti Bahasa Gaul](https://urusanku.id/alatku/arti-bahasa-gaul.html): 288 kata gaul dan singkatan, plus pengubah ke bahasa baku.
 - [Teks MC](https://urusanku.id/alatku/teks-mc.html): Naskah pembawa acara formal, pengajian, pernikahan, dan upacara.
 - [Teks Pidato](https://urusanku.id/alatku/teks-pidato.html): 25 topik pidato dan sambutan, bisa singkat atau lengkap.
 - [Susunan Acara](https://urusanku.id/alatku/susunan-acara.html): Rundown 21 jenis acara dengan jam otomatis, plus naskah MC.
@@ -876,6 +876,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Konversi Zona Waktu](https://urusanku.id/alatku/konversi-zona-waktu.html): Ubah jam WIB ke WITA, KST, EST, dan lainnya.
 - [Pomodoro Timer](https://urusanku.id/alatku/pomodoro.html): Fokus 25 menit, istirahat 5 menit.
 - [Metronom Online](https://urusanku.id/alatku/metronom.html): Ketukan 20 sampai 300 BPM untuk latihan musik.
+- [Tidur Cepat](https://urusanku.id/alatku/tidur-cepat.html): Sesi 10 sampai 30 menit: napas, lemaskan badan, lalu kata acak.
 - [Jadwal Ronda](https://urusanku.id/alatku/jadwal-ronda.html): Regu ronda tetap tiap hari atau bergilir tiap malam.
 - [Daftar Tas Persalinan](https://urusanku.id/alatku/tas-persalinan.html): Barang ibu, bayi, dan pendamping untuk dibawa ke rumah sakit.
 - [Daftar Perlengkapan Bayi](https://urusanku.id/alatku/perlengkapan-bayi.html): Belanjaan bayi baru lahir, lengkap dengan jumlah dan anggarannya.
@@ -919,6 +920,7 @@ File dan isian diolah di perangkat pengguna. Halaman dibangun dari `_src/` denga
 - [Dzikir Pagi dan Petang](https://urusanku.id/alatku/dzikir-pagi-petang.html): Al-Ma'tsurat ringkas dengan penghitung dan arti.
 - [Asmaul Husna](https://urusanku.id/alatku/asmaul-husna.html): 99 nama Allah, artinya, kartu hafalan, dan kuis.
 - [Tasbih Digital](https://urusanku.id/alatku/tasbih-digital.html): Penghitung zikir 33, 99, atau 100 dengan getar.
+- [Panitia Kurban](https://urusanku.id/alatku/panitia-kurban.html): Peserta tujuh orang per sapi, daging, kupon, jadwal, dan laporan.
 - [Jadwal Imam Tarawih](https://urusanku.id/alatku/jadwal-imam-tarawih.html): Imam, bilal, dan penceramah terbagi rata untuk 30 malam.
 - [Jadwal Takjil](https://urusanku.id/alatku/jadwal-takjil.html): Giliran penyedia takjil masjid selama Ramadan.
 - [Jadwal Petugas Jumat](https://urusanku.id/alatku/jadwal-petugas-jumat.html): Khatib, imam, muazin, dan bilal untuk setahun.
